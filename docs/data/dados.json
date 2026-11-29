@@ -336,7 +336,7 @@
    "generos": [
     "Documentário"
    ],
-   "imagem": null,
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634911.jpg",
    "plataforma": "Prime Video",
    "idioma": "English",
    "sinopse": "The series delves into one of the biggest frauds in U.S. history with unprecedented access and exclusive firsthand accounts from Sam Bankman-Fried himself from prison.",
@@ -1017,18 +1017,6 @@
    "sinopse": "\"Jogos Vorazes: Amanhecer Na Colheita\" revisitará o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
    "url": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-29",
-     "hora": "14:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787394&partnership=home"
-    },
     {
      "data": "2026-11-29",
      "hora": "14:30",
@@ -1888,18 +1876,6 @@
    "sessoes": [
     {
      "data": "2026-11-29",
-     "hora": "13:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87812856&partnership=home"
-    },
-    {
-     "data": "2026-11-29",
      "hora": "16:20",
      "cinema": "IMAX Palladium",
      "sala": "Sala 1",
@@ -2420,30 +2396,6 @@
    "sinopse": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser, na verdade, poderes mágicos.",
    "url": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-29",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787390&partnership=home"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "14:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787370&partnership=home"
-    },
     {
      "data": "2026-11-29",
      "hora": "16:35",
@@ -4110,18 +4062,6 @@
    "sinopse": "Desta vez o grupo de amigos viaja ao Caribe, mais precisamente até a ilha de San Sábados — que fica entre as ilhas de San Viernes e San Domingos —, para o casamento de Anita, filha de Rocha.",
    "url": "https://www.ingresso.com/filme/os-farofeiros-3?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-29",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787085&partnership=home"
-    },
     {
      "data": "2026-11-30",
      "hora": "14:00",
@@ -6084,9 +6024,9 @@
     "Show Musical"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/bts-world-tour-arirang-in-jakarta-live-viewing/ea638262-a57b-4e3d-ab61-8a5d7c0a4d44.webp",
-   "classificacao": "Verifique a Classificação",
-   "duracao": "0",
-   "sinopse": "Junte-se ao BTS para o grande final de ano em Jacarta, em dezembro, e experimente as performances de tirar o fôlego e a energia eletrizante da turnê do BTS pelo estádio.",
+   "classificacao": "A12",
+   "duracao": "195",
+   "sinopse": "Encerre o ano com chave de ouro: BTS AO VIVO nos cinemas. A jornada que quebrou recordes continua: a histórica turnê do BTS pela Ásia chega às telonas. Acompanhe o BTS no grande show de encerramento do ano em Jacarta, em dezembro, e curta as apresentações de tirar o fôlego e a energia eletrizante da turnê em estádios do grupo. Não perca a chance de vivenciar a BTS WORLD TOUR 'ARIRANG' em toda a su",
    "url": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=curitiba",
    "sessoes": [
     {
@@ -6500,7 +6440,7 @@
    "sessoes": []
   }
  },
- "atualizadoEm": "2026-11-28T22:55:33-03:00",
+ "atualizadoEm": "2026-11-29T14:30:35-03:00",
  "janelaDias": 30,
  "erro": null
 }
