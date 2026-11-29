@@ -1018,114 +1018,6 @@
    "url": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-11-28",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87787272&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87788408&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "16:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787348&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "17:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "LEG"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87787072&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "18:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87788420&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "19:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787406&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87787304&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87788417&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "21:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787399&partnership=home"
-    },
-    {
      "data": "2026-11-29",
      "hora": "14:15",
      "cinema": "UCI Palladium",
@@ -1680,42 +1572,6 @@
    "url": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-11-28",
-     "hora": "16:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787349&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "19:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787088&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "22:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787363&partnership=home"
-    },
-    {
      "data": "2026-11-29",
      "hora": "16:40",
      "cinema": "UCI Palladium",
@@ -2031,8 +1887,8 @@
    "url": "https://www.ingresso.com/filme/as-novas-desventuras-de-cliff-booth?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-11-28",
-     "hora": "16:20",
+     "data": "2026-11-29",
+     "hora": "13:20",
      "cinema": "IMAX Palladium",
      "sala": "Sala 1",
      "tipos": [
@@ -2040,31 +1896,7 @@
       "DUB"
      ],
      "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87741321&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "19:10",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87741323&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "22:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87741322&partnership=home"
+     "url": "https://checkout.ingresso.com/?sessionId=87812856&partnership=home"
     },
     {
      "data": "2026-11-29",
@@ -2229,42 +2061,6 @@
    "sinopse": "Henry, filho de Greg e Pam, se apaixona por Olivia Jones, uma mulher que parece não combinar nada com ele e desperta a desconfiança do futuro sogro.",
    "url": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-28",
-     "hora": "14:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787373&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "17:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787395&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "19:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787391&partnership=home"
-    },
     {
      "data": "2026-11-29",
      "hora": "14:40",
@@ -2489,30 +2285,6 @@
    "url": "https://www.ingresso.com/filme/pecadora?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-11-28",
-     "hora": "14:35",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787358&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "17:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787077&partnership=home"
-    },
-    {
      "data": "2026-11-29",
      "hora": "14:35",
      "cinema": "UCI Palladium",
@@ -2648,54 +2420,6 @@
    "sinopse": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser, na verdade, poderes mágicos.",
    "url": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-28",
-     "hora": "16:35",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "3D",
-      "DUB"
-     ],
-     "preco": 59.41,
-     "url": "https://checkout.ingresso.com/?sessionId=87787388&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "18:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787371&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "19:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787136&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "21:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787084&partnership=home"
-    },
     {
      "data": "2026-11-29",
      "hora": "14:00",
@@ -2984,30 +2708,6 @@
    "sinopse": "Dois irmãos moram sozinhos em uma ilha remota da Escócia e sobrevivem caçando aves marinhas, recontando as histórias de seus ancestrais e defendendo a ilha dos temidos intrusos. O mundo deles vira de cabeça para baixo com a chegada de um desajeitado funcionário do governo que surge para despejá-los de sua terra natal.",
    "url": "https://www.ingresso.com/filme/o-intruso?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-28",
-     "hora": "17:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87788433&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "21:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87788183&partnership=home"
-    },
     {
      "data": "2026-11-29",
      "hora": "17:05",
@@ -3390,32 +3090,7 @@
    "duracao": "85",
    "sinopse": "Dirigido por Santiago Dellape, Verão da Lata acompanha o caso que chocou o Rio de Janeiro em 1987. Os policiais Brasa (Babu Santana) e Sandra (Samantha Schmütz) possuem personalidades extremamente opostas, mas terão que se unir no maior caso de suas vidas: uma ameaça vinda do mar. Na história, milhares de latas cheias de maconhas surgem nas margens das praias brasileiras, prestes a transformar o p",
    "url": "https://www.ingresso.com/filme/verao-da-lata?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-11-28",
-     "hora": "19:35",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87788396&partnership=home"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "21:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87787396&partnership=home"
-    }
-   ]
+   "sessoes": []
   },
   "f34468": {
    "id": "f34468",
@@ -6825,7 +6500,7 @@
    "sessoes": []
   }
  },
- "atualizadoEm": "2026-11-28T14:25:59-03:00",
+ "atualizadoEm": "2026-11-28T22:55:33-03:00",
  "janelaDias": 30,
  "erro": null
 }
