@@ -340,7 +340,7 @@
    "plataforma": "Prime Video",
    "idioma": "English",
    "sinopse": "The series delves into one of the biggest frauds in U.S. history with unprecedented access and exclusive firsthand accounts from Sam Bankman-Fried himself from prison.",
-   "url": "https://www.tvmaze.com/shows/94942/the-boy-who-stole-billions"
+   "url": "https://www.primevideo.com/detail/0FTEHMI8RK34G5BFPA1NRSM4TC"
   },
   "s85583-1": {
    "id": "s85583-1",
@@ -367,7 +367,7 @@
    "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630940.jpg",
    "plataforma": "Netflix",
    "idioma": "English",
-   "sinopse": "",
+   "sinopse": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
    "url": "https://www.netflix.com/title/83243041"
   },
   "s56778-2": {
@@ -999,6 +999,63 @@
    "idioma": "English",
    "sinopse": "In the middle of the night on November 13th, 2022, four University students were brutally murdered in an off-campus house in the quiet college town of Moscow, Idaho. With exclusive and intimate access to figures closest to the victims, One Night in Idaho: The College Murders explores the emotional twists and turns of this American tragedy and its continued fallout.",
    "url": "https://www.amazon.com/dp/B0F1KCBBCT"
+  },
+  "s96171-1": {
+   "id": "s96171-1",
+   "titulo": "Honey Trap",
+   "temporada": 1,
+   "data": "2026-12-01",
+   "generos": [
+    "Reality"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635401.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Japanese",
+   "sinopse": "Pure love, affairs, love scams, host clubs — six celebrities are targeted in simultaneous romantic cons that slowly converge and take unexpected turns.",
+   "url": "https://www.netflix.com/title/82134372"
+  },
+  "s96164-1": {
+   "id": "s96164-1",
+   "titulo": "Jo Bachay Hain Sang Samait Lo",
+   "temporada": 1,
+   "data": "2026-12-04",
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635303.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Urdu",
+   "sinopse": "Jo Bachay Hain Sang Samait Lo is a sweeping story of love, hurt, betrayal, and the choices that shape our lives.Spanning three generations and two continents, it follows two families. In Rome, Sikandar and Liza find a connection that could change both their lives, while Mehmood and Vittoria take a risk on love. In Pakistan, Sam and Zain wonder if friendship could become something more whilst Rahat",
+   "url": "https://www.netflix.com/title/81495981"
+  },
+  "s96169-1": {
+   "id": "s96169-1",
+   "titulo": "Eşref Tek",
+   "temporada": 1,
+   "data": "2026-12-15",
+   "generos": [
+    "Série"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "plataforma": "Prime Video",
+   "idioma": "Turkish",
+   "sinopse": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+   "url": "https://www.tvmaze.com/shows/96169/esref-tek"
+  },
+  "s80841-2": {
+   "id": "s80841-2",
+   "titulo": "The Later Daters",
+   "temporada": 2,
+   "data": "2026-12-30",
+   "generos": [
+    "Romance"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/545/1364367.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Six silver singles learn the new rules of modern dating while overcoming trust and self-esteem issues on their journey to find meaningful connections.",
+   "url": "https://www.netflix.com/title/81665880"
   }
  },
  "filmes": {
@@ -1017,78 +1074,6 @@
    "sinopse": "\"Jogos Vorazes: Amanhecer Na Colheita\" revisitará o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
    "url": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "14:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787096&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 27.96,
-     "url": "https://checkout.ingresso.com/?sessionId=87787143&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87788368&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "16:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787083&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "17:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "LEG"
-     ],
-     "preco": 27.96,
-     "url": "https://checkout.ingresso.com/?sessionId=87787132&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "18:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87788042&partnership=home"
-    },
     {
      "data": "2026-11-30",
      "hora": "19:50",
@@ -1732,18 +1717,6 @@
    "sessoes": [
     {
      "data": "2026-11-30",
-     "hora": "16:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87741318&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
      "hora": "19:10",
      "cinema": "IMAX Palladium",
      "sala": "Sala 1",
@@ -1844,11 +1817,11 @@
    "id": "f28797",
    "titulo": "Kopenawa: Sonhar A Terra-Floresta",
    "tituloOriginal": "Kopenawa: Sonhar A Terra-Floresta",
-   "data": "2026-11-26",
+   "data": "2026-12-10",
    "generos": [
     "Documentário"
    ],
-   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/kopenawa-sonhar-a-terra-floresta/c10b3cc3-28a7-4ed5-9b14-674649ee6bea.webp",
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/kopenawa-sonhar-a-terra-floresta/fd6939c2-5e4d-4ddd-91c2-1986454db804.webp",
    "classificacao": "10 anos",
    "duracao": "82",
    "sinopse": "O documentário ecoa a voz de Davi Kopenawa Yanomami, líder indígena e defensor da Amazônia. Com participações de personalidades como Ailton Krenak, Claudia Andujar, José Celso Martinez Corrêa e Gilberto Gil, entre outros, o filme traz um olhar atual e poético sobre o pensamento de Kopenawa e os desafios enfrentados pelo povo Yanomami. Davi, xamã e ativista global, reflete sobre os impactos causado",
@@ -1869,30 +1842,6 @@
    "sinopse": "Henry, filho de Greg e Pam, se apaixona por Olivia Jones, uma mulher que parece não combinar nada com ele e desperta a desconfiança do futuro sogro.",
    "url": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "14:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787080&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "17:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787130&partnership=home"
-    },
     {
      "data": "2026-11-30",
      "hora": "19:15",
@@ -2045,18 +1994,6 @@
    "url": "https://www.ingresso.com/filme/pecadora?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-11-30",
-     "hora": "17:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787074&partnership=home"
-    },
-    {
      "data": "2026-12-01",
      "hora": "14:35",
      "cinema": "UCI Palladium",
@@ -2144,54 +2081,6 @@
    "sinopse": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser, na verdade, poderes mágicos.",
    "url": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787375&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "14:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787091&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "16:35",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "3D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787150&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "18:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787367&partnership=home"
-    },
     {
      "data": "2026-11-30",
      "hora": "19:30",
@@ -2360,18 +2249,6 @@
    "sinopse": "Dois irmãos moram sozinhos em uma ilha remota da Escócia e sobrevivem caçando aves marinhas, recontando as histórias de seus ancestrais e defendendo a ilha dos temidos intrusos. O mundo deles vira de cabeça para baixo com a chegada de um desajeitado funcionário do governo que surge para despejá-los de sua terra natal.",
    "url": "https://www.ingresso.com/filme/o-intruso?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "13:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87788143&partnership=home"
-    },
     {
      "data": "2026-12-01",
      "hora": "17:05",
@@ -2600,7 +2477,7 @@
     "Suspense"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/o-nascimento-de-cristo-zero-d-c/4107e0c6-365c-4e3f-9715-baa41f5f3412.webp",
-   "classificacao": "Verifique a Classificação",
+   "classificacao": "12 anos",
    "duracao": "105",
    "sinopse": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordenou a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo",
    "url": "https://www.ingresso.com/filme/o-nascimento-de-cristo-zero-d-c?city=curitiba",
@@ -2684,7 +2561,7 @@
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/one-piece-o-reino-de-chopper-na-ilha-dos-animais-estranhos/d53ba4e3-01b0-4aa9-922c-0b78f1c383cb.webp",
    "classificacao": "Verifique a Classificação",
    "duracao": "0",
-   "sinopse": "",
+   "sinopse": "Enquanto os piratas do chapéu de palha navegam pela Grand Line. Chopper foi criticado por Usopp por ele não ser corajoso o suficiente para enfrentar perigos como um verdadeiro pirata. Eles avistam uma ilha próxima, e de acordo com a leitura do mapa de Nami. A ilha é chamada de Ilha da Coroa, que se diz conter um tesouro da coroa. Uma linha de gêiseres irrompeu debaixo do Going Merry. E toda a trip",
    "url": "https://www.ingresso.com/filme/one-piece-o-reino-de-chopper-na-ilha-dos-animais-estranhos?city=curitiba",
    "sessoes": []
   },
@@ -2698,7 +2575,7 @@
     "Suspense"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/minotauro/bcf305fe-7372-4bec-951e-13b33144e77e.webp",
-   "classificacao": "Verifique a Classificação",
+   "classificacao": "14 anos",
    "duracao": "135",
    "sinopse": "Rússia, 2022. Quando Gleb, um diretor de empresa bem-sucedido, se vê sitiado por pressões corporativas crescentes e por um mundo cada vez mais instável, o colapso de sua vida cuidadosamente organizada acelera rumo à violência.",
    "url": "https://www.ingresso.com/filme/minotauro?city=curitiba",
@@ -3005,7 +2882,7 @@
     "Infantil / Aventura"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/shrek-25-aniversario/f84b16e0-b46b-4b37-b87a-e80647ebc1f2.webp",
-   "classificacao": "Verifique a Classificação",
+   "classificacao": "Livre",
    "duracao": "90",
    "sinopse": "Em um pântano distante vive Shrek (Mike Myers), um ogro solitário que vê, sem mais nem menos, sua vida ser invadida por uma série de personagens de contos de fada, como três ratos cegos, um grande e malvado lobo e ainda três porcos que não têm um lugar onde morar. Todos eles foram expulsos de seus lares pelo maligno Lorde Farquaad (John Lithgow). Determinado a recuperar a tranquilidade de antes, S",
    "url": "https://www.ingresso.com/filme/shrek-25-aniversario?city=curitiba",
@@ -3035,9 +2912,9 @@
     "Drama",
     "Religião"
    ],
-   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/a-paixao-de-cristo-relancamento/7c1ee04e-a2a6-4c83-aafa-c190a58110ff.webp",
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/a-paixao-de-cristo-relancamento/fa43b575-edc5-4f0a-a47f-5da72be66a23.webp",
    "classificacao": "18 anos",
-   "duracao": "127",
+   "duracao": "133",
    "sinopse": "As últimas 12 horas da vida de Jesus de Nazaré (James Caviezel). No meio da noite, Jesus é traído por Judas (Luca Lionello) e é preso por soldados no Monte das Oliveiras, sob o comando de religiosos hebreus, que eram liderados por Caifás (Matti Sbraglia). Após ser severamente espancado pelos seus captores, Jesus é entregue para o governador romano na Judéia, Poncio Pilatos (Hristo Shopov), pois só",
    "url": "https://www.ingresso.com/filme/a-paixao-de-cristo-relancamento?city=curitiba",
    "sessoes": []
@@ -3738,18 +3615,6 @@
    "sinopse": "Desta vez o grupo de amigos viaja ao Caribe, mais precisamente até a ilha de San Sábados — que fica entre as ilhas de San Viernes e San Domingos —, para o casamento de Anita, filha de Rocha.",
    "url": "https://www.ingresso.com/filme/os-farofeiros-3?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787081&partnership=home"
-    },
     {
      "data": "2026-12-01",
      "hora": "14:00",
@@ -5886,7 +5751,7 @@
     "Terror"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/os-demonios-relancamento/9528914b-618c-437b-9d55-60dca57e97d5.webp",
-   "classificacao": "Verifique a Classificação",
+   "classificacao": "18 anos",
    "duracao": "111",
    "sinopse": "Na França de 1631, durante o violento regime católico em luta contra os protestantes, uma madre-superiora começa a atribuir suas fantasias sexuais com o mais proeminente padre do vilarejo a possessão demoníaca. Adversários políticos do sacerdote, Grandier, decidem aproveitar a oportunidade para tirá-lo do poder para sempre. É quando entram em cena os horrores da Santa Inquisição.",
    "url": "https://www.ingresso.com/filme/os-demonios-relancamento?city=curitiba",
@@ -5948,7 +5813,7 @@
     "Romance"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/antes-do-amanhecer-relancamento/c5ccff67-f75a-4666-9ee5-c0a1fce1b2de.webp",
-   "classificacao": "Verifique a Classificação",
+   "classificacao": "14 anos",
    "duracao": "100",
    "sinopse": "Jesse, um jovem americano, e Celine, uma francesa, se conhecem no trem para Paris e iniciam uma conversa que os leva a fazer uma escala em Viena e passar um pouco mais de tempo juntos.",
    "url": "https://www.ingresso.com/filme/antes-do-amanhecer-relancamento?city=curitiba",
@@ -6042,7 +5907,7 @@
     "Ficção Científica"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/homem-aranha-um-novo-novo-dia-versao-estendida/578a5893-54ab-427c-bab5-2e265daaf5ac.webp",
-   "classificacao": "Verifique a Classificação",
+   "classificacao": "12 anos",
    "duracao": "151",
    "sinopse": "Após o fenômeno global de Homem-Aranha: Sem Volta Para Casa, Homem-Aranha: Um Novo Dia marca um capítulo totalmente novo para Peter Parker e o Homem-Aranha. Quatro anos se passaram desde os eventos de Sem Volta Para Casa, e Peter agora é um adulto vivendo completamente sozinho, tendo se apagado voluntariamente da vida e das memórias de quem ama. Combatendo o crime em uma Nova York que já não sabe ",
    "url": "https://www.ingresso.com/filme/homem-aranha-um-novo-novo-dia-versao-estendida?city=curitiba",
@@ -6116,7 +5981,7 @@
    "sessoes": []
   }
  },
- "atualizadoEm": "2026-11-29T23:33:29-03:00",
+ "atualizadoEm": "2026-11-30T19:11:22-03:00",
  "janelaDias": 30,
  "erro": null
 }
