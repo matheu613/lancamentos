@@ -392,12 +392,13 @@
    "temporada": 1,
    "data": "2026-12-02",
    "generos": [
-    "Série"
+    "Drama",
+    "Comédia"
    ],
-   "imagem": null,
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635472.jpg",
    "plataforma": "Netflix",
    "idioma": "Italian",
-   "sinopse": "Giulio Zagni is The Perfect Boss, the beloved and undisputed king of his steering wheel factory and his family. Friends, relatives, and employees may veer off course, but Giulio is always there to set things right, no matter the cost. However, when this well-oiled machine suddenly falters, the professional and personal life of this exemplary entrepreneur in Italy's Motor Valley spirals out of cont",
+   "sinopse": "In Italy's automotive heartland, the stubborn director of a steering-wheel factory struggles to keep control of the family business — and his own life.",
    "url": "https://www.netflix.com/title/81760168"
   },
   "s84008-1": {
@@ -1056,6 +1057,109 @@
    "idioma": "English",
    "sinopse": "Six silver singles learn the new rules of modern dating while overcoming trust and self-esteem issues on their journey to find meaningful connections.",
    "url": "https://www.netflix.com/title/81665880"
+  },
+  "s96176-1": {
+   "id": "s96176-1",
+   "titulo": "World War II: Behind Enemy Lines",
+   "temporada": 1,
+   "data": "2026-12-02",
+   "generos": [
+    "Guerra",
+    "História"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635481.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Witness one US Army unit's battles, bravery and covert missions from D-Day to V-E Day in never-before-seen restored footage and rare firsthand accounts.",
+   "url": "https://www.netflix.com/title/81958050"
+  },
+  "s96163-1": {
+   "id": "s96163-1",
+   "titulo": "Empress of Flames",
+   "temporada": 1,
+   "data": "2026-12-03",
+   "generos": [
+    "Drama",
+    "História"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635417.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Thai",
+   "sinopse": "Born of royal blood, a fallen princess seeks to reclaim the throne that was torn from her bloodline. In a kingdom ruled by treachery, she trades her virtue for vengeance, ready to spill the blood of those she once trusted.",
+   "url": "https://www.netflix.com/title/81914109"
+  },
+  "s68803-1": {
+   "id": "s68803-1",
+   "titulo": "Harry Potter",
+   "temporada": 1,
+   "data": "2026-12-25",
+   "generos": [
+    "Fantasia",
+    "Sobrenatural"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1621498.jpg",
+   "plataforma": "HBO Max",
+   "idioma": "English",
+   "sinopse": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+   "url": "https://www.hbomax.com/shows/harry-potter/9d3f89d6-da94-4780-88d1-d12a36887992"
+  },
+  "s91281-1": {
+   "id": "s91281-1",
+   "titulo": "The Day",
+   "temporada": 1,
+   "data": "2026-12-31",
+   "generos": [
+    "Crime",
+    "Suspense"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1631199.jpg",
+   "plataforma": "Paramount+",
+   "idioma": "English",
+   "sinopse": "The Day is a propulsive edge-of-your-seat thriller unfolding across a single, gripping day. When police stumble across a bank robbery mid-heist, the criminals barricade themselves inside, and a terrifying siege begins.The series opens from the police perspective, led by hostage negotiator Sylvia \"Vox\" Voxley, as she battles time and rising pressure to save the hostages. But as the crisis hurtles t",
+   "url": "https://www.tvmaze.com/shows/91281/the-day"
+  },
+  "s75360-1": {
+   "id": "s75360-1",
+   "titulo": "The Twin",
+   "temporada": 1,
+   "data": "2027-01-01",
+   "generos": [
+    "Drama",
+    "Suspense"
+   ],
+   "imagem": null,
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Suffocating in a loveless marriage to Adam, Nicola's life takes a dramatic turn when Adam's long-estranged identical twin brother Lee comes crashing back into her life, and their tangled romantic past threatens to destroy the present. A split-second decision and a terrible accident drives Nicola to protect her children, and over the course of one week, Lee and Nicola are forced together, strugglin",
+   "url": "https://www.tvmaze.com/shows/75360/the-twin"
+  },
+  "s84482-2": {
+   "id": "s84482-2",
+   "titulo": "Too Hot to Handle: Italia",
+   "temporada": 2,
+   "data": "2027-01-01",
+   "generos": [
+    "Romance"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/567/1419771.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Italian",
+   "sinopse": "A group of flirty singles mixes in paradise, but to win the cash prize, there's a catch: no sex. Will they resist temptation or let desire take over?",
+   "url": "https://www.netflix.com/title/81701412"
+  },
+  "s86556-2": {
+   "id": "s86556-2",
+   "titulo": "Animal",
+   "temporada": 2,
+   "data": "2027-01-01",
+   "generos": [
+    "Comédia"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/595/1489793.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Spanish",
+   "sinopse": "One minute he's elbow-deep in a pregnant cow; the next, he's wading through designer pet collars and expensive kibble. That's life for cranky vet Antón!",
+   "url": "https://www.netflix.com/title/81711034"
   }
  },
  "filmes": {
@@ -1074,186 +1178,6 @@
    "sinopse": "\"Jogos Vorazes: Amanhecer Na Colheita\" revisitará o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
    "url": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "19:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787379&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 27.96,
-     "url": "https://checkout.ingresso.com/?sessionId=87787135&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87788409&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "21:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787149&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787087&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "14:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787152&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87787073&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87788189&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "17:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787093&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "17:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "LEG"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87787082&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "18:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87788216&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "19:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787155&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "20:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787175&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87787243&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87788434&partnership=home"
-    },
     {
      "data": "2026-12-02",
      "hora": "14:00",
@@ -1292,18 +1216,6 @@
     },
     {
      "data": "2026-12-02",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87788199&partnership=home"
-    },
-    {
-     "data": "2026-12-02",
      "hora": "17:10",
      "cinema": "UCI Palladium",
      "sala": "Sala 7",
@@ -1325,18 +1237,6 @@
      ],
      "preco": 40.77,
      "url": "https://checkout.ingresso.com/?sessionId=87787120&partnership=home"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "18:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87788031&partnership=home"
     },
     {
      "data": "2026-12-02",
@@ -1375,7 +1275,571 @@
      "url": "https://checkout.ingresso.com/?sessionId=87787339&partnership=home"
     },
     {
-     "data": "2026-12-02",
+     "data": "2026-12-03",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 50.09,
+     "url": "https://checkout.ingresso.com/?sessionId=87834377&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "14:30",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837713&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "15:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834401&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 50.09,
+     "url": "https://checkout.ingresso.com/?sessionId=87834383&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "17:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837630&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "18:10",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834389&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "20:50",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837780&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "21:20",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834375&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 50.09,
+     "url": "https://checkout.ingresso.com/?sessionId=87834379&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "14:30",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837295&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "15:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834374&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 50.09,
+     "url": "https://checkout.ingresso.com/?sessionId=87834387&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "17:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837708&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "18:10",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834395&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "20:50",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837945&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "21:20",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834391&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "14:30",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837781&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "15:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834471&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "17:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837741&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "18:50",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834513&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "20:50",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837300&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "21:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 50.09,
+     "url": "https://checkout.ingresso.com/?sessionId=87834392&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834433&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "14:30",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837740&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "15:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834431&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "17:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837758&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18:50",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834501&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "20:50",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837490&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "21:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 50.09,
+     "url": "https://checkout.ingresso.com/?sessionId=87834496&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834715&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 32.62,
+     "url": "https://checkout.ingresso.com/?sessionId=87834497&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "14:30",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87837275&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "15:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834449&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 32.62,
+     "url": "https://checkout.ingresso.com/?sessionId=87834514&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "17:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87837539&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "18:10",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834437&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "20:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 32.62,
+     "url": "https://checkout.ingresso.com/?sessionId=87834500&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "20:50",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87837307&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "21:20",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834477&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 40.77,
+     "url": "https://checkout.ingresso.com/?sessionId=87834464&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "14:30",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837313&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "15:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834440&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 40.77,
+     "url": "https://checkout.ingresso.com/?sessionId=87834448&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "17:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837328&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "18:10",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834444&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "20:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 40.77,
+     "url": "https://checkout.ingresso.com/?sessionId=87834456&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "20:50",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837322&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
      "hora": "21:20",
      "cinema": "UCI Palladium",
      "sala": "Sala 1",
@@ -1384,7 +1848,115 @@
       "DUB"
      ],
      "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87788060&partnership=home"
+     "url": "https://checkout.ingresso.com/?sessionId=87834462&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 40.77,
+     "url": "https://checkout.ingresso.com/?sessionId=87834463&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "14:30",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837498&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "15:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834452&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 40.77,
+     "url": "https://checkout.ingresso.com/?sessionId=87834470&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "17:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837326&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "18:10",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834533&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "20:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 3",
+     "tipos": [
+      "XPLUS",
+      "DUB"
+     ],
+     "preco": 40.77,
+     "url": "https://checkout.ingresso.com/?sessionId=87834465&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "20:50",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 7",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837716&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "21:20",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834505&partnership=home"
     }
    ]
   },
@@ -1437,32 +2009,128 @@
    "url": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-11-30",
-     "hora": "22:00",
+     "data": "2026-12-03",
+     "hora": "14:20",
      "cinema": "UCI Palladium",
      "sala": "Sala 2",
      "tipos": [
       "2D",
       "DUB"
      ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787099&partnership=home"
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834408&partnership=home"
     },
     {
-     "data": "2026-12-01",
-     "hora": "16:40",
+     "data": "2026-12-03",
+     "hora": "19:15",
      "cinema": "UCI Palladium",
      "sala": "Sala 2",
      "tipos": [
       "2D",
-      "LEG"
+      "DUB"
      ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787250&partnership=home"
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834405&partnership=home"
     },
     {
-     "data": "2026-12-01",
-     "hora": "19:20",
+     "data": "2026-12-04",
+     "hora": "14:20",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834407&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "19:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834511&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "14:20",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834422&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "19:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834423&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "14:20",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834424&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "19:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834435&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "14:20",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834707&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "19:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834525&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "14:20",
      "cinema": "UCI Palladium",
      "sala": "Sala 2",
      "tipos": [
@@ -1470,11 +2138,11 @@
       "DUB"
      ],
      "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787097&partnership=home"
+     "url": "https://checkout.ingresso.com/?sessionId=87834457&partnership=home"
     },
     {
-     "data": "2026-12-01",
-     "hora": "22:00",
+     "data": "2026-12-08",
+     "hora": "19:15",
      "cinema": "UCI Palladium",
      "sala": "Sala 2",
      "tipos": [
@@ -1482,23 +2150,11 @@
       "DUB"
      ],
      "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787154&partnership=home"
+     "url": "https://checkout.ingresso.com/?sessionId=87834507&partnership=home"
     },
     {
-     "data": "2026-12-02",
-     "hora": "16:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787122&partnership=home"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "19:20",
+     "data": "2026-12-09",
+     "hora": "14:20",
      "cinema": "UCI Palladium",
      "sala": "Sala 2",
      "tipos": [
@@ -1506,11 +2162,11 @@
       "DUB"
      ],
      "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787414&partnership=home"
+     "url": "https://checkout.ingresso.com/?sessionId=87834499&partnership=home"
     },
     {
-     "data": "2026-12-02",
-     "hora": "22:00",
+     "data": "2026-12-09",
+     "hora": "19:15",
      "cinema": "UCI Palladium",
      "sala": "Sala 2",
      "tipos": [
@@ -1518,7 +2174,7 @@
       "DUB"
      ],
      "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787098&partnership=home"
+     "url": "https://checkout.ingresso.com/?sessionId=87834529&partnership=home"
     }
    ]
   },
@@ -1716,66 +2372,6 @@
    "url": "https://www.ingresso.com/filme/as-novas-desventuras-de-cliff-booth?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-11-30",
-     "hora": "19:10",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87741316&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "22:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87741315&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "16:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87741312&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "19:10",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87741331&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "22:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87741328&partnership=home"
-    },
-    {
      "data": "2026-12-02",
      "hora": "16:20",
      "cinema": "IMAX Palladium",
@@ -1843,78 +2439,6 @@
    "url": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-11-30",
-     "hora": "19:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787131&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "21:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787114&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "14:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787151&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "17:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787210&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "19:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787086&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "21:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787101&partnership=home"
-    },
-    {
      "data": "2026-12-02",
      "hora": "14:40",
      "cinema": "UCI Palladium",
@@ -1961,6 +2485,174 @@
      ],
      "preco": 43.1,
      "url": "https://checkout.ingresso.com/?sessionId=87787266&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "16:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834394&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "21:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834396&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "16:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834503&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "21:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834417&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "16:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834400&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "21:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834504&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "16:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834427&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "21:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834429&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "16:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834453&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "21:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834476&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "16:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834518&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "21:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834512&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "16:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834481&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "21:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834490&partnership=home"
     }
    ]
   },
@@ -1994,42 +2686,6 @@
    "url": "https://www.ingresso.com/filme/pecadora?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-12-01",
-     "hora": "14:35",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787255&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "17:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787148&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "19:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787183&partnership=home"
-    },
-    {
      "data": "2026-12-02",
      "hora": "14:35",
      "cinema": "UCI Palladium",
@@ -2040,6 +2696,18 @@
      ],
      "preco": 43.1,
      "url": "https://checkout.ingresso.com/?sessionId=87787182&partnership=home"
+    },
+    {
+     "data": "2026-12-02",
+     "hora": "17:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87856989&partnership=home"
     },
     {
      "data": "2026-12-02",
@@ -2064,6 +2732,102 @@
      ],
      "preco": 43.1,
      "url": "https://checkout.ingresso.com/?sessionId=87787230&partnership=home"
+    },
+    {
+     "data": "2026-12-02",
+     "hora": "21:50",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87856947&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837495&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837779&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837377&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837433&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87837606&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837489&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837425&partnership=home"
     }
    ]
   },
@@ -2081,78 +2845,6 @@
    "sinopse": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser, na verdade, poderes mágicos.",
    "url": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "19:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787242&partnership=home"
-    },
-    {
-     "data": "2026-11-30",
-     "hora": "21:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 28.8,
-     "url": "https://checkout.ingresso.com/?sessionId=87787177&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "14:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787164&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "16:35",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "3D",
-      "DUB"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87787124&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "18:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787168&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "21:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787166&partnership=home"
-    },
     {
      "data": "2026-12-02",
      "hora": "14:15",
@@ -2200,6 +2892,174 @@
      ],
      "preco": 43.1,
      "url": "https://checkout.ingresso.com/?sessionId=87787239&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "14:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834420&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "18:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834399&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "14:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834474&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "18:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834467&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "14:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834412&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "18:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834414&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "14:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834454&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834447&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "14:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834439&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "18:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834438&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "14:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834485&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "18:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834458&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "14:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834461&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "18:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 5",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834475&partnership=home"
     }
    ]
   },
@@ -2248,56 +3108,7 @@
    "duracao": "103",
    "sinopse": "Dois irmãos moram sozinhos em uma ilha remota da Escócia e sobrevivem caçando aves marinhas, recontando as histórias de seus ancestrais e defendendo a ilha dos temidos intrusos. O mundo deles vira de cabeça para baixo com a chegada de um desajeitado funcionário do governo que surge para despejá-los de sua terra natal.",
    "url": "https://www.ingresso.com/filme/o-intruso?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "17:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87788418&partnership=home"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "21:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87788032&partnership=home"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "17:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87788416&partnership=home"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "21:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87788182&partnership=home"
-    }
-   ]
+   "sessoes": []
   },
   "f34128": {
    "id": "f34128",
@@ -2465,7 +3276,344 @@
    "duracao": "110",
    "sinopse": "Encalhado em um shopping em ruínas em Nova Jersey e isolado do Pólo Norte, o Papai Noel está preso fazendo justiça violenta a um implacável Senhor do Crime e seus capangas que invadem o shopping da cidade.",
    "url": "https://www.ingresso.com/filme/noite-ainda-mais-infeliz?city=curitiba",
-   "sessoes": []
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "14:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834378&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "17:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "LEG"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834390&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "19:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834469&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "21:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834371&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "14:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834418&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "17:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "LEG"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834410&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "19:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834472&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "21:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834413&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "14:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834398&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "17:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "LEG"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834402&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "19:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834421&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "21:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834509&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "14:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834426&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "17:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "LEG"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834442&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "19:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834430&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "21:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834521&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "14:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834446&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "17:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "LEG"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834455&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "19:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834436&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "21:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834526&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "14:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834450&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "17:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "LEG"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834460&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "19:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834498&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "21:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834443&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "14:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834492&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "17:05",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "LEG"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834487&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "19:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834494&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "21:45",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 4",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834493&partnership=home"
+    }
+   ]
   },
   "f31958": {
    "id": "f31958",
@@ -2481,7 +3629,344 @@
    "duracao": "105",
    "sinopse": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordenou a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo",
    "url": "https://www.ingresso.com/filme/o-nascimento-de-cristo-zero-d-c?city=curitiba",
-   "sessoes": []
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "14:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834406&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834468&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "19:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834416&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834385&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "14:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834384&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834386&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "19:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834415&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834510&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "14:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834434&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834409&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "19:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834520&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834451&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "14:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834425&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834445&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "19:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834473&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834522&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "14:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834515&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834432&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "19:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834478&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834488&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "14:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834441&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834480&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "19:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834459&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834517&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "14:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834486&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "17:15",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834489&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "19:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834483&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 6",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834491&partnership=home"
+    }
+   ]
   },
   "f32075": {
    "id": "f32075",
@@ -2514,7 +3999,176 @@
    "duracao": "90",
    "sinopse": "No terror PSICOPATA VITORIANA, Winifred Notty (Maika Monroe) chega à sombria mansão Ensor House para trabalhar como governanta de uma família. Sua missão é disciplinar as crianças, ensinar bons modos e preservar a história da família, mas por trás do sorriso impecável, Winifred esconde uma mente perturbada e desejos violentos.\nQuando funcionários começam a desaparecer um a um, os donos da casa per",
    "url": "https://www.ingresso.com/filme/psicopata-vitoriana?city=curitiba",
-   "sessoes": []
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "17:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834466&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "21:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834403&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "17:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834404&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "21:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834502&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "17:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834508&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "21:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834516&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "17:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834506&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "21:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834428&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "17:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834524&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "21:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87834479&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "17:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834482&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "21:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834530&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "17:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834484&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "21:55",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87834495&partnership=home"
+    }
+   ]
   },
   "f33087": {
    "id": "f33087",
@@ -2595,7 +4249,176 @@
    "duracao": "85",
    "sinopse": "Dirigido por Santiago Dellape, Verão da Lata acompanha o caso que chocou o Rio de Janeiro em 1987. Os policiais Brasa (Babu Santana) e Sandra (Samantha Schmütz) possuem personalidades extremamente opostas, mas terão que se unir no maior caso de suas vidas: uma ameaça vinda do mar. Na história, milhares de latas cheias de maconhas surgem nas margens das praias brasileiras, prestes a transformar o p",
    "url": "https://www.ingresso.com/filme/verao-da-lata?city=curitiba",
-   "sessoes": []
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837288&partnership=home"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "16:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837947&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837308&partnership=home"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "16:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837744&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837548&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "16:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837241&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837327&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "16:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87837895&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87837480&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "16:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87837350&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837304&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "16:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837529&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "14:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837743&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "16:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837324&partnership=home"
+    }
+   ]
   },
   "f34468": {
    "id": "f34468",
@@ -3616,18 +5439,6 @@
    "url": "https://www.ingresso.com/filme/os-farofeiros-3?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-12-01",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87787121&partnership=home"
-    },
-    {
      "data": "2026-12-02",
      "hora": "14:00",
      "cinema": "UCI Palladium",
@@ -3638,6 +5449,114 @@
      ],
      "preco": 43.1,
      "url": "https://checkout.ingresso.com/?sessionId=87787100&partnership=home"
+    },
+    {
+     "data": "2026-12-02",
+     "hora": "14:20",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87857466&partnership=home"
+    },
+    {
+     "data": "2026-12-02",
+     "hora": "16:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87856931&partnership=home"
+    },
+    {
+     "data": "2026-12-02",
+     "hora": "17:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87857420&partnership=home"
+    },
+    {
+     "data": "2026-12-02",
+     "hora": "19:20",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87856938&partnership=home"
+    },
+    {
+     "data": "2026-12-02",
+     "hora": "19:40",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87857395&partnership=home"
+    },
+    {
+     "data": "2026-12-02",
+     "hora": "22:00",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 2",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87856982&partnership=home"
+    },
+    {
+     "data": "2026-12-02",
+     "hora": "22:10",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87857413&partnership=home"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "13:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834411&partnership=home"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "13:25",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 1",
+     "tipos": [
+      "2D",
+      "NAC"
+     ],
+     "preco": 54.75,
+     "url": "https://checkout.ingresso.com/?sessionId=87834419&partnership=home"
     }
    ]
   },
@@ -5959,6 +7878,42 @@
      ],
      "preco": 54.75,
      "url": "https://checkout.ingresso.com/?sessionId=87807037&partnership=home"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "18:10",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 33.78,
+     "url": "https://checkout.ingresso.com/?sessionId=87837310&partnership=home"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "18:10",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837309&partnership=home"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "18:10",
+     "cinema": "UCI Palladium",
+     "sala": "Sala 8",
+     "tipos": [
+      "2D",
+      "DUB"
+     ],
+     "preco": 43.1,
+     "url": "https://checkout.ingresso.com/?sessionId=87837296&partnership=home"
     }
    ]
   },
@@ -5979,9 +7934,56 @@
    "sinopse": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal.\nNo momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante. Não há uma terceira vez. Tudo acaba a",
    "url": "https://www.ingresso.com/filme/godzilla-minus-zero-c?city=curitiba",
    "sessoes": []
+  },
+  "f30652": {
+   "id": "f30652",
+   "titulo": "Angry Birds 3 - O Filme",
+   "tituloOriginal": "The Angry Birds Movie 3",
+   "data": "2026-12-31",
+   "generos": [
+    "Animação"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/angry-birds-3-o-filme/3d1ceb34-47a7-4427-b4ee-eac2380e8939.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "98",
+   "sinopse": "Neste novo capítulo, Red, o famoso pássaro irritado, enfrentará seu maior desafio até agora: sobreviver à paternidade enquanto salva o mundo. ",
+   "url": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=curitiba",
+   "sessoes": []
+  },
+  "f34141": {
+   "id": "f34141",
+   "titulo": "Covarde",
+   "tituloOriginal": "Coward",
+   "data": "2026-12-31",
+   "generos": [
+    "Comédia",
+    "Drama"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/covarde/5d7c3e89-9d26-4a03-8c2d-0d284807a51b.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "127",
+   "sinopse": "Em 1916, em plena Primeira Guerra Mundial, o jovem soldado belga Pierre é enviado para o brutal fronte de batalha das trincheiras. Para tentar manter a sanidade, ele decide juntar-se a uma trupe de teatro improvisada nos bastidores da linha inimiga. Lá, Pierre conhece Francis, o líder criativo do grupo, e os dois acabam desenvolvendo uma intensa e secreta história de amor.  ",
+   "url": "https://www.ingresso.com/filme/covarde?city=curitiba",
+   "sessoes": []
+  },
+  "f34436": {
+   "id": "f34436",
+   "titulo": "Uivo De Inverno",
+   "tituloOriginal": "Aullido de Inverno",
+   "data": "2026-12-31",
+   "generos": [
+    "Documentário",
+    "Drama"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/uivo-de-inverno/c607097f-c119-4989-b335-cf2ff8b07966.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "85",
+   "sinopse": "Na remota Patagônia chilena, Ingrid e Franz, sobreviventes da Colônia Dignidad, tentam viver o presente enquanto enfrentam o medo de que as lembranças do passado desapareçam. Entrelaçando depoimentos documentais e uma narrativa ficcional sobre culpa e busca por perdão, o filme revisita as feridas deixadas por um dos capítulos mais sombrios da história recente do Chile.",
+   "url": "https://www.ingresso.com/filme/uivo-de-inverno?city=curitiba",
+   "sessoes": []
   }
  },
- "atualizadoEm": "2026-11-30T19:11:22-03:00",
+ "atualizadoEm": "2026-12-02T03:41:19-03:00",
  "janelaDias": 30,
  "erro": null
 }
