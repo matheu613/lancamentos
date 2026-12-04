@@ -720,7 +720,7 @@
    "generos": [
     "Reality"
    ],
-   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/595/1487928.jpg",
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1636635.jpg",
    "plataforma": "Netflix",
    "idioma": "English",
    "sinopse": "The elite real estate brokers at The Oppenheim Group sell the luxe life to affluent buyers in LA. The drama ramps up when a new agent joins the team.",
@@ -948,13 +948,15 @@
    "temporada": 1,
    "data": "2026-12-04",
    "generos": [
-    "Série"
+    "Drama",
+    "Crime",
+    "Mistério"
    ],
-   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1633706.jpg",
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1636656.jpg",
    "plataforma": "Prime Video",
    "idioma": "Japanese",
    "sinopse": "Haruto Hatsushima, a genius forensic pathologist and former neurosurgeon, works at Tokyo's National Forensic Autopsy Center, solving mysterious deaths caused by rare, undetectable diseases. Hailed as \"a genius chosen by God,\" he treats each case as a \"Quiz from God,\" uncovering hidden truths behind society's darkest tragedies. Yet Haruto harbors secrets of his own: a mysterious illness slowly cons",
-   "url": "https://www.tvmaze.com/shows/96033/quiz-from-god"
+   "url": "https://www.amazon.co.jp/gp/video/detail/B0HL6S2HMY"
   },
   "s65860-2": {
    "id": "s65860-2",
@@ -1248,6 +1250,35 @@
    "idioma": "French",
    "sinopse": "Patrick Huard invites 10 comedians to this unique experience that borders on torture. They will spend six hours together in an enclosed space where it is forbidden to laugh. The last one to laugh will win the contest, as well as $100,000 for the foundation of their choice.",
    "url": "https://www.primevideo.com/detail/LOL-Qui-rira-le-dernier/0SYJ1EGONZLA7VOKICWKMO8HDB"
+  },
+  "s96168-1": {
+   "id": "s96168-1",
+   "titulo": "O Saathi Re",
+   "temporada": 1,
+   "data": "2026-12-04",
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1636630.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Hindi",
+   "sinopse": "When Karan discovers that his wife, Roshni, is cheating on him, he decides to help her and dedicates himself to her personal fulfillment—even though it destroys him.",
+   "url": "https://www.netflix.com/fr/title/81647888"
+  },
+  "s96267-1": {
+   "id": "s96267-1",
+   "titulo": "Mark Rober's SCHOOLED!",
+   "temporada": 1,
+   "data": "2027-01-01",
+   "generos": [
+    "Reality"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1637613.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Mark Rober welcomes bright young minds to the ultimate school of imagination and invention to compete for college money and a CrunchLabs apprenticeship.",
+   "url": "https://www.netflix.com/title/83078444 "
   }
  },
  "filmes": {
@@ -1266,126 +1297,6 @@
    "sinopse": "\"Jogos Vorazes: Amanhecer Na Colheita\" revisitará o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
    "url": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-12-03",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87834377&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87837713&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834401&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "16:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87872609&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "17:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87834383&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "17:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87837630&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "18:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834389&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87837780&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834375&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "21:50",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87872526&partnership=home"
-    },
     {
      "data": "2026-12-04",
      "hora": "14:00",
@@ -2157,30 +2068,6 @@
    "url": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-12-03",
-     "hora": "14:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834408&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "19:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834405&partnership=home"
-    },
-    {
      "data": "2026-12-04",
      "hora": "14:20",
      "cinema": "UCI Palladium",
@@ -2520,18 +2407,6 @@
    "url": "https://www.ingresso.com/filme/as-novas-desventuras-de-cliff-booth?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-12-03",
-     "hora": "19:10",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87872524&partnership=home"
-    },
-    {
      "data": "2026-12-04",
      "hora": "19:10",
      "cinema": "IMAX Palladium",
@@ -2634,30 +2509,6 @@
    "sinopse": "Henry, filho de Greg e Pam, se apaixona por Olivia Jones, uma mulher que parece não combinar nada com ele e desperta a desconfiança do futuro sogro.",
    "url": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-12-03",
-     "hora": "16:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834394&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "21:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834396&partnership=home"
-    },
     {
      "data": "2026-12-04",
      "hora": "16:25",
@@ -2834,18 +2685,6 @@
    "url": "https://www.ingresso.com/filme/pecadora?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-12-03",
-     "hora": "22:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87837495&partnership=home"
-    },
-    {
      "data": "2026-12-04",
      "hora": "22:00",
      "cinema": "UCI Palladium",
@@ -2933,30 +2772,6 @@
    "sinopse": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser, na verdade, poderes mágicos.",
    "url": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-12-03",
-     "hora": "14:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834420&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "18:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834399&partnership=home"
-    },
     {
      "data": "2026-12-04",
      "hora": "14:05",
@@ -3318,54 +3133,6 @@
    "url": "https://www.ingresso.com/filme/noite-ainda-mais-infeliz?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-12-03",
-     "hora": "14:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834378&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "17:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834390&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "19:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834469&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "21:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834371&partnership=home"
-    },
-    {
      "data": "2026-12-04",
      "hora": "14:45",
      "cinema": "UCI Palladium",
@@ -3670,54 +3437,6 @@
    "sinopse": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordenou a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo",
    "url": "https://www.ingresso.com/filme/o-nascimento-de-cristo-zero-d-c?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-12-03",
-     "hora": "14:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834406&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "17:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834468&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "19:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834416&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "22:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834385&partnership=home"
-    },
     {
      "data": "2026-12-04",
      "hora": "14:55",
@@ -4041,30 +3760,6 @@
    "url": "https://www.ingresso.com/filme/psicopata-vitoriana?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-12-03",
-     "hora": "17:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834466&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "21:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834403&partnership=home"
-    },
-    {
      "data": "2026-12-04",
      "hora": "17:00",
      "cinema": "UCI Palladium",
@@ -4290,30 +3985,6 @@
    "sinopse": "Dirigido por Santiago Dellape, Verão da Lata acompanha o caso que chocou o Rio de Janeiro em 1987. Os policiais Brasa (Babu Santana) e Sandra (Samantha Schmütz) possuem personalidades extremamente opostas, mas terão que se unir no maior caso de suas vidas: uma ameaça vinda do mar. Na história, milhares de latas cheias de maconhas surgem nas margens das praias brasileiras, prestes a transformar o p",
    "url": "https://www.ingresso.com/filme/verao-da-lata?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-12-03",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87837288&partnership=home"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "16:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87837947&partnership=home"
-    },
     {
      "data": "2026-12-04",
      "hora": "14:00",
@@ -4613,18 +4284,6 @@
    "sinopse": "Em um futuro distante, planetas são comandados por casas nobres que fazem parte de um império feudal intergalático. Paul Atreides é um jovem homem cuja família toma controle do planeta deserto Arrakis, também conhecido como Duna. Sendo a única fonte da especiaria melange, a substância mais importante do cosmos, Arrakis se prova ser um planeta nem um pouco fácil de governar.",
    "url": "https://www.ingresso.com/filme/duna-relancamento?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-12-03",
-     "hora": "20:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87804240&partnership=home"
-    },
     {
      "data": "2026-12-05",
      "hora": "14:45",
@@ -7776,18 +7435,6 @@
    "url": "https://www.ingresso.com/filme/homem-aranha-um-novo-novo-dia-versao-estendida?city=curitiba",
    "sessoes": [
     {
-     "data": "2026-12-03",
-     "hora": "18:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87807031&partnership=home"
-    },
-    {
      "data": "2026-12-04",
      "hora": "18:10",
      "cinema": "UCI Palladium",
@@ -7927,7 +7574,7 @@
    "sessoes": []
   }
  },
- "atualizadoEm": "2026-12-03T08:05:31-03:00",
+ "atualizadoEm": "2026-12-04T07:34:08-03:00",
  "janelaDias": 30,
  "erro": null
 }
