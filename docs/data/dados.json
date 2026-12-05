@@ -1309,6 +1309,22 @@
    "idioma": "French",
    "sinopse": "A six-part drama chronicling the life of Alice Guy, cinema's first female filmmaker, as she breaks barriers in early American cinema. But professional rivalries, personal betrayals, and the changing film industry ultimately lead to her downfall.",
    "url": "https://www.hbomax.com/be/en/show/a6aca974-ad0a-481e-a50b-415420aeb77f"
+  },
+  "s802-34": {
+   "id": "s802-34",
+   "titulo": "WWE Monday Night RAW",
+   "temporada": 34,
+   "data": "2027-01-04",
+   "generos": [
+    "Drama",
+    "Ação",
+    "Esportes"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/627/1568559.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "WWE Monday Night RAW is World Wrestling Entertainment's (formerly the WWF and the WWWF before that) premiere wrestling event and brand. Since its launch in 1993, WWE Monday Night RAW continues to air live on Monday nights. It is generally seen as the company's flagship program due to its prolific history, high ratings, weekly live format, and emphasis on pay-per-views. Monday Night RAW is high pro",
+   "url": "http://www.wwe.com/"
   }
  },
  "filmes": {
@@ -1327,18 +1343,6 @@
    "sinopse": "\"Jogos Vorazes: Amanhecer Na Colheita\" revisitará o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
    "url": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-12-05",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87837781&partnership=home"
-    },
     {
      "data": "2026-12-05",
      "hora": "15:40",
@@ -1869,18 +1873,6 @@
    "sinopse": "EU SOU O ROCKY conta a incrível história por trás da criação de um dos maiores clássicos do cinema. Antes do sucesso, \"Rocky\" era apenas uma ideia na cabeça de Sylvester Stallone, um ator desconhecido com o rosto parcialmente paralisado e um problema de fala. Quando seu roteiro desperta o interesse de um grande estúdio, Stallone toma uma decisão ousada e recusa a proposta milionária que mudaria su",
    "url": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-12-05",
-     "hora": "14:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834422&partnership=home"
-    },
     {
      "data": "2026-12-05",
      "hora": "19:15",
@@ -2502,18 +2494,6 @@
    "sinopse": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser, na verdade, poderes mágicos.",
    "url": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-12-05",
-     "hora": "14:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834412&partnership=home"
-    },
     {
      "data": "2026-12-05",
      "hora": "18:40",
@@ -3355,18 +3335,6 @@
    "sinopse": "Dirigido por Santiago Dellape, Verão da Lata acompanha o caso que chocou o Rio de Janeiro em 1987. Os policiais Brasa (Babu Santana) e Sandra (Samantha Schmütz) possuem personalidades extremamente opostas, mas terão que se unir no maior caso de suas vidas: uma ameaça vinda do mar. Na história, milhares de latas cheias de maconhas surgem nas margens das praias brasileiras, prestes a transformar o p",
    "url": "https://www.ingresso.com/filme/verao-da-lata?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-12-05",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87837548&partnership=home"
-    },
     {
      "data": "2026-12-05",
      "hora": "16:00",
@@ -4687,18 +4655,6 @@
    "sinopse": "Desta vez o grupo de amigos viaja ao Caribe, mais precisamente até a ilha de San Sábados — que fica entre as ilhas de San Viernes e San Domingos —, para o casamento de Anita, filha de Rocha.",
    "url": "https://www.ingresso.com/filme/os-farofeiros-3?city=curitiba",
    "sessoes": [
-    {
-     "data": "2026-12-05",
-     "hora": "13:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87834411&partnership=home"
-    },
     {
      "data": "2026-12-06",
      "hora": "13:25",
@@ -7428,7 +7384,7 @@
    ]
   }
  },
- "atualizadoEm": "2026-12-04T23:49:22-03:00",
+ "atualizadoEm": "2026-12-05T14:50:32-03:00",
  "janelaDias": 30,
  "erro": null
 }
