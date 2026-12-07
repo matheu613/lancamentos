@@ -1372,285 +1372,7 @@
    "classificacao": "16 anos",
    "duracao": "159",
    "sinopse": "\"Jogos Vorazes: Amanhecer Na Colheita\" revisitará o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
-   "url": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 32.62,
-     "url": "https://checkout.ingresso.com/?sessionId=87834497&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87837275&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "16:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87872530&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "17:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 32.62,
-     "url": "https://checkout.ingresso.com/?sessionId=87834514&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "17:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87837539&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "20:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 32.62,
-     "url": "https://checkout.ingresso.com/?sessionId=87834500&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87837307&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87834464&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837313&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "16:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87872610&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "17:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87834448&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "17:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837328&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "20:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87834456&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837322&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "21:50",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87872576&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87834463&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837498&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "16:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87872611&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "17:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87834470&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "17:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837326&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "20:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87834465&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837716&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "21:50",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87872565&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=curitiba"
   },
   "f25476": {
    "id": "f25476",
@@ -1664,8 +1386,7 @@
    "classificacao": "16 anos",
    "duracao": "100",
    "sinopse": "Ao retornar à cidade de em que nasceu no interior de Goiás com as cinzas da mãe adotiva, Fernanda confronta segredos familiares e desafia a fachada de uma elite rural conservadora, tornando-se uma ameaça à reeleição de seu tio.",
-   "url": "https://www.ingresso.com/filme/fogareu?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/fogareu?city=curitiba"
   },
   "f28161": {
    "id": "f28161",
@@ -1681,8 +1402,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "75",
    "sinopse": "Moscou, início do século XX. O cachorro Samson, fugindo dos caçadores de animais, se encontra no Teatro Bolshoy. Assim, o personagem principal conhece o cachorro da primeira bailarina, após o que ajuda a devolver a decoração roubada da anfitriã.",
-   "url": "https://www.ingresso.com/filme/detetives-de-4-patas?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/detetives-de-4-patas?city=curitiba"
   },
   "f32254": {
    "id": "f32254",
@@ -1698,81 +1418,7 @@
    "classificacao": "12 anos",
    "duracao": "128",
    "sinopse": "EU SOU O ROCKY conta a incrível história por trás da criação de um dos maiores clássicos do cinema. Antes do sucesso, \"Rocky\" era apenas uma ideia na cabeça de Sylvester Stallone, um ator desconhecido com o rosto parcialmente paralisado e um problema de fala. Quando seu roteiro desperta o interesse de um grande estúdio, Stallone toma uma decisão ousada e recusa a proposta milionária que mudaria su",
-   "url": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "14:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87834707&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "19:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87834525&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "14:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834457&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "19:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834507&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "14:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834499&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "19:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834529&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=curitiba"
   },
   "f32918": {
    "id": "f32918",
@@ -1786,8 +1432,7 @@
    "classificacao": "16 anos",
    "duracao": "114",
    "sinopse": "MALÊS é uma jornada de resistência e coragem, ambientada na vibrante Salvador de 1835. Durante seu casamento, dois jovens muçulmanos são arrancados de sua terra natal na África e escravizados no Brasil. Separados pelo destino cruel, ambos lutam para sobreviver e reencontrar-se, enquanto se veem envolvidos na maior insurreição de escravizados da história do Brasil: a Revolta dos Malês.",
-   "url": "https://www.ingresso.com/filme/males-relancamento?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/males-relancamento?city=curitiba"
   },
   "f33420": {
    "id": "f33420",
@@ -1804,8 +1449,7 @@
    "classificacao": "16 anos",
    "duracao": "114",
    "sinopse": "Corvette, uma aspirante a estilista interpretada por Keke Palmer, lidera um grupo de ladras especializadas em furtos de lojas. Quando a poderosa magnata da moda Christie Smith, vivida por Demi Moore, se apropria de uma de suas criações, o grupo organiza uma ação para roubar as roupas da empresária e revendê-las a preços acessíveis, desencadeando um movimento de rebeldia social e crítica ao sistema",
-   "url": "https://www.ingresso.com/filme/i-love-boosters?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/i-love-boosters?city=curitiba"
   },
   "f33519": {
    "id": "f33519",
@@ -1821,8 +1465,7 @@
    "classificacao": "18 anos",
    "duracao": "85",
    "sinopse": "Jim, ícone sexy da cena queer, vê sua vida virar do avesso quando contrai Heterotopzis, um vírus estranho que transforma homens gays... em héteros. A partir de então, todos viram as costas pra ele – exceto seu último seguidor (e primeiro admirador), Lucien, um jovem franzino e inseguro ainda em busca de autoaceitação. Juntos, eles partirão em busca de um antídoto misterioso capaz de curar Jim e ev",
-   "url": "https://www.ingresso.com/filme/jim-queen?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/jim-queen?city=curitiba"
   },
   "f33833": {
    "id": "f33833",
@@ -1836,8 +1479,7 @@
    "classificacao": "12 anos",
    "duracao": "111",
    "sinopse": "Numa noite de verão, Suzanne visita a irmã Jeanne e deixa lá os dois filhos pequenos. Na manhã seguinte, ela desaparece sem deixar rastros, exceto por uma carta pedindo que não a procurem. Jeanne vê-se subitamente forçada a assumir o papel de mãe biológica e a cuidar dos sobrinhos diante de um abandono voluntário. Enquanto a família tenta digerir o trauma e a ausência enigmática da mãe, o drama fo",
-   "url": "https://www.ingresso.com/filme/as-criancas-estao-bem?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/as-criancas-estao-bem?city=curitiba"
   },
   "f34108": {
    "id": "f34108",
@@ -1853,8 +1495,7 @@
    "classificacao": "16 anos",
    "duracao": "119",
    "sinopse": "Após testemunhar acidentalmente um crime violento, Josephine, uma menina de 8 anos, passa a buscar maneiras de recuperar sua sensação de segurança. Enquanto lida com o trauma, os adultos ao seu redor mostram-se incapazes de confortá-la adequadamente.",
-   "url": "https://www.ingresso.com/filme/josephine-fragmentos-de-um-crime?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/josephine-fragmentos-de-um-crime?city=curitiba"
   },
   "f34268": {
    "id": "f34268",
@@ -1869,8 +1510,7 @@
    "classificacao": "12 anos",
    "duracao": "96",
    "sinopse": "Combinando documentário e ficção, Camisas Negras conecta mais de um século de história para investigar a permanência do racismo no futebol e na sociedade contemporânea. Filmada em seis países, a obra estabelece um diálogo profundo entre o passado e o presente, demonstrando como as mecânicas de exclusão e discriminação racial assumem contornos globais e continuam impactando a vida da população negr",
-   "url": "https://www.ingresso.com/filme/camisas-negras?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/camisas-negras?city=curitiba"
   },
   "f34311": {
    "id": "f34311",
@@ -1886,8 +1526,7 @@
    "classificacao": "14 anos",
    "duracao": "166",
    "sinopse": "Rama é um príncipe cujo destino é marcado pelo sacrifício. Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
-   "url": "https://www.ingresso.com/filme/ramayana-o-nascimento-de-uma-lenda?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/ramayana-o-nascimento-de-uma-lenda?city=curitiba"
   },
   "f34355": {
    "id": "f34355",
@@ -1901,8 +1540,7 @@
    "classificacao": "12 anos",
    "duracao": "95",
    "sinopse": "O documentário investiga como o privilégio branco continua influenciando diversos aspectos da sociedade, especialmente no Brasil. A narrativa acompanha uma ativista brasileira e um ativista suíço em uma jornada por diferentes países, reunindo fatos históricos e depoimentos de intelectuais para mapear processos de resistência e transformação social.",
-   "url": "https://www.ingresso.com/filme/o-projeto?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/o-projeto?city=curitiba"
   },
   "f34356": {
    "id": "f34356",
@@ -1916,8 +1554,7 @@
    "classificacao": "16 anos",
    "duracao": "97",
    "sinopse": "Artur é um comediante de stand-up com uma vida desregrada, um relacionamento em conflito e uma casa que vive de portas escancaradas. Ele está totalmente absorto com a produção de um livro sobre uma jovem guerrilheira que, durante a ditadura, participa de ações armadas. Quando a única versão do texto é levada por ladrões que roubam sua casa e seu laptop, Artur fica obcecado em recuperar o computado",
-   "url": "https://www.ingresso.com/filme/sem-pai-nem-mae?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/sem-pai-nem-mae?city=curitiba"
   },
   "f34362": {
    "id": "f34362",
@@ -1932,8 +1569,7 @@
    "classificacao": "16 anos",
    "duracao": "87",
    "sinopse": "Amanda e Caio são um casal trans que compartilha sete anos de amor e sonhos. Quando decidem morar juntos, porém, as diferenças entre os dois começam a pesar. Ele imagina um futuro ao lado dela; Amanda deseja algo mais. Em meio às dificuldades para conciliar expectativas e rotina, a chegada de João coloca o relacionamento à prova.",
-   "url": "https://www.ingresso.com/filme/eu-vou-ter-saudades-de-voce?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/eu-vou-ter-saudades-de-voce?city=curitiba"
   },
   "f34381": {
    "id": "f34381",
@@ -1947,8 +1583,7 @@
    "classificacao": "A12",
    "duracao": "195",
    "sinopse": "A jornada que quebrou recordes continua: a histórica turnê do BTS pela Ásia chega às telonas. Sinta a vibração do público em Kaohsiung em novembro e curta as apresentações de tirar o fôlego e a energia eletrizante da turnê em estádios do BTS. Não perca a chance de vivenciar a BTS WORLD TOUR 'ARIRANG' em toda a sua glória nos cinemas do mundo todo.",
-   "url": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-kaohsiung-live-viewing?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-kaohsiung-live-viewing?city=curitiba"
   },
   "f34399": {
    "id": "f34399",
@@ -1965,45 +1600,7 @@
    "classificacao": "18 anos",
    "duracao": "141",
    "sinopse": "A trama acompanha Cliff Booth após os acontecimentos de Era Uma Vez em... Hollywood, explorando uma nova fase de sua vida como um \"resolvedor de problemas\" nos bastidores da indústria cinematográfica de Hollywood.",
-   "url": "https://www.ingresso.com/filme/as-novas-desventuras-de-cliff-booth?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "19:10",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87872570&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "19:10",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87872575&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "19:10",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87872572&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/as-novas-desventuras-de-cliff-booth?city=curitiba"
   },
   "f28797": {
    "id": "f28797",
@@ -2017,8 +1614,7 @@
    "classificacao": "10 anos",
    "duracao": "82",
    "sinopse": "O documentário ecoa a voz de Davi Kopenawa Yanomami, líder indígena e defensor da Amazônia. Com participações de personalidades como Ailton Krenak, Claudia Andujar, José Celso Martinez Corrêa e Gilberto Gil, entre outros, o filme traz um olhar atual e poético sobre o pensamento de Kopenawa e os desafios enfrentados pelo povo Yanomami. Davi, xamã e ativista global, reflete sobre os impactos causado",
-   "url": "https://www.ingresso.com/filme/kopenawa-sonhar-a-terra-floresta?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/kopenawa-sonhar-a-terra-floresta?city=curitiba"
   },
   "f30651": {
    "id": "f30651",
@@ -2032,81 +1628,7 @@
    "classificacao": "12 anos",
    "duracao": "105",
    "sinopse": "Henry, filho de Greg e Pam, se apaixona por Olivia Jones, uma mulher que parece não combinar nada com ele e desperta a desconfiança do futuro sogro.",
-   "url": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "16:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87834453&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "21:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87834476&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "16:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834518&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "21:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834512&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "16:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834481&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "21:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834490&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=curitiba"
   },
   "f30986": {
    "id": "f30986",
@@ -2120,8 +1642,7 @@
    "classificacao": "10 anos",
    "duracao": "90",
    "sinopse": "Professora, militante e guardiã de saberes amazônicos, Dona Onete se tornou uma estrela da música aos 72 anos, mas sua história começou muito antes. Neste documentário filmado entre rios e matas do Pará, Onete canta os banzeiros, os botos e os sabores da floresta com humor e sabedoria em uma celebração da Amazônia viva que pulsa em sua voz.",
-   "url": "https://www.ingresso.com/filme/dona-onete-meu-coracao-neste-pedacinho-aqui?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/dona-onete-meu-coracao-neste-pedacinho-aqui?city=curitiba"
   },
   "f31318": {
    "id": "f31318",
@@ -2135,45 +1656,7 @@
    "classificacao": "18 anos",
    "duracao": "113",
    "sinopse": "Isabel é uma jovem bastante religiosa que tem sua vida transformada quando começa a trabalhar com Enrico, um homem livre e sedutor. À medida que tenta negar a atração pelo colega e o despertar de suas vontades mais proibidas, a moça se vê confrontando tudo o que sempre acreditou rejeitar.",
-   "url": "https://www.ingresso.com/filme/pecadora?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "22:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87837606&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "22:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837489&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "22:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837425&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/pecadora?city=curitiba"
   },
   "f32983": {
    "id": "f32983",
@@ -2187,81 +1670,7 @@
    "classificacao": "10 anos",
    "duracao": "103",
    "sinopse": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser, na verdade, poderes mágicos.",
-   "url": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "14:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87834439&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "18:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87834438&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "14:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834485&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "18:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834458&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "14:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834461&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "18:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834475&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=curitiba"
   },
   "f33039": {
    "id": "f33039",
@@ -2276,8 +1685,7 @@
    "classificacao": "12 anos",
    "duracao": "76",
    "sinopse": "Da pobreza na Itália às noites de espetáculo do Rio de Janeiro, três irmãos encontram no entretenimento um caminho para mudar de vida. Entre ambições e conflitos familiares, Pasquale, Gaetano e Alfonso Segreto marcam o nascimento do cinema brasileiro. Com narração de Paulo Betti, arquivos raros e fabulações conduzem essa viagem ao tempo em que ver imagens em movimento era uma descoberta.",
-   "url": "https://www.ingresso.com/filme/os-irmaos-segreto?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/os-irmaos-segreto?city=curitiba"
   },
   "f33231": {
    "id": "f33231",
@@ -2291,8 +1699,7 @@
    "classificacao": "14 anos",
    "duracao": "97",
    "sinopse": "Na cidade de Picuí, no sertão da Paraíba, um grupo de cientistas tenta erradicar o mortal mosquito Aedes aegypti — transmissor da dengue — por meio de um experimento secreto intitulado Yellow Cake. Utilizando o urânio extraído da região, o projeto pretende esterilizar os mosquitos e assim conter a disseminação da doença. A física nuclear Rúbia Ribeiro (Rejane Faria) integra o experimento.",
-   "url": "https://www.ingresso.com/filme/yellow-cake?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/yellow-cake?city=curitiba"
   },
   "f34023": {
    "id": "f34023",
@@ -2307,8 +1714,7 @@
    "classificacao": "14 anos",
    "duracao": "103",
    "sinopse": "Dois irmãos moram sozinhos em uma ilha remota da Escócia e sobrevivem caçando aves marinhas, recontando as histórias de seus ancestrais e defendendo a ilha dos temidos intrusos. O mundo deles vira de cabeça para baixo com a chegada de um desajeitado funcionário do governo que surge para despejá-los de sua terra natal.",
-   "url": "https://www.ingresso.com/filme/o-intruso?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/o-intruso?city=curitiba"
   },
   "f34128": {
    "id": "f34128",
@@ -2323,8 +1729,7 @@
    "classificacao": "16 anos",
    "duracao": "88",
    "sinopse": "Dois garotos adolescentes precisam escapar de um monstro violento capaz de se transformar na pessoa que a vítima mais deseja no mundo. Por estarem apaixonados, a criatura assume a aparência de um para atrair o outro, transformando o afeto em uma armadilha de sobrevivência. Misturando terror psicológico e romance queer, o longa-metragem foi exibido na mostra Midnight do Festival de Sundance 2026.",
-   "url": "https://www.ingresso.com/filme/leviticus-ritual-de-sangue?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/leviticus-ritual-de-sangue?city=curitiba"
   },
   "f34247": {
    "id": "f34247",
@@ -2338,8 +1743,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "123",
    "sinopse": "Filmado ao vivo no Starlight Auditorium — um espaço projetado especialmente para a produção no Troubadour Wembley Park Theatre —, *Andrew Lloyd Webber’s Starlight Express – Live on Stage* levará o público a um mundo de velocidade, música e narrativa, com um elenco incrível de 40 artistas deslizando pela tela e interpretando algumas das canções mais amadas do teatro musical.\nQuando o trem de brinqu",
-   "url": "https://www.ingresso.com/filme/andrew-lloyd-webber-s-starlight-express-live-on-stage?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/andrew-lloyd-webber-s-starlight-express-live-on-stage?city=curitiba"
   },
   "f34336": {
    "id": "f34336",
@@ -2353,8 +1757,7 @@
    "classificacao": "14 anos",
    "duracao": "174",
    "sinopse": "Trinta e quatro dias antes de ser presa, a famosa fundadora do Vale do Silício, Elizabeth Holmes, convida uma equipe de filmagem cética para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos rumo ao abismo. Dos ousados diretores Nathan Fielder e Lance Oppenheim, chega Tudo Pode Ser Visto. ",
-   "url": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=curitiba"
   },
   "f34375": {
    "id": "f34375",
@@ -2368,8 +1771,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "128",
    "sinopse": "Jan Bojarski, um jovem engenheiro polonês refugiado na França durante a Segunda Guerra Mundial, coloca seus talentos a serviço da resistência, fabricando documentos falsos. No pós-guerra, ele passa a produzir notas falsas perfeitas, levando uma vida dupla até entrar na mira do inspetor Mattei, considerado o melhor policial da França.",
-   "url": "https://www.ingresso.com/filme/the-money-maker?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/the-money-maker?city=curitiba"
   },
   "f34377": {
    "id": "f34377",
@@ -2384,8 +1786,7 @@
    "classificacao": "12 anos",
    "duracao": "76",
    "sinopse": "Damião, Jana, Balotelli e CP vivem o futebol de várzea na periferia de Belo Horizonte. Um território de garis-presidentes, cozinheiras-artilheiras, pontas-esquerdas-embarcados, bingos e mutirões, que se reinventa entre sonhos e formas de resistência.",
-   "url": "https://www.ingresso.com/filme/retratos-da-varzea?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/retratos-da-varzea?city=curitiba"
   },
   "f34395": {
    "id": "f34395",
@@ -2399,8 +1800,7 @@
    "classificacao": "14 anos",
    "duracao": "135",
    "sinopse": "O aclamado cineasta Esteban Martínez é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.",
-   "url": "https://www.ingresso.com/filme/o-ser-querido?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/o-ser-querido?city=curitiba"
   },
   "f34400": {
    "id": "f34400",
@@ -2414,8 +1814,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "0",
    "sinopse": "Quando o trem de brinquedo de uma criança ganha vida magicamente e as locomotivas competem para se tornar a mais rápida do mundo, Rusty, a locomotiva a vapor, tem poucas chances de vencer — até encontrar inspiração na lenda do \"Starlight Express\". ",
-   "url": "https://www.ingresso.com/filme/andrew-lloyd-webbers-starlight-express-live-on-stage?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/andrew-lloyd-webbers-starlight-express-live-on-stage?city=curitiba"
   },
   "f34401": {
    "id": "f34401",
@@ -2429,8 +1828,7 @@
    "classificacao": "12 anos",
    "duracao": "91",
    "sinopse": "Três gerações de mulheres da mesma família viajam do Brasil para a região da Basilicata, na Itália, em busca de suas raízes, identidades e novos amores.",
-   "url": "https://www.ingresso.com/filme/loucos-amores-liquidos?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/loucos-amores-liquidos?city=curitiba"
   },
   "f34421": {
    "id": "f34421",
@@ -2444,8 +1842,7 @@
    "classificacao": "A12",
    "duracao": "210",
    "sinopse": "De Incheon para o mundo, e de volta aonde tudo começou. NMIXX encerra sua primeira turnê mundial com um final inesquecível, transmitido nos cinemas do mundo todo para o NSWER experienciar junto.  ",
-   "url": "https://www.ingresso.com/filme/nmixx-1st-world-tour-episode-1-zero-frontier-finale-in-incheon-live-viewing?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/nmixx-1st-world-tour-episode-1-zero-frontier-finale-in-incheon-live-viewing?city=curitiba"
   },
   "f27465": {
    "id": "f27465",
@@ -2459,8 +1856,7 @@
    "classificacao": "16 anos",
    "duracao": "78",
    "sinopse": "Lucas atravessa o país para visitar o local de nascimento de sua falecida mãe. Para vender um terreno que ela possuía, ele se aproxima de Robson, um irmão que nunca conheceu. Quando a filha de Robson, Josy, conhece Lucas, a jovem percebe imediatamente que algo está errado.\n\n",
-   "url": "https://www.ingresso.com/filme/represa?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/represa?city=curitiba"
   },
   "f31536": {
    "id": "f31536",
@@ -2475,45 +1871,7 @@
    "classificacao": "16 anos",
    "duracao": "110",
    "sinopse": "Encalhado em um shopping em ruínas em Nova Jersey e isolado do Pólo Norte, o Papai Noel está preso fazendo justiça violenta a um implacável Senhor do Crime e seus capangas que invadem o shopping da cidade.",
-   "url": "https://www.ingresso.com/filme/noite-ainda-mais-infeliz?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "21:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87882106&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "21:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882112&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "21:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882108&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/noite-ainda-mais-infeliz?city=curitiba"
   },
   "f31958": {
    "id": "f31958",
@@ -2528,45 +1886,7 @@
    "classificacao": "12 anos",
    "duracao": "105",
    "sinopse": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordenou a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo",
-   "url": "https://www.ingresso.com/filme/o-nascimento-de-cristo-zero-d-c?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "21:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87882121&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "21:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882126&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "21:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882116&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/o-nascimento-de-cristo-zero-d-c?city=curitiba"
   },
   "f32075": {
    "id": "f32075",
@@ -2581,8 +1901,7 @@
    "classificacao": "14 anos",
    "duracao": "92",
    "sinopse": "No zumbido silencioso de uma ressonância magnética, Rosa (50) é orientada a evocar uma lembrança feliz. Em uma viagem pelo seu subconsciente, ela revisita o passado e reconstrói um episódio que nunca viveu: uma travessia com sua mãe, Dalva, mulher livre e irreverente que chegou a ser presa por matar um homem prestes a cometer um feminicídio. Crescida na ausência da mãe, Rosa carrega culpa e medo d",
-   "url": "https://www.ingresso.com/filme/fiz-um-foguete-imaginando-que-voce-vinha?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/fiz-um-foguete-imaginando-que-voce-vinha?city=curitiba"
   },
   "f32252": {
    "id": "f32252",
@@ -2598,81 +1917,7 @@
    "classificacao": "18 anos",
    "duracao": "90",
    "sinopse": "No terror PSICOPATA VITORIANA, Winifred Notty (Maika Monroe) chega à sombria mansão Ensor House para trabalhar como governanta de uma família. Sua missão é disciplinar as crianças, ensinar bons modos e preservar a história da família, mas por trás do sorriso impecável, Winifred esconde uma mente perturbada e desejos violentos.\nQuando funcionários começam a desaparecer um a um, os donos da casa per",
-   "url": "https://www.ingresso.com/filme/psicopata-vitoriana?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "17:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87834524&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "21:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87834479&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "17:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834482&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "21:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834530&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "17:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834484&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "21:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87834495&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/psicopata-vitoriana?city=curitiba"
   },
   "f33087": {
    "id": "f33087",
@@ -2687,8 +1932,7 @@
    "classificacao": "16 anos",
    "duracao": "98",
    "sinopse": "Um horticultor silencioso que vive uma vida secreta como assassino letal vê sua verdadeira identidade comprometida ao formar uma amizade improvável com uma testemunha de corrupção policial.",
-   "url": "https://www.ingresso.com/filme/a-ultima-entrega?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/a-ultima-entrega?city=curitiba"
   },
   "f33218": {
    "id": "f33218",
@@ -2704,8 +1948,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "127",
    "sinopse": "Alex Serian é um violoncelista talentoso que retorna a Los Angeles após passar duas décadas viajando pelo mundo. Ao revisitar o passado e redescobrir sua conexão com a arte que o guiou a vida toda, Alex embarca em uma jornada de autoconhecimento que promete mudar sua forma de enxergar a si mesmo e o mundo.",
-   "url": "https://www.ingresso.com/filme/behemoth-uma-vida-composta-em-pecas?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/behemoth-uma-vida-composta-em-pecas?city=curitiba"
   },
   "f33685": {
    "id": "f33685",
@@ -2720,8 +1963,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "0",
    "sinopse": "Enquanto os piratas do chapéu de palha navegam pela Grand Line. Chopper foi criticado por Usopp por ele não ser corajoso o suficiente para enfrentar perigos como um verdadeiro pirata. Eles avistam uma ilha próxima, e de acordo com a leitura do mapa de Nami. A ilha é chamada de Ilha da Coroa, que se diz conter um tesouro da coroa. Uma linha de gêiseres irrompeu debaixo do Going Merry. E toda a trip",
-   "url": "https://www.ingresso.com/filme/one-piece-o-reino-de-chopper-na-ilha-dos-animais-estranhos?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/one-piece-o-reino-de-chopper-na-ilha-dos-animais-estranhos?city=curitiba"
   },
   "f33687": {
    "id": "f33687",
@@ -2736,8 +1978,7 @@
    "classificacao": "14 anos",
    "duracao": "135",
    "sinopse": "Rússia, 2022. Quando Gleb, um diretor de empresa bem-sucedido, se vê sitiado por pressões corporativas crescentes e por um mundo cada vez mais instável, o colapso de sua vida cuidadosamente organizada acelera rumo à violência.",
-   "url": "https://www.ingresso.com/filme/minotauro?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/minotauro?city=curitiba"
   },
   "f33717": {
    "id": "f33717",
@@ -2752,297 +1993,7 @@
    "classificacao": "18 anos",
    "duracao": "85",
    "sinopse": "Dirigido por Santiago Dellape, Verão da Lata acompanha o caso que chocou o Rio de Janeiro em 1987. Os policiais Brasa (Babu Santana) e Sandra (Samantha Schmütz) possuem personalidades extremamente opostas, mas terão que se unir no maior caso de suas vidas: uma ameaça vinda do mar. Na história, milhares de latas cheias de maconhas surgem nas margens das praias brasileiras, prestes a transformar o p",
-   "url": "https://www.ingresso.com/filme/verao-da-lata?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87837480&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87882135&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "15:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87882104&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "16:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87837350&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "17:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87882101&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "17:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87882129&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "19:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87882102&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "19:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87882122&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837304&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882110&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "15:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882109&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "16:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837529&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "17:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882125&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "17:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882132&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "19:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882097&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "19:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882105&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837743&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882123&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "15:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882099&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "16:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837324&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "17:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882103&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "17:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882088&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "19:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882117&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "19:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882113&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/verao-da-lata?city=curitiba"
   },
   "f34468": {
    "id": "f34468",
@@ -3058,93 +2009,7 @@
    "classificacao": "14 anos",
    "duracao": "176",
    "sinopse": "Paul Atreides se une a Chani e aos Fremen em uma guerra de vingança contra os conspiradores que destruíram sua família. Diante de uma escolha entre o amor de sua vida e o destino do universo conhecido, ele se esforça para evitar um futuro terrível que só ele pode prever.\n",
-   "url": "https://www.ingresso.com/filme/duna-parte-2-relancamento?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-10",
-     "hora": "17:05",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87742564&partnership=home"
-    },
-    {
-     "data": "2026-12-11",
-     "hora": "17:05",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87742565&partnership=home"
-    },
-    {
-     "data": "2026-12-12",
-     "hora": "17:05",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87742579&partnership=home"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "17:05",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87742567&partnership=home"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "20:30",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87742574&partnership=home"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "17:05",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87742580&partnership=home"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87742563&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/duna-parte-2-relancamento?city=curitiba"
   },
   "f34467": {
    "id": "f34467",
@@ -3159,93 +2024,7 @@
    "classificacao": "14 anos",
    "duracao": "166",
    "sinopse": "Em um futuro distante, planetas são comandados por casas nobres que fazem parte de um império feudal intergalático. Paul Atreides é um jovem homem cuja família toma controle do planeta deserto Arrakis, também conhecido como Duna. Sendo a única fonte da especiaria melange, a substância mais importante do cosmos, Arrakis se prova ser um planeta nem um pouco fácil de governar.",
-   "url": "https://www.ingresso.com/filme/duna-relancamento?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-10",
-     "hora": "13:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87742666&partnership=home"
-    },
-    {
-     "data": "2026-12-11",
-     "hora": "13:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87742668&partnership=home"
-    },
-    {
-     "data": "2026-12-11",
-     "hora": "20:30",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87742669&partnership=home"
-    },
-    {
-     "data": "2026-12-12",
-     "hora": "13:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87742671&partnership=home"
-    },
-    {
-     "data": "2026-12-12",
-     "hora": "20:30",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87742672&partnership=home"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "13:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87742670&partnership=home"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "13:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 38.44,
-     "url": "https://checkout.ingresso.com/?sessionId=87742667&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/duna-relancamento?city=curitiba"
   },
   "f33422": {
    "id": "f33422",
@@ -3260,8 +2039,7 @@
    "classificacao": "Livre",
    "duracao": "90",
    "sinopse": "Em um pântano distante vive Shrek (Mike Myers), um ogro solitário que vê, sem mais nem menos, sua vida ser invadida por uma série de personagens de contos de fada, como três ratos cegos, um grande e malvado lobo e ainda três porcos que não têm um lugar onde morar. Todos eles foram expulsos de seus lares pelo maligno Lorde Farquaad (John Lithgow). Determinado a recuperar a tranquilidade de antes, S",
-   "url": "https://www.ingresso.com/filme/shrek-25-aniversario?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/shrek-25-aniversario?city=curitiba"
   },
   "f33520": {
    "id": "f33520",
@@ -3275,8 +2053,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "118",
    "sinopse": "Comédia baseada em história real sobre um pastor da Sardenha que desafia um poderoso grupo imobiliário que oferece milhões por sua terra. A intenção é construir um resort de luxo, mas ele se recusa a vender e acaba colocando toda a comunidade em pé de guerra, dividida entre a promessa de prosperidade e o medo de perder seu território e seu modo de vida.",
-   "url": "https://www.ingresso.com/filme/a-ultima-praia?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/a-ultima-praia?city=curitiba"
   },
   "f33644": {
    "id": "f33644",
@@ -3291,8 +2068,7 @@
    "classificacao": "18 anos",
    "duracao": "133",
    "sinopse": "As últimas 12 horas da vida de Jesus de Nazaré (James Caviezel). No meio da noite, Jesus é traído por Judas (Luca Lionello) e é preso por soldados no Monte das Oliveiras, sob o comando de religiosos hebreus, que eram liderados por Caifás (Matti Sbraglia). Após ser severamente espancado pelos seus captores, Jesus é entregue para o governador romano na Judéia, Poncio Pilatos (Hristo Shopov), pois só",
-   "url": "https://www.ingresso.com/filme/a-paixao-de-cristo-relancamento?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/a-paixao-de-cristo-relancamento?city=curitiba"
   },
   "f31537": {
    "id": "f31537",
@@ -3308,657 +2084,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "167",
    "sinopse": "Duna: Parte Três adapta o terceiro livro da série escrita por Frank Herbert, \"Duna: Messias\" e se passa 12 anos depois dos acontecimentos da Parte 2, durante o império governado por Paul Atreides (Timothée Chalamet). Apaixonado por Chani (Zendaya) e casado com a Princesa Irulan (Florence Pugh), ele assume totalmente o papel de Lisan al-Gaib, o líder messiânico dos Fremen. Ainda atormentado por vis",
-   "url": "https://www.ingresso.com/filme/duna-parte-3?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "14:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=86895710&partnership=home"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=86922152&partnership=home"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "17:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=86895944&partnership=home"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "18:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "XPLUS",
-      "LEG"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=86922302&partnership=home"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "20:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=86896003&partnership=home"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "21:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87411655&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=86895938&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411660&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "17:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=86895996&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "18:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411661&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "20:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=86895918&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "21:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411650&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "14:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416466&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411183&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "17:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416472&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "18:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411181&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "20:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416439&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "21:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411291&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "14:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416450&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411182&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "17:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416462&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "18:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411226&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "20:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416443&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "21:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411333&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "14:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416459&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411300&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "17:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416468&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "18:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411203&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "20:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416455&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "21:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411215&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "14:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416456&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411254&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "17:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416478&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "18:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411265&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "20:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87416437&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "21:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411301&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "14:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87416464&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411214&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "17:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87416471&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "18:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411321&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "20:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87416473&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "21:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411322&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "14:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87416458&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411309&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "17:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87416460&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "18:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411261&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "20:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87416457&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "21:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411257&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "14:00",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "DUB"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87416444&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "15:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411224&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "17:20",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87416446&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "18:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411290&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "20:40",
-     "cinema": "IMAX Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "IMAX",
-      "LEG"
-     ],
-     "preco": 40.77,
-     "url": "https://checkout.ingresso.com/?sessionId=87416449&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "21:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 4",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411306&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/duna-parte-3?city=curitiba"
   },
   "f30066": {
    "id": "f30066",
@@ -3973,8 +2099,7 @@
    "classificacao": "18 anos",
    "duracao": "90",
    "sinopse": "Nesta assustadora releitura do clássico conto infantil, o boneco de madeira Pinóquio é trazido à vida por forças macabras. Distante da inocência original, sua jornada para se tornar um menino de verdade é marcada por violência e vingança. À medida que Pinóquio persegue brutalmente aqueles que cruzam seu caminho, antigos laços familiares são distorcidos em horrores impensáveis.",
-   "url": "https://www.ingresso.com/filme/pinoquio-maldicao-de-madeira?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/pinoquio-maldicao-de-madeira?city=curitiba"
   },
   "f30202": {
    "id": "f30202",
@@ -3988,117 +2113,7 @@
    "classificacao": "12 anos",
    "duracao": "102",
    "sinopse": "Desta vez o grupo de amigos viaja ao Caribe, mais precisamente até a ilha de San Sábados — que fica entre as ilhas de San Viernes e San Domingos —, para o casamento de Anita, filha de Rocha.",
-   "url": "https://www.ingresso.com/filme/os-farofeiros-3?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "14:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87882130&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "16:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87882137&partnership=home"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "18:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87882133&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "14:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882107&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "16:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882111&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "18:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882115&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "14:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882124&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "16:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882118&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "18:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87882114&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/os-farofeiros-3?city=curitiba"
   },
   "f30406": {
    "id": "f30406",
@@ -4114,8 +2129,7 @@
    "classificacao": "6 anos",
    "duracao": "91",
    "sinopse": "O Gatola da Cartola, o felino mais animado e engraçado da literatura agora embarca numa aventura épica e hilária. Na trama, Gatola enfrenta seu maior desafio até agora no I.I.I.I. (Instituto da Instituição da Imaginação e a Inspiração limitada). Conhecido por seu jeito atrapalhado, Gatola precisa alegrar dois irmãos com dificuldade de se adaptar à nova cidade para onde acabaram de se mudar. Gabby ",
-   "url": "https://www.ingresso.com/filme/o-gatola-da-cartola?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/o-gatola-da-cartola?city=curitiba"
   },
   "f30892": {
    "id": "f30892",
@@ -4130,8 +2144,7 @@
    "classificacao": "18 anos",
    "duracao": "94",
    "sinopse": "Um casal de férias tem sua viagem romântica interrompida quando outro casal— atraente e misterioso — aparece dizendo que alugaram acidentalmente a mesma casa de veraneio isolada à beira do Lago dos Ossos. Eles entram num acordo e decidem compartilhar a mansão, mas tensões inesperadas surgem rapidamente, transformando o retiro íntimo de Sage e Diego numa teia de mentiras e segredos, angústias e pes",
-   "url": "https://www.ingresso.com/filme/lago-dos-ossos?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/lago-dos-ossos?city=curitiba"
   },
   "f31308": {
    "id": "f31308",
@@ -4146,8 +2159,7 @@
    "classificacao": "16 anos",
    "duracao": "99",
    "sinopse": "O transportador de elite Hank Malone embarca em uma missão urgente: entregar um órgão vital para salvar a vida de uma garotinha de 7 anos. O que parecia ser uma tarefa direta logo se transforma em uma corrida contra o tempo, quando uma perigosa organização criminosa entra em cena.",
-   "url": "https://www.ingresso.com/filme/tres-horas-para-viver?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/tres-horas-para-viver?city=curitiba"
   },
   "f31533": {
    "id": "f31533",
@@ -4163,8 +2175,7 @@
    "classificacao": "18 anos",
    "duracao": "108",
    "sinopse": "Matt Hagen é um jovem de Gotham cuja rápida ascensão como astro de Hollywood é interrompida quando um criminoso o deixa gravemente desfigurado. Abandonado e desesperado, ele procura um tratamento experimental capaz de restaurar sua aparência. O procedimento funciona, mas provoca consequências inesperadas que afetam sua percepção da realidade e o conduzem por um caminho destrutivo de vingança.",
-   "url": "https://www.ingresso.com/filme/cara-de-barro?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/cara-de-barro?city=curitiba"
   },
   "f31673": {
    "id": "f31673",
@@ -4178,8 +2189,7 @@
    "classificacao": "12 anos",
    "duracao": "117",
    "sinopse": "Uma nova adaptação de\"Um Conto de Natal\", de Charles Dickens. Na véspera de Natal, o avarento Ebenezer Scrooge recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos espíritos do Natal Passado, Presente e Futuro. As aparições o obrigam a confrontar sua própria vida e oferecem uma chance de redenção.",
-   "url": "https://www.ingresso.com/filme/ebenezer-e-os-fantasmas-do-natal?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/ebenezer-e-os-fantasmas-do-natal?city=curitiba"
   },
   "f32109": {
    "id": "f32109",
@@ -4193,8 +2203,7 @@
    "classificacao": "14 anos",
    "duracao": "106",
    "sinopse": "Arrasada após a morte trágica de sua melhor amiga, Gabriela descobre que ela deixou um presente de despedida inesperado: dez cartas com desafios para ajudá-la a superar o luto.",
-   "url": "https://www.ingresso.com/filme/as-dez-vantagens-de-morrer-depois-de-voce?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/as-dez-vantagens-de-morrer-depois-de-voce?city=curitiba"
   },
   "f32251": {
    "id": "f32251",
@@ -4208,8 +2217,7 @@
    "classificacao": "14 anos",
    "duracao": "93",
    "sinopse": "Gugu é um menino de 12 anos apaixonado por futebol, que vive com a avó Dilma, uma professora aposentada que o criou de forma livre e afetuosa, em uma vida com segurança e criatividade. Menos em sua relação com o pai Batista, feita de ausências, expectativas e afetos não ditos. Agora Gugu vive seu primeiro desafio quando precisa encarar a possibilidade de morar com ele. ",
-   "url": "https://www.ingresso.com/filme/feito-pipa?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/feito-pipa?city=curitiba"
   },
   "f32656": {
    "id": "f32656",
@@ -4224,8 +2232,7 @@
    "classificacao": "10 anos",
    "duracao": "123",
    "sinopse": "A Virada: Ignição da Alma é um remake brasileiro do filme dos Irmãos Kendrick, ambientado no Rio de Janeiro. A história acompanha Noah Silva, um vendedor de carros usados carismático, cuja vida começa a desmoronar após sua postura “a qualquer custo” cobrar um preço alto em casa e no trabalho. Confrontado por uma série de alertas, ele embarca em uma jornada de reconciliação e transformação pessoal,",
-   "url": "https://www.ingresso.com/filme/a-virada-ignicao-da-alma?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/a-virada-ignicao-da-alma?city=curitiba"
   },
   "f32814": {
    "id": "f32814",
@@ -4242,8 +2249,7 @@
    "classificacao": "14 anos",
    "duracao": "130",
    "sinopse": "Existe um bosque escondido logo depois da cidade, um lugar que não aparece em nenhum mapa e de onde dizem que ninguém volta. É para lá que uma revoada de corvos leva o irmão de Prue (Giulia Benite), enviados por uma feiticeira que precisa dele para seus planos sombrios. Sem pensar duas vezes, Prue parte para o Bosque Selvagem para salvá-lo, ao lado do amigo Curtis. Lá dentro, os dois encontram um ",
-   "url": "https://www.ingresso.com/filme/o-bosque-selvagem?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/o-bosque-selvagem?city=curitiba"
   },
   "f32937": {
    "id": "f32937",
@@ -4260,8 +2266,7 @@
    "classificacao": "16 anos",
    "duracao": "90",
    "sinopse": "Um grupo de assaltantes extremamente habilidosos transforma seus roubos em espetáculo ao transmitir as ações pelas redes sociais. A fama viral da quadrilha chama a atenção de um veterano agente do FBI e de uma brilhante engenheira de software, que iniciam uma intensa caça digital aos criminosos. Enquanto a perseguição se aproxima, os ladrões planejam seu golpe mais ambicioso.",
-   "url": "https://www.ingresso.com/filme/como-roubar-um-banco?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/como-roubar-um-banco?city=curitiba"
   },
   "f33172": {
    "id": "f33172",
@@ -4277,8 +2282,7 @@
    "classificacao": "16 anos",
    "duracao": "125",
    "sinopse": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal.\nNo momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante. Não há uma terceira vez. Tudo acaba a",
-   "url": "https://www.ingresso.com/filme/godzilla-minus-zero?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/godzilla-minus-zero?city=curitiba"
   },
   "f33421": {
    "id": "f33421",
@@ -4294,8 +2298,7 @@
    "classificacao": "14 anos",
    "duracao": "106",
    "sinopse": "Brian O'Conner, um policial de Los Angeles, deve decidir onde realmente reside sua lealdade quando ele se apaixona pelo mundo das corridas de rua que foi enviado disfarçado para acabar.",
-   "url": "https://www.ingresso.com/filme/velozes-e-furiosos-25-aniversario?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/velozes-e-furiosos-25-aniversario?city=curitiba"
   },
   "f33624": {
    "id": "f33624",
@@ -4311,8 +2314,7 @@
    "classificacao": "16 anos",
    "duracao": "103",
    "sinopse": "Uma equipe de jovens médicos embarca em uma missão humanitária na Floresta Amazônica. A chegada do grupo desperta uma antiga força da região: a Boiúna, criatura inspirada na lenda amazônica da cobra-grande. Em meio à selva, eles precisam lutar pela sobrevivência contra um predador que domina tanto a terra quanto as águas.",
-   "url": "https://www.ingresso.com/filme/boiuna-terror-no-amazonas?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/boiuna-terror-no-amazonas?city=curitiba"
   },
   "f25347": {
    "id": "f25347",
@@ -4327,1693 +2329,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "165",
    "sinopse": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
-   "url": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87336447&partnership=home"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 47.76,
-     "url": "https://checkout.ingresso.com/?sessionId=87336642&partnership=home"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87336665&partnership=home"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87336883&partnership=home"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87336664&partnership=home"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 2",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87247028&partnership=home"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 54.75,
-     "url": "https://checkout.ingresso.com/?sessionId=87247090&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87336656&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87336659&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87336479&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "3D",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87336862&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87336666&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87336648&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87336660&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "17:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87336475&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "17:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "3D",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87336904&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "18:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87336662&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "19:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87336639&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "20:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87336663&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87336452&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "3D",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87336865&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "22:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87336658&partnership=home"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "22:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 50.09,
-     "url": "https://checkout.ingresso.com/?sessionId=87336643&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "12:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411286&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "13:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411189&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411198&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411247&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "15:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411256&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "15:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411199&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "16:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411305&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "17:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411201&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "17:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411245&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "18:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411193&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "19:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411195&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "20:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411344&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411187&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411253&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "22:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411216&partnership=home"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "22:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411235&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "12:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411289&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "13:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411263&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411186&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411346&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "15:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411200&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "15:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411288&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "16:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411330&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "17:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411292&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "17:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411297&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "18:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411248&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "19:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411285&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "20:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411250&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411332&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411251&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "22:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411349&partnership=home"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "22:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411255&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "12:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411307&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "13:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411336&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411318&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411283&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "15:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411339&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "15:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411204&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "16:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411207&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "17:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411299&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "17:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411206&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "18:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411268&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "19:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411219&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "20:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411304&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411328&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411211&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "22:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411337&partnership=home"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "22:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411260&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "12:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411338&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "13:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411227&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411225&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411217&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "15:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411218&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "15:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411262&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "16:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411317&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "17:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411335&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "17:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411303&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "18:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411222&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "19:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411223&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "20:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411209&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411340&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411295&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "22:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87411213&partnership=home"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "22:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 60.57,
-     "url": "https://checkout.ingresso.com/?sessionId=87411310&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "12:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 36.11,
-     "url": "https://checkout.ingresso.com/?sessionId=87411308&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "13:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411319&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411275&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411221&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "15:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411298&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "15:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 36.11,
-     "url": "https://checkout.ingresso.com/?sessionId=87411208&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "16:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411320&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "17:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411334&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "17:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411282&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "18:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411274&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "19:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 36.11,
-     "url": "https://checkout.ingresso.com/?sessionId=87411220&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "20:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411210&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411239&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411312&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "22:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87411279&partnership=home"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "22:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 36.11,
-     "url": "https://checkout.ingresso.com/?sessionId=87411243&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "12:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 51.26,
-     "url": "https://checkout.ingresso.com/?sessionId=87411264&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "13:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411284&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411314&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411324&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "15:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411212&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "15:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 51.26,
-     "url": "https://checkout.ingresso.com/?sessionId=87411229&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "16:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411296&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "17:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411327&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "17:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411281&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "18:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411280&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "19:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 51.26,
-     "url": "https://checkout.ingresso.com/?sessionId=87411259&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "20:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411236&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411276&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411238&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "22:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411329&partnership=home"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "22:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 51.26,
-     "url": "https://checkout.ingresso.com/?sessionId=87411258&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "12:15",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 51.26,
-     "url": "https://checkout.ingresso.com/?sessionId=87411228&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "13:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411315&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411326&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "14:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411331&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "15:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411267&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "15:40",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 51.26,
-     "url": "https://checkout.ingresso.com/?sessionId=87411341&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "16:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411348&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "17:25",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411325&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "17:55",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411287&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "18:45",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411316&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "19:05",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 51.26,
-     "url": "https://checkout.ingresso.com/?sessionId=87411293&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "20:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 7",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411294&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "20:50",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 1",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411347&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "21:20",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411313&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "22:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 5",
-     "tipos": [
-      "INFINITY VISION",
-      "LEG"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87411277&partnership=home"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "22:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 3",
-     "tipos": [
-      "3D",
-      "XPLUS",
-      "INFINITY VISION",
-      "DUB"
-     ],
-     "preco": 51.26,
-     "url": "https://checkout.ingresso.com/?sessionId=87410433&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=curitiba"
   },
   "f34380": {
    "id": "f34380",
@@ -6027,21 +2343,7 @@
    "classificacao": "A12",
    "duracao": "195",
    "sinopse": "Encerre o ano com chave de ouro: BTS AO VIVO nos cinemas. A jornada que quebrou recordes continua: a histórica turnê do BTS pela Ásia chega às telonas. Acompanhe o BTS no grande show de encerramento do ano em Jacarta, em dezembro, e curta as apresentações de tirar o fôlego e a energia eletrizante da turnê em estádios do grupo. Não perca a chance de vivenciar a BTS WORLD TOUR 'ARIRANG' em toda a su",
-   "url": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "14:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 6",
-     "tipos": [
-      "2D",
-      "LEG"
-     ],
-     "preco": 97.85,
-     "url": "https://checkout.ingresso.com/?sessionId=87603009&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=curitiba"
   },
   "f34411": {
    "id": "f34411",
@@ -6055,8 +2357,7 @@
    "classificacao": "6 anos",
    "duracao": "76",
    "sinopse": "Malu, uma jovem tatu-mulita, desafia regras para salvar sua comunidade da seca. Determinada a provar seu valor como construtora, ela enfrenta seu chefe e um perigoso caçador humano. Em sua jornada pelo mundo exterior, faz alianças improváveis e lidera um plano ousado de resgate e reconstrução da toca dos tatus.",
-   "url": "https://www.ingresso.com/filme/malu-tatu?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/malu-tatu?city=curitiba"
   },
   "f33513": {
    "id": "f33513",
@@ -6071,8 +2372,7 @@
    "classificacao": "14 anos",
    "duracao": "146",
    "sinopse": "A trama dará continuidade a história de Katniss Everdeen, depois que os tributos do Distrito 12 vencem os jogos. Em Jogos Vorazes - Em Chamas, enquanto uma rebelião contra a opressiva Capital é iniciada, Katniss e Peeta são obrigados a participar de uma edição especial dos Jogos Vorazes, o Massacre Quaternário, que acontece a cada 25 anos.",
-   "url": "https://www.ingresso.com/filme/jogos-vorazes-em-chamas-relancamento?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/jogos-vorazes-em-chamas-relancamento?city=curitiba"
   },
   "f33790": {
    "id": "f33790",
@@ -6086,8 +2386,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "99",
    "sinopse": "“O Sertão das Nossas Memórias” é um road movie que vai do Rio de Janeiro ao sertão da Bahia, num trajeto de dois mil quilômetros, revisitar com a ajuda de três sobreviventes um massacre ocorrido durante a ditadura militar. A repressão estava à procura do Capitão Carlos Lamarca, considerado inimigo público número um da ditadura. Junto com Lamarca e outros também foi assassinado José Campos Barreto ",
-   "url": "https://www.ingresso.com/filme/o-sertao-das-nossas-memorias?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/o-sertao-das-nossas-memorias?city=curitiba"
   },
   "f34511": {
    "id": "f34511",
@@ -6101,8 +2400,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "135",
    "sinopse": "RAYE é compositora, contadora de histórias e, às vezes, alguém que pensa demais nas coisas. Ela escreve sobre amor, perda, fé, alegria e o estranho teatro de ser humano — muitas vezes, tudo ao mesmo tempo. Uma das artistas mais aclamadas do mundo, a cantora e compositora nascida no sul de Londres fez história em 2024 ao conquistar seis prêmios BRIT em uma única noite — o maior número já alcançado ",
-   "url": "https://www.ingresso.com/filme/this-symphony-may-contain-hope?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/this-symphony-may-contain-hope?city=curitiba"
   },
   "f34435": {
    "id": "f34435",
@@ -6116,8 +2414,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "62",
    "sinopse": "Em busca das paisagens ideais para seu próximo longa-metragem, Andrei Tarkovsky percorre a Itália ao lado do roteirista Tonino Guerra. Entre vilarejos históricos, construções antigas e cenários naturais, os dois conversam sobre cinema, arte e o papel do artista, revelando as ideias e inquietações que acompanhariam a realização de \"Nostalgia\", penúltimo filme de Tarkovsky. Um registro precioso do p",
-   "url": "https://www.ingresso.com/filme/tarkovsky-tempo-de-viagem?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/tarkovsky-tempo-de-viagem?city=curitiba"
   },
   "f25461": {
    "id": "f25461",
@@ -6133,8 +2430,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "85",
    "sinopse": "Um filme de ficção científica e suspense que nos apresenta um futuro assustadoramente possível, onde as coisas saíram ainda mais do controle e o que seria apenas uma “quarentena” virou o novo e totalmente bizarro normal.",
-   "url": "https://www.ingresso.com/filme/ciclo?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/ciclo?city=curitiba"
   },
   "f31049": {
    "id": "f31049",
@@ -6149,8 +2445,7 @@
    "classificacao": "12 anos",
    "duracao": "97",
    "sinopse": "Documentário que mergulha na obra de Carlos Diegues, cineasta que retratou a história e o espírito do Brasil desde 1961. O longa navega entre os filmes dele e sua trajetória pessoal. Trechos das obras são intercalados com entrevistas do diretor. Acompanhamos a evolução de seu cinema e de seu discurso, costurando esse diálogo com imagens inéditas da última filmagem de Diegues em Deus Ainda é Brasil",
-   "url": "https://www.ingresso.com/filme/para-vigo-me-voy?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/para-vigo-me-voy?city=curitiba"
   },
   "f31051": {
    "id": "f31051",
@@ -6165,8 +2460,7 @@
    "classificacao": "10 anos",
    "duracao": "70",
    "sinopse": "É bem normal dizerem que 'uma em mil' são as chances de uma pessoa nascer com Down. Este filme é dirigido por dois irmãos, e o mais jovem tem a síndrome. Juntos, eles tentam entender por que um deles nunca trocou uma lâmpada na vida e descobrem o que a invenção do rádio tem a ver com a invenção da escada. Isso mesmo, este não é um filme normal.",
-   "url": "https://www.ingresso.com/filme/uma-em-mil?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/uma-em-mil?city=curitiba"
   },
   "f33447": {
    "id": "f33447",
@@ -6180,8 +2474,7 @@
    "classificacao": "12 anos",
    "duracao": "104",
    "sinopse": "Amadeo é um jovem africano sensível e genial que inventa a câmera fotográfica antes dos europeus. Tudo sobre sua invenção seria mais fácil e maravilhoso se não tivesse acontecido no século XIX no Brasil — o último país das Américas a abolir a escravidão. Amadeo nutre uma paixão proibida por Linda, uma jovem idealista apaixonada pela ciência e pela arte. Para aliviar as dores desse amor, o jovem ci",
-   "url": "https://www.ingresso.com/filme/amadeo-e-o-hipotetico-mundo-novo?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/amadeo-e-o-hipotetico-mundo-novo?city=curitiba"
   },
   "f34525": {
    "id": "f34525",
@@ -6196,8 +2489,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "119",
    "sinopse": "Em um mundo futuro de humanos e alienígenas, Raymund Gunn persegue sua paixão como o último detetive particular humano.",
-   "url": "https://www.ingresso.com/filme/ray-gunn?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/ray-gunn?city=curitiba"
   },
   "f34527": {
    "id": "f34527",
@@ -6213,8 +2505,7 @@
    "classificacao": "18 anos",
    "duracao": "111",
    "sinopse": "Na França de 1631, durante o violento regime católico em luta contra os protestantes, uma madre-superiora começa a atribuir suas fantasias sexuais com o mais proeminente padre do vilarejo a possessão demoníaca. Adversários políticos do sacerdote, Grandier, decidem aproveitar a oportunidade para tirá-lo do poder para sempre. É quando entram em cena os horrores da Santa Inquisição.",
-   "url": "https://www.ingresso.com/filme/os-demonios-relancamento?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/os-demonios-relancamento?city=curitiba"
   },
   "f33798": {
    "id": "f33798",
@@ -6228,8 +2519,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "81",
    "sinopse": "Tereza é mãe solo e se divide entre dar aulas de dança e cuidar da filha, Pina, contando apenas com ajuda do pai idoso. Ela vê a vida virar de cabeça para baixo quando a filha entra num reality de talentos mirins. Pina quer chegar à final, no Rio de Janeiro, desejando retornar para a sua cidade natal. Enquanto ensaiam, a menina reacende na mãe sonhos do passado.",
-   "url": "https://www.ingresso.com/filme/talisma?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/talisma?city=curitiba"
   },
   "f30959": {
    "id": "f30959",
@@ -6243,8 +2533,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "92",
    "sinopse": "Marie, uma pastora marfinense e ex-jornalista, vive na Tunísia há dez anos. Sua casa torna-se refúgio para Naney, uma jovem mãe em busca de um futuro melhor, e Jolie, uma estudante determinada que carrega as esperanças de sua família. A chegada de uma menina órfã desafia seu senso de solidariedade em um clima social tenso, revelando tanto sua fragilidade quanto sua força.",
-   "url": "https://www.ingresso.com/filme/paraiso-prometido?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/paraiso-prometido?city=curitiba"
   },
   "f34528": {
    "id": "f34528",
@@ -6259,8 +2548,7 @@
    "classificacao": "14 anos",
    "duracao": "124",
    "sinopse": "Todo dia um homem visita uma senhora com sérios problemas de saúde que prejudicaram irreversivelmente sua memória. Em cada uma destas visitas, ele lê para ela um capítulo de uma linda história de amor, que começa assim: \"Noah era um jovem operário numa pequena cidade. Allie era uma garota rica e culta da capital. Eles se conheceram num parque de diversões e, apaixonados, viveram o mais intenso ver",
-   "url": "https://www.ingresso.com/filme/diario-de-uma-paixao-relancamento?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/diario-de-uma-paixao-relancamento?city=curitiba"
   },
   "f34529": {
    "id": "f34529",
@@ -6275,8 +2563,7 @@
    "classificacao": "14 anos",
    "duracao": "100",
    "sinopse": "Jesse, um jovem americano, e Celine, uma francesa, se conhecem no trem para Paris e iniciam uma conversa que os leva a fazer uma escala em Viena e passar um pouco mais de tempo juntos.",
-   "url": "https://www.ingresso.com/filme/antes-do-amanhecer-relancamento?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/antes-do-amanhecer-relancamento?city=curitiba"
   },
   "f34531": {
    "id": "f34531",
@@ -6291,8 +2578,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "125",
    "sinopse": "Em um filme que reúne dois episódios estendidos de One Piece, os Chapéus de Palha enfrentam piratas para recuperar o Going Merry, enquanto Chopper vive uma aventura em uma ilha de animais estranhos, onde é considerado rei e precisa proteger seus novos amigos. Antes do longa, será exibido o curta-metragem Mire! O Rei do Beisebol Pirata. ",
-   "url": "https://www.ingresso.com/filme/one-piece-aventura-em-dobro?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/one-piece-aventura-em-dobro?city=curitiba"
   },
   "f34530": {
    "id": "f34530",
@@ -6306,8 +2592,7 @@
    "classificacao": "12 anos",
    "duracao": "138",
    "sinopse": "Amanda Woods e Iris Simpkins estão desesperadas por mudanças de ares depois de uma série de problemas com os homens. Numa troca de residências temporária, Amanda viaja para Londres, enquanto Iris parte para Los Angeles, cidades que não conhecem, mas onde rapidamente se integram.",
-   "url": "https://www.ingresso.com/filme/o-amor-nao-tira-ferias-relancamento?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/o-amor-nao-tira-ferias-relancamento?city=curitiba"
   },
   "f34532": {
    "id": "f34532",
@@ -6321,8 +2606,7 @@
    "classificacao": "12 anos",
    "duracao": "97",
    "sinopse": "Filmado ao longo de quatro anos, o documentário acompanha o cotidiano dos moradores de uma comunidade que luta para ser urbanizada, formada por duas favelas e um conjunto habitacional na zona oeste de São Paulo. Essa urbanização gera resistência dos moradores da área mais valorizada do bairro, num movimento conhecido como “Not In My Backyard”.",
-   "url": "https://www.ingresso.com/filme/intervencao?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/intervencao?city=curitiba"
   },
   "f34533": {
    "id": "f34533",
@@ -6336,8 +2620,7 @@
    "classificacao": "14 anos",
    "duracao": "109",
    "sinopse": "Refletidas por um globo espelhado, seis ícones das noites pernambucanas revisitam seus passados e revivem suas mais íntimas memórias. Pioneiras de uma revolução ainda em curso, elas são e sempre serão Filhas da Noite.",
-   "url": "https://www.ingresso.com/filme/filhas-da-noite?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/filhas-da-noite?city=curitiba"
   },
   "f34265": {
    "id": "f34265",
@@ -6351,8 +2634,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "85",
    "sinopse": "Sob a terra de um cemitério em São Paulo, os mortos sem nome insistem em permanecer. Uma vala comum criada nos anos 1970, o silêncio que ainda envolve um massacre policial ocorrido nos anos 2000 e um laboratório forense ameaçado de fechamento revelam um país onde o esquecimento faz parte da paisagem. Em meio a esse projeto de apagamento, três mulheres desafiam o silêncio em busca da memória, da ve",
-   "url": "https://www.ingresso.com/filme/sobre-memoria-e-esquecimento?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/sobre-memoria-e-esquecimento?city=curitiba"
   },
   "f34541": {
    "id": "f34541",
@@ -6369,45 +2651,7 @@
    "classificacao": "12 anos",
    "duracao": "151",
    "sinopse": "Após o fenômeno global de Homem-Aranha: Sem Volta Para Casa, Homem-Aranha: Um Novo Dia marca um capítulo totalmente novo para Peter Parker e o Homem-Aranha. Quatro anos se passaram desde os eventos de Sem Volta Para Casa, e Peter agora é um adulto vivendo completamente sozinho, tendo se apagado voluntariamente da vida e das memórias de quem ama. Combatendo o crime em uma Nova York que já não sabe ",
-   "url": "https://www.ingresso.com/filme/homem-aranha-um-novo-novo-dia-versao-estendida?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "18:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 33.78,
-     "url": "https://checkout.ingresso.com/?sessionId=87837310&partnership=home"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "18:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837309&partnership=home"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "18:10",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "DUB"
-     ],
-     "preco": 43.1,
-     "url": "https://checkout.ingresso.com/?sessionId=87837296&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/homem-aranha-um-novo-novo-dia-versao-estendida?city=curitiba"
   },
   "f34551": {
    "id": "f34551",
@@ -6424,8 +2668,7 @@
    "classificacao": "16 anos",
    "duracao": "135",
    "sinopse": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal.\nNo momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante. Não há uma terceira vez. Tudo acaba a",
-   "url": "https://www.ingresso.com/filme/godzilla-minus-zero-c?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/godzilla-minus-zero-c?city=curitiba"
   },
   "f30652": {
    "id": "f30652",
@@ -6439,8 +2682,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "98",
    "sinopse": "Neste novo capítulo, Red, o famoso pássaro irritado, enfrentará seu maior desafio até agora: sobreviver à paternidade enquanto salva o mundo. ",
-   "url": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=curitiba"
   },
   "f34141": {
    "id": "f34141",
@@ -6455,8 +2697,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "127",
    "sinopse": "Em 1916, em plena Primeira Guerra Mundial, o jovem soldado belga Pierre é enviado para o brutal fronte de batalha das trincheiras. Para tentar manter a sanidade, ele decide juntar-se a uma trupe de teatro improvisada nos bastidores da linha inimiga. Lá, Pierre conhece Francis, o líder criativo do grupo, e os dois acabam desenvolvendo uma intensa e secreta história de amor.  ",
-   "url": "https://www.ingresso.com/filme/covarde?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/covarde?city=curitiba"
   },
   "f34436": {
    "id": "f34436",
@@ -6471,8 +2712,7 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "85",
    "sinopse": "Na remota Patagônia chilena, Ingrid e Franz, sobreviventes da Colônia Dignidad, tentam viver o presente enquanto enfrentam o medo de que as lembranças do passado desapareçam. Entrelaçando depoimentos documentais e uma narrativa ficcional sobre culpa e busca por perdão, o filme revisita as feridas deixadas por um dos capítulos mais sombrios da história recente do Chile.",
-   "url": "https://www.ingresso.com/filme/uivo-de-inverno?city=curitiba",
-   "sessoes": []
+   "url": "https://www.ingresso.com/filme/uivo-de-inverno?city=curitiba"
   },
   "f30641": {
    "id": "f30641",
@@ -6486,204 +2726,82 @@
    "classificacao": "Verifique a Classificação",
    "duracao": "0",
    "sinopse": "A líder de uma casa espiritual nas zonas umbralinas enfrenta os abismos mais sombrios para resgatar espíritos arrependidos e salvar sua alma gêmea perdida nas trevas.",
-   "url": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=curitiba",
-   "sessoes": [
-    {
-     "data": "2027-01-20",
-     "hora": "16:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87883227&partnership=home"
-    },
-    {
-     "data": "2027-01-20",
-     "hora": "19:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87883176&partnership=home"
-    },
-    {
-     "data": "2027-01-21",
-     "hora": "16:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87883145&partnership=home"
-    },
-    {
-     "data": "2027-01-21",
-     "hora": "19:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87883175&partnership=home"
-    },
-    {
-     "data": "2027-01-22",
-     "hora": "16:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87883147&partnership=home"
-    },
-    {
-     "data": "2027-01-22",
-     "hora": "19:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87883157&partnership=home"
-    },
-    {
-     "data": "2027-01-23",
-     "hora": "16:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87883139&partnership=home"
-    },
-    {
-     "data": "2027-01-23",
-     "hora": "19:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87883213&partnership=home"
-    },
-    {
-     "data": "2027-01-24",
-     "hora": "16:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87883169&partnership=home"
-    },
-    {
-     "data": "2027-01-24",
-     "hora": "19:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 57.08,
-     "url": "https://checkout.ingresso.com/?sessionId=87883162&partnership=home"
-    },
-    {
-     "data": "2027-01-25",
-     "hora": "16:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87883222&partnership=home"
-    },
-    {
-     "data": "2027-01-25",
-     "hora": "19:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 34.95,
-     "url": "https://checkout.ingresso.com/?sessionId=87883156&partnership=home"
-    },
-    {
-     "data": "2027-01-26",
-     "hora": "16:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87883101&partnership=home"
-    },
-    {
-     "data": "2027-01-26",
-     "hora": "19:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87883154&partnership=home"
-    },
-    {
-     "data": "2027-01-27",
-     "hora": "16:30",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87883114&partnership=home"
-    },
-    {
-     "data": "2027-01-27",
-     "hora": "19:00",
-     "cinema": "UCI Palladium",
-     "sala": "Sala 8",
-     "tipos": [
-      "2D",
-      "NAC"
-     ],
-     "preco": 45.43,
-     "url": "https://checkout.ingresso.com/?sessionId=87883212&partnership=home"
-    }
-   ]
+   "url": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=curitiba"
+  },
+  "f32597": {
+   "id": "f32597",
+   "titulo": "Cavalo Selvagem Nove",
+   "tituloOriginal": "Wild Horse Nine",
+   "data": "2026-11-05",
+   "generos": [
+    "Drama"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/cavalo-selvagem-nove/0028ed8d-72cf-472f-a740-1c5037f245f2.webp",
+   "classificacao": "16 anos",
+   "duracao": "116",
+   "sinopse": "Pouco antes do golpe de Estado no Chile em 1973, dois agentes da CIA são enviados de Santiago para a Ilha de Páscoa em uma missão de teste de confiança. Entre as famosas estátuas que são o marco da ilha, conhecidas como muais, eles enfrentam passados sombrios e conspirações, enquanto o envolvimento de um dos agentes com estudantes rebeldes ameaça arruinar a viagem. Uma afiada combinação de thrille",
+   "url": "https://www.ingresso.com/filme/cavalo-selvagem-nove?city=curitiba"
+  },
+  "f33754": {
+   "id": "f33754",
+   "titulo": "Alucinação",
+   "tituloOriginal": "Alucinação",
+   "data": "2026-11-26",
+   "generos": [
+    "Documentário"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/alucinacao/89d93adf-138b-4edf-ae21-4eda9829c63e.webp",
+   "classificacao": "14 anos",
+   "duracao": "73",
+   "sinopse": "O documentário parte do icônico álbum Alucinação, lançado por Belchior em 1976, para construir uma crônica do Brasil dos anos 1970. A obra revisita uma geração que sonhava transformar o mundo, mas que acabou impactada pela repressão das ditaduras ou incorporada às lógicas do mercado e do poder.",
+   "url": "https://www.ingresso.com/filme/alucinacao?city=curitiba"
+  },
+  "f30636": {
+   "id": "f30636",
+   "titulo": "100 Dias",
+   "tituloOriginal": "100 Dias",
+   "data": "2026-10-29",
+   "generos": [
+    "Aventura",
+    "Drama"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/100-dias/566367c3-5e8b-4330-b1c9-57cf7faca732.webp",
+   "classificacao": "12 anos",
+   "duracao": "116",
+   "sinopse": "Sozinho em um pequeno barco, Amyr Klink desafia o Atlântico Sul a remo e escreve uma história que nunca havia sido tentada. A travessia entre a África e o Brasil se transforma em uma batalha contra o medo, a solidão e os próprios limites. Enquanto o corpo resiste ao mar, a mente enfrenta memórias, conflitos familiares e escolhas que moldaram quem ele é. Mais do que cruzar um oceano, Amyr precisa a",
+   "url": "https://www.ingresso.com/filme/100-dias?city=curitiba"
+  },
+  "f30640": {
+   "id": "f30640",
+   "titulo": "Se Eu Fosse Você 3",
+   "tituloOriginal": "Se Eu Fosse Você 3",
+   "data": "2026-10-08",
+   "generos": [
+    "Comédia"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/se-eu-fosse-voce-3/7eaabb7f-36a2-4bb7-88a6-f775ac114efe.webp",
+   "classificacao": "10 anos",
+   "duracao": "92",
+   "sinopse": "Duas décadas depois da última troca de corpos, Cláudio e Helena vivem uma nova fase da vida ao lado da filha Bia, agora adulta e casada. Tudo parece em equilíbrio até que uma situação inesperada abala a dinâmica da família e coloca as relações à prova. Quando o raio parece cair mais uma vez no mesmo lugar, a família toda é levada a encarar um novo desafio: aprender a se colocar no lugar do outro… ",
+   "url": "https://www.ingresso.com/filme/se-eu-fosse-voce-3?city=curitiba"
+  },
+  "f32104": {
+   "id": "f32104",
+   "titulo": "Um Tio Quase Perfeito 3",
+   "tituloOriginal": "Um Tio Quase Perfeito 3",
+   "data": "2026-10-08",
+   "generos": [
+    "Comédia",
+    "Infantil"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/um-tio-quase-perfeito-3/a183a624-c227-4605-8df5-65e735fd62bd.webp",
+   "classificacao": "6 anos",
+   "duracao": "94",
+   "sinopse": "Tio Tony está se sentindo cada vez mais abandonado pelos sobrinhos, que cresceram e estão independentes. Até que um dia uma surpresa vira sua vida de cabeça para baixo: um bebê é deixado na porta de sua casa. Sem saber o que fazer, ele aciona os sobrinhos e, juntos, eles criam planos mirabolantes para encontrar os pais da criança. O que Tony não esperava é que entre noites em claro, choro e papinh",
+   "url": "https://www.ingresso.com/filme/um-tio-quase-perfeito-3?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-07T09:42:11-03:00",
+ "atualizadoEm": "2026-12-07T11:45:52-03:00",
  "janelaDias": 30,
  "erro": null
 }

@@ -15,6 +15,7 @@ import sys
 import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import webbrowser
 from datetime import date, datetime, timedelta
@@ -31,8 +32,15 @@ SITE = BASE / "docs"  # mesma pasta que o GitHub Pages publica
 INDEX_PATH = SITE / "index.html"
 
 ING = "https://api-content.ingresso.com/v0"
-CIDADE_CURITIBA = 18
-CINEMAS_PALLADIUM = {"767": "UCI Palladium", "795": "IMAX Palladium"}
+# Cidades cujos cinemas entram na busca "melhor sessão" (id da cidade no Ingresso.com).
+CIDADES_SESSOES = {
+    "18": "Curitiba",
+    "345": "São José dos Pinhais",
+    "443": "Campo Largo",
+    "484": "Fazenda Rio Grande",
+}
+DIAS_DE_SESSOES = 14  # quantos dias de sessões guardar
+COORDS_PATH = BASE / "cinemas_coords.json"  # cache das coordenadas dos cinemas (geocodificadas uma vez)
 
 # Plataformas de streaming consideradas (nome no TVMaze -> nome exibido).
 PLATAFORMAS = {
@@ -168,36 +176,103 @@ def resumo_filme(ev):
         "duracao": ev.get("duration"),
         "sinopse": (ev.get("synopsis") or "")[:400],
         "url": f"https://www.ingresso.com/filme/{ev.get('urlKey')}?city=curitiba",
-        "sessoes": [],
     }
 
 
-def coletar_sessoes_palladium():
-    """Retorna {id_filme: {"evento": {...}, "sessoes": [...]}} para os cinemas do Palladium."""
-    por_filme = {}
-    for cid, nome in CINEMAS_PALLADIUM.items():
+def dentro_do_parana(lat, lng):
+    return -26.8 <= lat <= -22.4 and -54.7 <= lng <= -48.0
+
+
+def geocodificar(consulta):
+    """Endereço -> (lat, lng) pelo OpenStreetMap (Nominatim); None se não achar no Paraná."""
+    url = ("https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=br&q="
+           + urllib.parse.quote(consulta))
+    time.sleep(1.1)  # política do Nominatim: no máximo 1 consulta por segundo
+    try:
+        achados = baixar_json(url)
+    except Exception as e:
+        print(f"[cinemas] falha ao localizar '{consulta}': {e}")
+        return None
+    if achados:
+        lat, lng = float(achados[0]["lat"]), float(achados[0]["lon"])
+        if dentro_do_parana(lat, lng):
+            return lat, lng
+    return None
+
+
+def coordenadas_do_cinema(t, cidade, cache):
+    """Coordenadas de um cinema. As do Ingresso.com às vezes vêm zeradas ou erradas, então
+    o endereço é localizado no OpenStreetMap e o resultado fica guardado em cinemas_coords.json."""
+    if cache.get(t["id"]):
+        return cache[t["id"]]
+    rua = " ".join(x for x in (t.get("address"), t.get("number")) if x).strip()
+    bairro = t.get("neighborhood") or ""
+    coords = None
+    if rua:
+        coords = geocodificar(f"{rua}, {bairro}, {cidade}, PR") or geocodificar(f"{rua}, {cidade}, PR")
+    if not coords:
+        g = t.get("geolocation") or {}
+        if g.get("lat") and dentro_do_parana(g["lat"], g["lng"]):
+            coords = (g["lat"], g["lng"])
+    if not coords and bairro:
+        coords = geocodificar(f"{bairro}, {cidade}, PR")  # aproximado: centro do bairro
+    cache[t["id"]] = list(coords) if coords else None
+    return cache[t["id"]]
+
+
+def coletar_sessoes_regiao(hoje):
+    """Sessões de todos os cinemas das cidades em CIDADES_SESSOES.
+
+    Retorna (sessoes, eventos): sessoes = {"cinemas": {id: {...}}, "filmes": {id_filme: [[...], ...]}}
+    no formato compacto que a página usa, e eventos = {id_filme: dados do filme no Ingresso}.
+    Cada sessão é [id_cinema, "AAAA-MM-DDTHH:MM", sala, tipos, preço, id_da_sessão].
+    """
+    cache = json.loads(COORDS_PATH.read_text(encoding="utf-8")) if COORDS_PATH.exists() else {}
+    limite = (hoje + timedelta(days=DIAS_DE_SESSOES)).isoformat()
+    cinemas, por_filme, eventos = {}, {}, {}
+    for cid, cidade in CIDADES_SESSOES.items():
         try:
-            dias = baixar_json(f"{ING}/sessions/city/{CIDADE_CURITIBA}/theater/{cid}?partnership=home")
+            lista = baixar_json(f"{ING}/theaters/city/{cid}?partnership=home")
         except Exception as e:
-            print(f"[filmes] falha nas sessões de {nome}: {e}")
+            print(f"[sessões] falha ao listar cinemas de {cidade}: {e}")
             continue
-        for dia in dias:
-            for mov in dia.get("movies") or []:
-                reg = por_filme.setdefault("f" + str(mov["id"]), {"evento": mov, "sessoes": []})
-                for sala in mov.get("rooms") or []:
-                    for s in sala.get("sessions") or []:
-                        reg["sessoes"].append({
-                            "data": dia["date"],
-                            "hora": s.get("time"),
-                            "cinema": nome,
-                            "sala": sala.get("name"),
-                            "tipos": [t.get("alias") for t in s.get("types") or [] if t.get("alias")],
-                            "preco": s.get("price"),
-                            "url": s.get("siteURL"),
-                        })
-    for reg in por_filme.values():
-        reg["sessoes"].sort(key=lambda s: (s["data"], s["hora"] or ""))
-    return por_filme
+        lista = lista if isinstance(lista, list) else lista.get("items", [])
+        for t in lista:
+            try:
+                dias = baixar_json(f"{ING}/sessions/city/{cid}/theater/{t['id']}?partnership=home")
+            except Exception as e:
+                print(f"[sessões] falha em {t.get('name')}: {e}")
+                continue
+            total = 0
+            for dia in dias:
+                if not (hoje.isoformat() <= dia["date"] <= limite):
+                    continue
+                for mov in dia.get("movies") or []:
+                    fid = "f" + str(mov["id"])
+                    eventos.setdefault(fid, mov)
+                    for sala in mov.get("rooms") or []:
+                        for sess in sala.get("sessions") or []:
+                            quando = ((sess.get("date") or {}).get("localDate") or "")[:16]
+                            if not quando:
+                                continue
+                            tipos = " ".join(x.get("alias") for x in sess.get("types") or [] if x.get("alias"))
+                            por_filme.setdefault(fid, []).append(
+                                [t["id"], quando, sala.get("name"), tipos, sess.get("price"), sess.get("id")])
+                            total += 1
+            if not total:
+                continue
+            coords = coordenadas_do_cinema(t, cidade, cache)
+            endereco = " ".join(x for x in (t.get("address"), t.get("number")) if x).strip()
+            cinemas[t["id"]] = {
+                "nome": t.get("name", "").strip(),
+                "endereco": ", ".join(x for x in (endereco, t.get("neighborhood"), cidade) if x),
+                "lat": coords[0] if coords else None,
+                "lng": coords[1] if coords else None,
+            }
+    for lista in por_filme.values():
+        lista.sort(key=lambda x: x[1])
+    COORDS_PATH.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    return {"cinemas": cinemas, "filmes": por_filme}, eventos
 
 
 def coletar_filmes(hoje, existentes):
@@ -209,18 +284,18 @@ def coletar_filmes(hoje, existentes):
         if f["data"] and hoje.isoformat() <= f["data"] <= limite:
             achados[f["id"]] = f
 
-    sessoes = coletar_sessoes_palladium()
-    # Filmes já em cartaz no Palladium que ainda não conhecemos: busca a data de estreia.
-    for fid, reg in sessoes.items():
+    sessoes, eventos = coletar_sessoes_regiao(hoje)
+    # Filmes já em cartaz na região que ainda não conhecemos: busca a data de estreia.
+    for fid, mov in eventos.items():
         if fid in achados or fid in existentes:
             continue
         try:
             ev = baixar_json(f"{ING}/events/{fid[1:]}/partnership/home")
             f = resumo_filme(ev)
         except Exception:
-            f = resumo_filme(reg["evento"])
+            f = resumo_filme(mov)
         if not f["data"]:
-            f["data"] = reg["sessoes"][0]["data"] if reg["sessoes"] else hoje.isoformat()
+            f["data"] = sessoes["filmes"][fid][0][1][:10] if sessoes["filmes"].get(fid) else hoje.isoformat()
         if f["data"] < (hoje - timedelta(days=60)).isoformat():
             continue  # reexibições antigas não são lançamentos
         achados[fid] = f
@@ -249,9 +324,8 @@ def aplicar(base, series, filmes, sessoes):
     """Junta o que foi coletado ao histórico já guardado."""
     base["series"].update(series)
     base["filmes"].update(filmes)
-    if sessoes is not None:
-        for fid, f in base["filmes"].items():
-            f["sessoes"] = sessoes.get(fid, {}).get("sessoes", [])
+    for f in base["filmes"].values():
+        f.pop("sessoes", None)  # as sessões agora ficam em sessoes.json (busca por endereço)
 
 
 def atualizar():
@@ -325,6 +399,8 @@ class Handler(BaseHTTPRequestHandler):
         caminho = self.path.split("?")[0]
         if caminho == "/":
             self.enviar(INDEX_PATH.read_bytes(), "text/html; charset=utf-8")
+        elif caminho == "/data/sessoes.json" and (SITE / "data" / "sessoes.json").exists():
+            self.enviar((SITE / "data" / "sessoes.json").read_bytes())
         elif caminho in ARQUIVOS_DO_SITE:
             self.enviar((SITE / caminho[1:]).read_bytes(), ARQUIVOS_DO_SITE[caminho])
         elif caminho == "/api/dados":

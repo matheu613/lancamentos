@@ -61,15 +61,34 @@ section h2 small { color: var(--muted); font-weight: 400; font-size: 13px; }
 .plataforma { display: inline-block; background: var(--accent-soft); color: var(--accent); font-weight: 600; border-radius: 6px; padding: 2px 8px; }
 .visto-btn { flex: none; font-size: 12.5px; padding: 5px 10px; white-space: nowrap; }
 .visto-btn[aria-pressed="true"] { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); font-weight: 600; }
-details { margin-top: 6px; font-size: 13px; }
-summary { cursor: pointer; color: var(--muted); }
-.dia { margin-top: 8px; }
-.dia-nome { font-weight: 600; font-size: 12.5px; margin-bottom: 4px; }
 .sessoes { display: flex; flex-wrap: wrap; gap: 5px; }
 .sessao { border: 1px solid var(--line); border-radius: 6px; padding: 3px 7px; font-size: 12px; color: inherit; text-decoration: none; font-variant-numeric: tabular-nums; }
 .sessao:hover { border-color: var(--accent); }
 .sessao span { color: var(--muted); }
 [hidden] { display: none !important; }
+.buscar-btn { margin-top: 8px; background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; font-size: 13.5px; }
+.buscar-btn:hover { border-color: var(--accent); filter: brightness(1.08); }
+dialog { width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); }
+dialog::backdrop { background: rgb(0 0 0 / .55); }
+.dlg-topo { position: sticky; top: 0; background: var(--surface); display: flex; gap: 10px; align-items: flex-start; padding: 14px 16px 10px; border-bottom: 1px solid var(--line); }
+.dlg-topo h3 { margin: 0; font-size: 16px; flex: 1; line-height: 1.3; }
+.dlg-corpo { padding: 12px 16px 18px; display: flex; flex-direction: column; gap: 12px; }
+.dlg-fechar { flex: none; padding: 4px 10px; }
+.endereco { font-size: 13px; color: var(--muted); }
+.endereco b { color: var(--ink); }
+.endereco button { font-size: 12.5px; padding: 3px 9px; margin-left: 4px; }
+.form-end { display: flex; gap: 8px; }
+.form-end input { flex: 1; min-width: 0; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.dica { font-size: 12px; color: var(--muted); }
+.aviso-busca { font-size: 13.5px; color: var(--accent); }
+.melhor { border: 1px solid var(--accent); background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; }
+.melhor .rotulo { font-size: 12px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .04em; }
+.melhor .principal { font-size: 16px; font-weight: 600; margin-top: 2px; }
+.melhor a.comprar { display: inline-block; margin-top: 8px; background: var(--accent); color: #fff; border-radius: 8px; padding: 6px 12px; text-decoration: none; font-weight: 600; font-size: 13.5px; }
+.cine { border-top: 1px solid var(--line); padding-top: 10px; }
+.cine-nome { font-weight: 600; }
+.cine-dist { color: var(--accent); font-weight: 600; font-size: 13px; white-space: nowrap; }
+.cine-end { font-size: 12.5px; color: var(--muted); margin: 1px 0 6px; }
 .botoes { flex: none; display: flex; flex-direction: column; gap: 6px; }
 .desejo-btn { font-size: 12.5px; padding: 5px 10px; white-space: nowrap; }
 .desejo-btn[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
@@ -127,6 +146,10 @@ summary { cursor: pointer; color: var(--muted); }
   <section id="sec-filmes"><h2>Filmes <small id="cont-filmes"></small></h2><div class="lista" id="filmes"></div></section>
 </main>
 <div id="celular"></div>
+<dialog id="dlg-sessao" aria-labelledby="dlg-titulo">
+  <div class="dlg-topo"><h3 id="dlg-titulo"></h3><button class="dlg-fechar" id="dlg-fechar" aria-label="Fechar">✕</button></div>
+  <div class="dlg-corpo" id="dlg-corpo"></div>
+</dialog>
 <div id="backup" hidden>Seus assistidos ficam salvos só neste aparelho.
   <button id="exportar">Exportar backup</button><button id="importar">Importar backup</button>
   <input id="arquivo" type="file" accept="application/json,.json" hidden>
@@ -214,22 +237,23 @@ function cardSerie(s) {
       el('div', { class: 'onde' }, 'Disponível em ', el('span', { class: 'plataforma' }, s.plataforma))));
 }
 
+// ---- busca da melhor sessão (sessões de Curitiba e região, coletadas pelo GitHub)
+const REGIAO = 'Curitiba, São José dos Pinhais, Campo Largo e Fazenda Rio Grande';
+let sessoes = null;  // { cinemas: {id: {nome, endereco, lat, lng}}, filmes: {id: [[cinema, quando, sala, tipos, preço, idSessão]]} }
+
+function sessoesFuturas(fid) {
+  if (!sessoes) return [];
+  const agora = new Date(Date.now() + 10 * 60 * 1000);  // não sugere sessão que começa em menos de 10 min
+  return (sessoes.filmes[fid] || []).filter(x => new Date(x[1]) >= agora);
+}
 function blocoSessoes(f) {
-  const futuras = f.sessoes.filter(s => s.data >= dados.hoje);
-  if (!futuras.length) return el('div', { class: 'onde' }, el('b', {}, 'Shopping Palladium: '), 'ainda sem sessões disponíveis');
-  const precos = futuras.map(s => s.preco).filter(p => p > 0);
-  const min = Math.min(...precos), max = Math.max(...precos);
-  const faixa = !precos.length ? 'preço não informado' : min === max ? reais(min) : `${reais(min)} a ${reais(max)}`;
-  const porDia = new Map();
-  for (const s of futuras) { if (!porDia.has(s.data)) porDia.set(s.data, []); porDia.get(s.data).push(s); }
+  if (!sessoes) return null;
+  const futuras = sessoesFuturas(f.id);
+  if (!futuras.length) return el('div', { class: 'onde' }, 'Ainda sem sessões em Curitiba e região');
+  const cines = new Set(futuras.map(x => x[0])).size;
   return [
-    el('div', { class: 'onde' }, el('b', {}, 'Shopping Palladium: '), `${futuras.length} ${futuras.length === 1 ? 'sessão' : 'sessões'} em ${porDia.size} ${porDia.size === 1 ? 'dia' : 'dias'}`),
-    el('div', { class: 'onde' }, el('b', {}, 'Ingresso (inteira): '), faixa),
-    el('details', {}, el('summary', {}, 'Ver sessões e horários'),
-      [...porDia].map(([dia, lista]) => el('div', { class: 'dia' },
-        el('div', { class: 'dia-nome' }, dataCurta(dia)),
-        el('div', { class: 'sessoes' }, lista.map(s => el('a', { class: 'sessao', href: s.url, target: '_blank', rel: 'noopener' },
-          s.hora + ' ', el('span', {}, [s.cinema.split(' ')[0], s.sala, ...s.tipos, s.preco > 0 ? reais(s.preco) : null].filter(Boolean).join(' · ')))))))),
+    el('div', { class: 'onde' }, `Em cartaz em ${cines} ${cines === 1 ? 'cinema' : 'cinemas'} de Curitiba e região`),
+    el('button', { class: 'buscar-btn', onclick: () => abrirBusca(f) }, 'Buscar melhor sessão'),
   ];
 }
 function cardFilme(f) {
@@ -270,6 +294,15 @@ function render() {
   if (!estatico) $('celular').replaceChildren('Para abrir no celular (mesmo Wi-Fi), acesse ', el('b', {}, dados.enderecoRede), ' e use "Adicionar à tela inicial".');
 }
 
+async function carregarSessoes() {
+  try {
+    const r = await fetch('data/sessoes.json', { cache: 'no-store' });
+    if (!r.ok) return;
+    sessoes = await r.json();
+    render();
+    if ($('dlg-sessao').open && filmeAberto) desenharBusca();
+  } catch (e) {}
+}
 async function carregar() {
   clearTimeout(timer);
   try {
@@ -285,12 +318,111 @@ async function carregar() {
     }
     render();
     verificarAvisos();
+    carregarSessoes();
     if (dados.atualizando) timer = setTimeout(carregar, 2500);
   } catch (e) {
     $('status').className = 'erro';
     $('status').textContent = estatico ? 'Sem conexão — não foi possível carregar os lançamentos.' : 'Servidor fora do ar — abra o iniciar.bat novamente.';
   }
 }
+
+// ---- diálogo "melhor sessão"
+let filmeAberto = null;
+function lerEndereco() { try { return JSON.parse(localStorage.getItem('endereco')); } catch (e) { return null; } }
+function gravarEndereco(v) { try { v ? localStorage.setItem('endereco', JSON.stringify(v)) : localStorage.removeItem('endereco'); } catch (e) {} }
+function distanciaKm(a, b) {
+  const r = Math.PI / 180, dLat = (b.lat - a.lat) * r, dLng = (b.lng - a.lng) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLng / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}
+const km = d => d < 10 ? d.toFixed(1).replace('.', ',') + ' km' : Math.round(d) + ' km';
+function quandoCurto(iso) {
+  const dia = iso.slice(0, 10), hora = iso.slice(11, 16);
+  if (dia === hojeLocal()) return `hoje ${hora}`;
+  if (dia === maisDias(hojeLocal(), 1)) return `amanhã ${hora}`;
+  const d = dt(dia);
+  return `${DIAS[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1} ${hora}`;
+}
+const linkSessao = x => `https://checkout.ingresso.com/?sessionId=${x[5]}&partnership=home`;
+const detalhes = x => [x[2], x[3], x[4] > 0 ? reais(x[4]) : null].filter(Boolean).join(' · ');
+
+function abrirBusca(f) {
+  filmeAberto = f;
+  $('dlg-titulo').textContent = f.titulo;
+  desenharBusca();
+  if (!$('dlg-sessao').open) $('dlg-sessao').showModal();
+}
+function formEndereco(erro) {
+  const input = el('input', { type: 'text', id: 'campo-end', placeholder: 'Rua, número, bairro, cidade', autocomplete: 'street-address', enterkeyhint: 'search' });
+  const atual = lerEndereco();
+  if (atual) input.value = atual.digitado || '';
+  const form = el('form', { class: 'form-end', onsubmit: e => { e.preventDefault(); localizar(input.value); } },
+    input, el('button', { type: 'submit' }, 'Buscar'));
+  setTimeout(() => input.focus(), 50);
+  return [
+    el('div', {}, el('b', {}, 'Qual é o seu endereço?'), ' Vamos procurar a sessão no cinema mais perto de você.'),
+    form,
+    erro && el('div', { class: 'aviso-busca' }, erro),
+    el('div', { class: 'dica' }, `O endereço é localizado pelo OpenStreetMap e fica salvo só neste aparelho. A busca cobre os cinemas de ${REGIAO}.`),
+  ].filter(Boolean);
+}
+async function localizar(texto) {
+  texto = texto.trim();
+  if (texto.length < 5) return $('dlg-corpo').replaceChildren(...formEndereco('Digite rua e número, ou pelo menos o bairro e a cidade.'));
+  $('dlg-corpo').replaceChildren(el('div', { class: 'endereco' }, 'Localizando o endereço…'));
+  const consulta = /curitiba|pinhais|campo largo|fazenda rio grande|colombo|arauc[áa]ria|\bPR\b|paran[áa]/i.test(texto) ? texto : `${texto}, Curitiba, PR`;
+  try {
+    const url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=br&addressdetails=1&accept-language=pt-BR&q=' + encodeURIComponent(consulta);
+    const achados = await (await fetch(url)).json();
+    if (!achados.length) return $('dlg-corpo').replaceChildren(...formEndereco('Não encontrei esse endereço. Confira a grafia ou tente incluir o bairro e a cidade.'));
+    const a = achados[0], ad = a.address || {};
+    const rua = [ad.road, ad.house_number].filter(Boolean).join(', ');
+    const rotulo = [rua, ad.suburb || ad.neighbourhood, ad.city || ad.town || ad.municipality].filter(Boolean).join(' · ') || a.display_name;
+    gravarEndereco({ lat: +a.lat, lng: +a.lon, rotulo, digitado: texto });
+    desenharBusca();
+  } catch (e) {
+    $('dlg-corpo').replaceChildren(...formEndereco('Não consegui consultar o endereço agora. Verifique a internet e tente de novo.'));
+  }
+}
+function desenharBusca() {
+  const corpo = $('dlg-corpo'), f = filmeAberto, end = lerEndereco();
+  if (!end) return corpo.replaceChildren(...formEndereco());
+  const linhaEnd = el('div', { class: 'endereco' }, 'Perto de ', el('b', {}, end.rotulo),
+    el('button', { onclick: () => corpo.replaceChildren(...formEndereco()) }, 'Trocar endereço'));
+
+  const porCinema = new Map();
+  for (const x of sessoesFuturas(f.id)) { if (!porCinema.has(x[0])) porCinema.set(x[0], []); porCinema.get(x[0]).push(x); }
+  if (!porCinema.size) return corpo.replaceChildren(linhaEnd, el('div', { class: 'aviso-busca' }, `Não há sessões futuras deste filme em ${REGIAO}.`));
+
+  const cines = [...porCinema].map(([id, lista]) => {
+    const c = sessoes.cinemas[id] || { nome: 'Cinema', endereco: '' };
+    return { id, ...c, lista, dist: c.lat != null ? distanciaKm(end, c) : Infinity };
+  }).sort((a, b) => a.dist - b.dist || a.lista[0][1].localeCompare(b.lista[0][1]));
+
+  const perto = cines[0], prox = perto.lista[0];
+  const longe = perto.dist > 40;
+  const destaque = el('div', { class: 'melhor' },
+    el('div', { class: 'rotulo' }, 'Melhor sessão'),
+    el('div', { class: 'principal' }, `${quandoCurto(prox[1])} · ${perto.nome}`),
+    el('div', { class: 'meta' }, [perto.dist < Infinity ? `${km(perto.dist)} de você` : null, detalhes(prox)].filter(Boolean).join(' · ')),
+    el('a', { class: 'comprar', href: linkSessao(prox), target: '_blank', rel: 'noopener' }, 'Comprar no Ingresso.com'));
+
+  const lista = cines.slice(0, 4).map(c => el('div', { class: 'cine' },
+    el('div', { class: 'topo' }, el('div', { class: 'cine-nome' }, c.nome), el('div', { class: 'cine-dist' }, c.dist < Infinity ? km(c.dist) : 'distância ?')),
+    el('div', { class: 'cine-end' }, c.endereco),
+    el('div', { class: 'sessoes' }, c.lista.slice(0, 6).map(x => el('a', { class: 'sessao', href: linkSessao(x), target: '_blank', rel: 'noopener' },
+      quandoCurto(x[1]) + ' ', el('span', {}, detalhes(x))))),
+    c.lista.length > 6 && el('div', { class: 'dica' }, `+ ${c.lista.length - 6} sessões nos próximos dias`)));
+
+  corpo.replaceChildren(...[linhaEnd,
+    longe && el('div', { class: 'aviso-busca' }, `O cinema mais próximo encontrado fica a ${km(perto.dist)}. A busca cobre só ${REGIAO}.`),
+    destaque,
+    el('div', { class: 'cine-nome' }, cines.length > 1 ? 'Cinemas mais próximos' : 'Todas as sessões'),
+    ...lista,
+    el('div', { class: 'dica' }, `Distância em linha reta. Sessões atualizadas em ${new Date(sessoes.atualizadoEm).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}; confira o horário no Ingresso.com antes de ir.`)].filter(Boolean));
+}
+$('dlg-fechar').addEventListener('click', () => $('dlg-sessao').close());
+$('dlg-sessao').addEventListener('click', e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
 
 // ---- desejos e avisos de estreia
 async function desejar(id, quer) {

@@ -10,6 +10,7 @@ from datetime import datetime, timedelta, timezone
 import server
 
 SAIDA = server.SITE / "data" / "dados.json"
+SESSOES = server.SITE / "data" / "sessoes.json"
 BRASILIA = timezone(timedelta(hours=-3))  # o GitHub roda em UTC
 
 
@@ -32,6 +33,10 @@ def main():
     base["erro"] = "; ".join(erros) or None
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(json.dumps(base, ensure_ascii=False, indent=1), encoding="utf-8")
+    if sessoes is not None:  # sessões dos cinemas da região, usadas pela busca "melhor sessão"
+        sessoes["atualizadoEm"] = base["atualizadoEm"]
+        SESSOES.write_text(json.dumps(sessoes, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(f"[ok] {sum(map(len, sessoes['filmes'].values()))} sessões em {len(sessoes['cinemas'])} cinemas")
     print(f"[ok] {len(series)} séries e {len(filmes)} filmes coletados; "
           f"total guardado: {len(base['series'])} séries, {len(base['filmes'])} filmes")
 
