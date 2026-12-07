@@ -1325,6 +1325,37 @@
    "idioma": "English",
    "sinopse": "WWE Monday Night RAW is World Wrestling Entertainment's (formerly the WWF and the WWWF before that) premiere wrestling event and brand. Since its launch in 1993, WWE Monday Night RAW continues to air live on Monday nights. It is generally seen as the company's flagship program due to its prolific history, high ratings, weekly live format, and emphasis on pay-per-views. Monday Night RAW is high pro",
    "url": "http://www.wwe.com/"
+  },
+  "s84521-1": {
+   "id": "s84521-1",
+   "titulo": "The Wanted Man",
+   "temporada": 1,
+   "data": "2027-01-06",
+   "generos": [
+    "Crime",
+    "Suspense"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1633696.jpg",
+   "plataforma": "Apple TV+",
+   "idioma": "English",
+   "sinopse": "The Wanted Man charts the rise and fall of Felix Carmichael, the elusive and powerful head of notorious British crime syndicate ‘The Capital.' Untouchable for twenty years, Carmichael is finally apprehended, but while he's held in the infamous Staplehurst prison, it becomes clear that he's been betrayed by one of his own. As the traitor moves to dismantle the empire he has built, Carmichael must r",
+   "url": "https://www.tvmaze.com/shows/84521/the-wanted-man"
+  },
+  "s88361-1": {
+   "id": "s88361-1",
+   "titulo": "Portraits of Delusion",
+   "temporada": 1,
+   "data": "2027-01-06",
+   "generos": [
+    "Fantasia",
+    "Terror",
+    "Mistério"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1636076.jpg",
+   "plataforma": "Disney+",
+   "idioma": "Korean",
+   "sinopse": "In 1935 Gyeongseong, a painter is commissioned to paint a portrait of a captivating woman. As time passes, her true identity and a series of mysterious events are uncovered, and the painter finds himself completely entranced by his subject.",
+   "url": "https://www.tvmaze.com/shows/88361/portraits-of-delusion"
   }
  },
  "filmes": {
@@ -6652,7 +6683,7 @@
    ]
   }
  },
- "atualizadoEm": "2026-12-06T23:21:12-03:00",
+ "atualizadoEm": "2026-12-07T09:42:11-03:00",
  "janelaDias": 30,
  "erro": null
 }
