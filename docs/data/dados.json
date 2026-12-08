@@ -1385,6 +1385,91 @@
    "idioma": "Portuguese",
    "sinopse": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
    "url": "https://www.netflix.com/title/81942854"
+  },
+  "s82902-2": {
+   "id": "s82902-2",
+   "titulo": "Tuiskoms",
+   "temporada": 2,
+   "data": "2026-12-08",
+   "generos": [
+    "Drama"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/557/1394608.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Afrikaans",
+   "sinopse": "When a video of Fleur's lowest moment goes viral, she loses everything she has, forcing her to move back in with her parents and start her life over.",
+   "url": "https://www.netflix.com/title/81645150"
+  },
+  "s91109-2": {
+   "id": "s91109-2",
+   "titulo": "Raising Chelsea",
+   "temporada": 2,
+   "data": "2026-12-10",
+   "generos": [
+    "Reality"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/619/1549419.jpg",
+   "plataforma": "Disney+",
+   "idioma": "English",
+   "sinopse": "Follow he nation's favourite 'nearly parents', Jamie Laing and Sophie Habboo, as they embrace their latest challenge and greatest joy to date... parenthood.",
+   "url": "https://www.tvmaze.com/shows/91109/raising-chelsea"
+  },
+  "s79067-3": {
+   "id": "s79067-3",
+   "titulo": "Culinary Class Wars",
+   "temporada": 3,
+   "data": "2027-01-05",
+   "generos": [
+    "Culinária"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/604/1510951.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Korean",
+   "sinopse": "From Michelin-star chefs to amateur cooks, 100 contestants don their knives for a culinary war where you won't guess what's coming next — or who'll win.",
+   "url": "https://www.netflix.com/title/81728365"
+  },
+  "s75632-3": {
+   "id": "s75632-3",
+   "titulo": "The Pitt",
+   "temporada": 3,
+   "data": "2027-01-07",
+   "generos": [
+    "Drama",
+    "Médico"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/606/1516776.jpg",
+   "plataforma": "HBO Max",
+   "idioma": "English",
+   "sinopse": "The Pitt is a realistic examination of the challenges facing healthcare workers in today's America as seen through the lens of the frontline heroes working in a modern-day hospital in Pittsburgh, Pennsylvania. Each episode follows an hour of Dr. Robby's 15-hour shift as the chief attendant in Pittsburgh Trauma Medical Hospital's emergency room.",
+   "url": "https://www.hbomax.com/shows/pitt-2024/e6e7bad9-d48d-4434-b334-7c651ffc4bdf"
+  },
+  "s83948-2": {
+   "id": "s83948-2",
+   "titulo": "Canada Shore",
+   "temporada": 2,
+   "data": "2027-01-07",
+   "generos": [
+    "Reality"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/609/1524868.jpg",
+   "plataforma": "Paramount+",
+   "idioma": "English",
+   "sinopse": "In this Paramount+ Canadian Original, a crew of party-loving housemates settle into a Kelowna lake house for an unforgettable, unfiltered summer filled with drama, hookups, and laugh-out-loud chaos.",
+   "url": "https://www.paramountplus.com/ca/shows/canada-shore/"
+  },
+  "s89705-1": {
+   "id": "s89705-1",
+   "titulo": "Poser",
+   "temporada": 1,
+   "data": "2027-01-07",
+   "generos": [
+    "Drama"
+   ],
+   "imagem": null,
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Exploring toxic female friendship through the lens of a sexy, emotional thriller, Poser centers around two estranged, former best friends. When one of them is given a chance to live the life she's long coveted, and maybe get answers as to why they fell out years ago, she finds herself in a psychological game of revenge, betrayal, and heartbreak — ultimately altering their lives, and those around t",
+   "url": "https://www.tvmaze.com/shows/89705/poser"
   }
  },
  "filmes": {
@@ -2662,7 +2747,7 @@
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/sobre-memoria-e-esquecimento/e9783fef-346a-4a76-9fa4-396283e38c5c.webp",
    "classificacao": "14 anos",
    "duracao": "85",
-   "sinopse": "Sob a terra de um cemitério em São Paulo, os mortos sem nome insistem em permanecer. Uma vala comum criada nos anos 1970, o silêncio que ainda envolve um massacre policial ocorrido nos anos 2000 e um laboratório forense ameaçado de fechamento revelam um país onde o esquecimento faz parte da paisagem. Em meio a esse projeto de apagamento, três mulheres desafiam o silêncio em busca da memória, da ve",
+   "sinopse": "Este filme possui aplicativo de acessibilidade. Baixe o App em: \n\nAndroid: https://play.google.com/store/apps/details?id=com.app.conecta_acessibilidade\niOS: https://apps.apple.com/br/app/conecta-acessibilidade/id6747911075\n\nSinopse: Sob a terra de um cemitério em São Paulo, os mortos sem nome insistem em permanecer. Uma vala comum criada nos anos 1970, o silêncio que ainda envolve um massacre poli",
    "url": "https://www.ingresso.com/filme/sobre-memoria-e-esquecimento?city=curitiba"
   },
   "f34541": {
@@ -2737,7 +2822,7 @@
     "Documentário",
     "Drama"
    ],
-   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/uivo-de-inverno/c607097f-c119-4989-b335-cf2ff8b07966.webp",
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/uivo-de-inverno/d1fb0e6a-2f66-4cb6-bd6e-fa06d16ebb26.webp",
    "classificacao": "Verifique a Classificação",
    "duracao": "85",
    "sinopse": "Na remota Patagônia chilena, Ingrid e Franz, sobreviventes da Colônia Dignidad, tentam viver o presente enquanto enfrentam o medo de que as lembranças do passado desapareçam. Entrelaçando depoimentos documentais e uma narrativa ficcional sobre culpa e busca por perdão, o filme revisita as feridas deixadas por um dos capítulos mais sombrios da história recente do Chile.",
@@ -2828,9 +2913,71 @@
    "duracao": "94",
    "sinopse": "Tio Tony está se sentindo cada vez mais abandonado pelos sobrinhos, que cresceram e estão independentes. Até que um dia uma surpresa vira sua vida de cabeça para baixo: um bebê é deixado na porta de sua casa. Sem saber o que fazer, ele aciona os sobrinhos e, juntos, eles criam planos mirabolantes para encontrar os pais da criança. O que Tony não esperava é que entre noites em claro, choro e papinh",
    "url": "https://www.ingresso.com/filme/um-tio-quase-perfeito-3?city=curitiba"
+  },
+  "f30898": {
+   "id": "f30898",
+   "titulo": "As Provadoras De Hitler",
+   "tituloOriginal": "Le Assaggiatrici",
+   "data": "2027-01-07",
+   "generos": [
+    "Drama",
+    "Guerra"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/as-provadoras-de-hitler/d0f0ec76-efd5-4812-ba8c-cd9b369454a3.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "123",
+   "sinopse": "No outono de 1943, Rosa, uma jovem que foge dos bombardeios de Berlim, encontra abrigo na casa dos sogros, em um vilarejo próximo ao quartel-general de Hitler. Ali, é recrutada à força, com outras mulheres, para provar as refeições do Führer e certificar-se de que não foram envenenadas. Sob a ameaça constante da morte, elas criam laços de amizade e disputam a confiança umas das outras. É nesse cen",
+   "url": "https://www.ingresso.com/filme/as-provadoras-de-hitler?city=curitiba"
+  },
+  "f32396": {
+   "id": "f32396",
+   "titulo": "Buffalo Kids",
+   "tituloOriginal": "Buffalo Kids",
+   "data": "2027-01-07",
+   "generos": [
+    "Animação",
+    "Família",
+    "Infantil"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/buffalo-kids/4f92bcdc-e2f6-4db5-9f73-7a026a8f960c.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "81",
+   "sinopse": "Dois órfãos irlandeses viajam de trem pelos Estados Unidos, encontrando vilões e heróis pelo caminho. Eles fazem uma amizade extraordinária e buscam um novo lar, enfrentando aventuras e perigos ao longo da jornada.",
+   "url": "https://www.ingresso.com/filme/buffalo-kids?city=curitiba"
+  },
+  "f33278": {
+   "id": "f33278",
+   "titulo": "Jumanji - Mundo Real",
+   "tituloOriginal": "Jumanji: Open World",
+   "data": "2027-01-07",
+   "generos": [
+    "Ação",
+    "Aventura",
+    "Ficção"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/jumanji-mundo-real/5f6aa3f7-00cc-4201-8d81-b64365b72e9d.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "0",
+   "sinopse": "Depois de sobreviverem às perigosas aventuras dentro de Jumanji, Spencer, Bethany, Fridge e Martha acreditavam ter deixado o jogo para trás de uma vez por todas. Mas tudo muda quando o poder de Jumanji ultrapassa os limites do console e invade o mundo real. Criaturas selvagens, cenários impossíveis e desafios mortais começam a surgir pelas cidades, espalhando caos e destruição. Agora, os amigos pr",
+   "url": "https://www.ingresso.com/filme/jumanji-mundo-real?city=curitiba"
+  },
+  "f33284": {
+   "id": "f33284",
+   "titulo": "Tigre De Papel",
+   "tituloOriginal": "Paper Tiger",
+   "data": "2027-01-07",
+   "generos": [
+    "Drama",
+    "Suspense"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/tigre-de-papel/d6d9c2e0-508d-4660-abc9-c41c01bef581.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "0",
+   "sinopse": "Dois irmãos perseguem o sonho americano, mas são envolvidos em uma perigosa conspiração da máfia russa que aterroriza sua família, testando seu vínculo à medida que a traição se torna possível.\n\n",
+   "url": "https://www.ingresso.com/filme/tigre-de-papel?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-07T19:38:48-03:00",
+ "atualizadoEm": "2026-12-08T18:13:52-03:00",
  "janelaDias": 30,
  "erro": null
 }
