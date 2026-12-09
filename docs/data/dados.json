@@ -1336,7 +1336,7 @@
     "Crime",
     "Suspense"
    ],
-   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1633696.jpg",
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1642325.jpg",
    "plataforma": "Apple TV+",
    "idioma": "English",
    "sinopse": "The Wanted Man charts the rise and fall of Felix Carmichael, the elusive and powerful head of notorious British crime syndicate ‘The Capital.' Untouchable for twenty years, Carmichael is finally apprehended, but while he's held in the infamous Staplehurst prison, it becomes clear that he's been betrayed by one of his own. As the traitor moves to dismantle the empire he has built, Carmichael must r",
@@ -1556,6 +1556,20 @@
    "idioma": "English",
    "sinopse": "Clarkson's Farm breakout star Kaleb Cooper is going solo in a brand-new series—swapping Chipping Norton for the Australian outback.Kaleb Off The Farm follows the farming contractor on his first-ever solo trip abroad, and his first time on a plane, as he heads Down Under with dreams of striking it rich in Australian farming. But first he'll need to conquer wheat fields the size of small countries, ",
    "url": "https://www.tvmaze.com/shows/95427/kaleb-off-the-farm"
+  },
+  "s96445-1": {
+   "id": "s96445-1",
+   "titulo": "The Body at the Mansion",
+   "temporada": 1,
+   "data": "2027-01-06",
+   "generos": [
+    "Crime"
+   ],
+   "imagem": null,
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "In July 2011, Rebecca Zahau's body was found hanging from the balcony of a mansion in Coronado, California, with her hands and ankles bound and a mysterious message left at the scene. Two days earlier, Max, the six-year-old son of her billionaire boyfriend, Jonah Shacknai, had been seriously injured, and later died, from a fall inside the same house. Authorities ruled Max's fall an accident and Re",
+   "url": "https://www.tvmaze.com/shows/96445/the-body-at-the-mansion"
   }
  },
  "filmes": {
@@ -3063,7 +3077,7 @@
    "url": "https://www.ingresso.com/filme/tigre-de-papel?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-09T09:08:09-03:00",
+ "atualizadoEm": "2026-12-09T20:57:13-03:00",
  "janelaDias": 30,
  "erro": null
 }
