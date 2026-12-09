@@ -241,10 +241,28 @@ function cardSerie(s) {
 const REGIAO = 'Curitiba, São José dos Pinhais, Campo Largo e Fazenda Rio Grande';
 let sessoes = null;  // { cinemas: {id: {nome, endereco, lat, lng}}, filmes: {id: [[cinema, quando, sala, tipos, preço, idSessão]]} }
 
+// A UCI anuncia a virada de 15 para 16/12; o Ingresso.com envia 15/12
+// para estas sessões específicas do Palladium. Não deslocar outras madrugadas.
+const sessoesViradaPalladium = new Set(['87336447', '87336642', '87336665',
+  '87336883', '87336664', '87247028', '87247090']);
+function ajustarViradaPalladium(feed) {
+  const lista = feed.filmes?.f25347;
+  if (!lista) return feed;
+  let alterou = false;
+  const corrigida = lista.map(x => {
+    if (String(x[0]) !== '767' || !sessoesViradaPalladium.has(String(x[5])) ||
+        !x[1].startsWith('2026-12-15T00:')) return x;
+    alterou = true;
+    return [x[0], '2026-12-16' + x[1].slice(10), ...x.slice(2), true];
+  });
+  if (alterou) feed.filmes.f25347 = corrigida.sort((a, b) => a[1].localeCompare(b[1]));
+  return feed;
+}
+
 function sessoesFuturas(fid) {
   if (!sessoes) return [];
   const agora = new Date(Date.now() + 10 * 60 * 1000);  // não sugere sessão que começa em menos de 10 min
-  return (sessoes.filmes[fid] || []).filter(x => new Date(x[1]) >= agora);
+  return (sessoes.filmes[fid] || []).filter(x => new Date(x[6] === true ? x[1] + '-03:00' : x[1]) >= agora);
 }
 function blocoSessoes(f) {
   if (!sessoes) return null;
@@ -298,7 +316,7 @@ async function carregarSessoes() {
   try {
     const r = await fetch('data/sessoes.json', { cache: 'no-store' });
     if (!r.ok) return;
-    sessoes = await r.json();
+    sessoes = ajustarViradaPalladium(await r.json());
     render();
     if ($('dlg-sessao').open && filmeAberto) desenharBusca();
   } catch (e) {}
@@ -416,6 +434,12 @@ function desenharBusca() {
 
   corpo.replaceChildren(...[linhaEnd,
     longe && el('div', { class: 'aviso-busca' }, `O cinema mais próximo encontrado fica a ${km(perto.dist)}. A busca cobre só ${REGIAO}.`),
+    cines.slice(0, 4).some(c => c.lista.some(x => x[6] === true)) &&
+      el('div', { class: 'aviso-busca' },
+        'UCI Palladium: madrugada de 15 para 16/12, conforme o ',
+        el('a', { href: 'https://www.ucicinemas.com.br/Home/CinemaHorarios/10980',
+          target: '_blank', rel: 'noopener' }, 'aviso da UCI'),
+        '. O Ingresso.com informa outra data; confira no ingresso antes de comprar.'),
     destaque,
     el('div', { class: 'cine-nome' }, cines.length > 1 ? 'Cinemas mais próximos' : 'Todas as sessões'),
     ...lista,
