@@ -531,13 +531,14 @@
    "temporada": 1,
    "data": "2026-12-09",
    "generos": [
-    "Game show"
+    "Infantil",
+    "Culinária"
    ],
    "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630612.jpg",
    "plataforma": "Netflix",
    "idioma": "English",
    "sinopse": "Hosted by Gabby, talented young baker-and-maker duos take on whimsical crafting and baking challenges.",
-   "url": "https://www.tvmaze.com/shows/94675/gabbys-dollhouse-makers-and-bakers-holiday"
+   "url": "https://www.netflix.com/title/83131696"
   },
   "s79407-1": {
    "id": "s79407-1",
@@ -548,7 +549,7 @@
     "Drama",
     "Crime"
    ],
-   "imagem": null,
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641915.jpg",
    "plataforma": "Netflix",
    "idioma": "English",
    "sinopse": "The Murder of JonBenét Ramsey explores the tragic unsolved murder of six-year-old beauty queen JonBenét Ramsey. It follows the Ramsey family, before and after the tragedy as they go through the painful loss of a child while facing intense public scrutiny caused by a media frenzy that caused this case to captivate an entire nation. At the heart of the series, it is the story of Patsy and John Ramse",
@@ -565,8 +566,8 @@
    "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/649/1622955.jpg",
    "plataforma": "Netflix",
    "idioma": "Korean",
-   "sinopse": "",
-   "url": "https://www.tvmaze.com/shows/89632/tantara"
+   "sinopse": "Friends from humble beginnings seize their chance in the glitz and glamour of Korea's 1970s showbiz scene — fighting to turn their grit into glory.",
+   "url": "https://www.netflix.com/title/81987919"
   },
   "s90747-1": {
    "id": "s90747-1",
@@ -1130,7 +1131,7 @@
     "Drama",
     "Suspense"
    ],
-   "imagem": null,
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641886.jpg",
    "plataforma": "Netflix",
    "idioma": "English",
    "sinopse": "Suffocating in a loveless marriage to Adam, Nicola's life takes a dramatic turn when Adam's long-estranged identical twin brother Lee comes crashing back into her life, and their tangled romantic past threatens to destroy the present. A split-second decision and a terrible accident drives Nicola to protect her children, and over the course of one week, Lee and Nicola are forced together, strugglin",
@@ -1368,8 +1369,8 @@
    "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1640327.jpg",
    "plataforma": "Netflix",
    "idioma": "Polish",
-   "sinopse": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
-   "url": "https://www.netflix.com"
+   "sinopse": "Borys Szyc and Filip Pławiak star as former cellmates trying to stop bloodshed from opposite sides of the bars in this drama inspired by true events.",
+   "url": "https://www.netflix.com/title/81756630"
   },
   "s96391-1": {
    "id": "s96391-1",
@@ -1470,6 +1471,91 @@
    "idioma": "English",
    "sinopse": "Exploring toxic female friendship through the lens of a sexy, emotional thriller, Poser centers around two estranged, former best friends. When one of them is given a chance to live the life she's long coveted, and maybe get answers as to why they fell out years ago, she finds herself in a psychological game of revenge, betrayal, and heartbreak — ultimately altering their lives, and those around t",
    "url": "https://www.tvmaze.com/shows/89705/poser"
+  },
+  "s96437-1": {
+   "id": "s96437-1",
+   "titulo": "Overkill: What Happened to Todd Stermer?",
+   "temporada": 1,
+   "data": "2026-12-09",
+   "generos": [
+    "Crime"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641839.jpg",
+   "plataforma": "Disney+ (original Hulu)",
+   "idioma": "English",
+   "sinopse": "A family in turmoil. Suspicion at every turn. And a house divided. When a beloved husband is burned alive, his wife swears it's an accident, and the family is left bitterly torn apart over who's to blame.",
+   "url": "https://www.tvmaze.com/shows/96437/overkill-what-happened-to-todd-stermer"
+  },
+  "s84430-2": {
+   "id": "s84430-2",
+   "titulo": "Yolanthe",
+   "temporada": 2,
+   "data": "2026-12-10",
+   "generos": [
+    "Reality"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/574/1437187.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Dutch",
+   "sinopse": "Join Yolanthe Cabau on an emotional journey of highs and lows as she leaves the Dutch capital for a fresh start in LA with her 8-year-old son.",
+   "url": "https://www.netflix.com/title/81759855"
+  },
+  "s86669-1": {
+   "id": "s86669-1",
+   "titulo": "Sekiro: No Defeat",
+   "temporada": 1,
+   "data": "2027-01-08",
+   "generos": [
+    "Anime"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/583/1459480.jpg",
+   "plataforma": "Crunchyroll",
+   "idioma": "Japanese",
+   "sinopse": "",
+   "url": "https://www.tvmaze.com/shows/86669/sekiro-no-defeat"
+  },
+  "s91635-1": {
+   "id": "s91635-1",
+   "titulo": "Dad's House",
+   "temporada": 1,
+   "data": "2027-01-08",
+   "generos": [
+    "Comédia"
+   ],
+   "imagem": null,
+   "plataforma": "Netflix",
+   "idioma": null,
+   "sinopse": "In small-town suburban Australia, thirteen year old child of divorce, Sean, spends every second weekend with his laidback, but well meaning dad, Ian. Cramming quality dad-time into a single weekend is already a tall order - but Ian has a remarkable gift for making it so much harder than it needs to be.",
+   "url": "https://www.tvmaze.com/shows/91635/dads-house"
+  },
+  "s92957-1": {
+   "id": "s92957-1",
+   "titulo": "The Guy She Was Interested in Wasn't a Guy at All",
+   "temporada": 1,
+   "data": "2027-01-08",
+   "generos": [
+    "Anime",
+    "Romance"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/631/1578209.jpg",
+   "plataforma": "Crunchyroll",
+   "idioma": "Japanese",
+   "sinopse": "Fashionable and upbeat high schooler Aya loves listening to rock, but no one else seems to share her interest…until she meets a cool, stylish employee at a CD shop. Dressed in black from head to toe, he has this air of mystery about him, and his taste in music is impeccable. Aya falls hard for him—not knowing her crush is actually her female classmate Mitsuki! For her part, Mitsuki generally keeps",
+   "url": "https://www.tvmaze.com/shows/92957/the-guy-she-was-interested-in-wasnt-a-guy-at-all"
+  },
+  "s95427-1": {
+   "id": "s95427-1",
+   "titulo": "Kaleb Off The Farm",
+   "temporada": 1,
+   "data": "2027-01-08",
+   "generos": [
+    "Documentário"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1637581.jpg",
+   "plataforma": "Prime Video",
+   "idioma": "English",
+   "sinopse": "Clarkson's Farm breakout star Kaleb Cooper is going solo in a brand-new series—swapping Chipping Norton for the Australian outback.Kaleb Off The Farm follows the farming contractor on his first-ever solo trip abroad, and his first time on a plane, as he heads Down Under with dreams of striking it rich in Australian farming. But first he'll need to conquer wheat fields the size of small countries, ",
+   "url": "https://www.tvmaze.com/shows/95427/kaleb-off-the-farm"
   }
  },
  "filmes": {
@@ -2977,7 +3063,7 @@
    "url": "https://www.ingresso.com/filme/tigre-de-papel?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-08T18:13:52-03:00",
+ "atualizadoEm": "2026-12-09T09:08:09-03:00",
  "janelaDias": 30,
  "erro": null
 }
