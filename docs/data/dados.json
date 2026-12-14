@@ -664,7 +664,7 @@
    "generos": [
     "Talk show"
    ],
-   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630496.jpg",
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644726.jpg",
    "plataforma": "Netflix",
    "idioma": "English",
    "sinopse": "TV legend David Letterman teams up with fascinating global figures for in-depth interviews and curiosity-fueled excursions.",
@@ -692,13 +692,13 @@
    "temporada": 1,
    "data": "2026-12-18",
    "generos": [
-    "Documentário"
+    "História"
    ],
-   "imagem": null,
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644732.jpg",
    "plataforma": "Netflix",
    "idioma": "Spanish",
-   "sinopse": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a t",
-   "url": "https://www.tvmaze.com/shows/93005/mas-alla-de-la-sociedad"
+   "sinopse": "The 1972 Andes plane crash was only the beginning. In this documentary, survivors and victims' families reveal the reality of the tragedy after rescue.",
+   "url": "https://www.netflix.com/title/81947561"
   },
   "s95753-1": {
    "id": "s95753-1",
@@ -708,7 +708,7 @@
    "generos": [
     "Reality"
    ],
-   "imagem": null,
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644738.jpg",
    "plataforma": "Netflix",
    "idioma": "English",
    "sinopse": "Nick Cannon is pulling back the curtain like never before. This series dives deep past the headlines and inside his intricate world: twelve kids, six different moms, a booming career and ongoing health battles. See how he navigates his wild, blended family with humor, vulnerability and a genuine commitment to the Cannon family name, with all the heartfelt drama along the way. It's glamorous, messy",
@@ -750,7 +750,7 @@
    "generos": [
     "Comédia"
    ],
-   "imagem": null,
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644737.jpg",
    "plataforma": "Netflix",
    "idioma": "English",
    "sinopse": "Following best friends Des and Ray, a pair of guys who think they should have made it by now, but are stuck working at a save-the-planet company called Ecofood. They must navigate awkward workplace romance, HR blunders, directives from the L.A. office and Ray's dad's disapproval.",
@@ -1236,7 +1236,7 @@
    "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1638897.jpg",
    "plataforma": "Netflix",
    "idioma": "Turkish",
-   "sinopse": "Adapted from Hikmet Hükümenoğlu's novel \"Sonra Gözler Görür\", Sonra Gözler Görür follows the town of Yenibelde as it is shaken by the mysterious death of a young woman. A renowned journalist returns to the town where she grew up after many years, and as she track down the crime, she uncovers not only a killer but also secrets long swept under the rug, and her own past.",
+   "sinopse": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
    "url": "https://www.netflix.com/title/82061810"
   },
   "s66251-5": {
@@ -1616,6 +1616,169 @@
    "idioma": "English",
    "sinopse": "The Golden Globe Awards are accolades bestowed for excellence in both American and international film and television. It is an annual award ceremony held since 1944 to honor artists and professionals and their work.",
    "url": "https://www.goldenglobes.com/"
+  },
+  "s71580-8": {
+   "id": "s71580-8",
+   "titulo": "CoComelon Lane",
+   "temporada": 8,
+   "data": "2026-12-14",
+   "generos": [
+    "Infantil"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/483/1208620.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Join your favorite \"CoComelon\" characters on imaginative adventures as they explore feelings — and the world around them — in this story-driven series.",
+   "url": "https://www.netflix.com/title/81423472"
+  },
+  "s93570-1": {
+   "id": "s93570-1",
+   "titulo": "Sunshine Girls",
+   "temporada": 1,
+   "data": "2026-12-15",
+   "generos": [
+    "Drama",
+    "Família",
+    "Romance"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644727.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Valley Hills is a perfectly nice California suburb… unless you're like Olivia,  who has lived in New York City her whole life. When her parents split up, Olivia is suddenly the new kid at Valley High, where she meets horse girl Taylor and influencer Riley. Freshman year comes at them fast, with false starts, first kisses, and family drama — but together these unlikely best friends will find their ",
+   "url": "https://www.netflix.com/title/82010399"
+  },
+  "s75469-2": {
+   "id": "s75469-2",
+   "titulo": "Call Me Bae",
+   "temporada": 2,
+   "data": "2026-12-17",
+   "generos": [
+    "Drama",
+    "Comédia"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/521/1304230.jpg",
+   "plataforma": "Prime Video",
+   "idioma": "Hindi",
+   "sinopse": "Downsized from heiress to hustler, Bella 'Bae' Chowdhary played by Ananya Panday discovers her most valuable assets aren't her diamonds, but her street smarts and style. Broke, but refusing to be broken, she navigates the newsrooms of Mumbai, finding beaus, behens, and her better self while breaking big news.",
+   "url": "https://www.primevideo.com/detail/Call-Me-Bae/0TF2BODX83KZOWTP08NXFE897E"
+  },
+  "s65980-4": {
+   "id": "s65980-4",
+   "titulo": "Maestro",
+   "temporada": 4,
+   "data": "2026-12-18",
+   "generos": [
+    "Drama",
+    "Romance",
+    "Mistério"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/436/1091559.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Greek",
+   "sinopse": "A musician goes to lead a festival on a scenic island, where he begins an unexpected romance and finds himself entwined in other people's problems.",
+   "url": "https://www.megatv.com/ekpompes/660944/maestro/"
+  },
+  "s96555-1": {
+   "id": "s96555-1",
+   "titulo": "Chasing Shadows",
+   "temporada": 1,
+   "data": "2026-12-18",
+   "generos": [
+    "Drama",
+    "Suspense"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644735.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Arabic",
+   "sinopse": "Habib has hustled his entire life to survive, until two investigators threaten to unmask his carefully crafted world in a high-stakes cat-and-mouse chase.",
+   "url": "https://www.netflix.com/title/81920975"
+  },
+  "s96556-1": {
+   "id": "s96556-1",
+   "titulo": "Chiranjeevi's Megaverse",
+   "temporada": 1,
+   "data": "2026-12-18",
+   "generos": [
+    "Talk show"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644739.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Telugu",
+   "sinopse": "Megastar Chiranjeevi hosts icons across generations for candid conversations, then rewinds with AI companion Siru to the stories behind the headlines.",
+   "url": "https://www.netflix.com/title/83167275"
+  },
+  "s91097-1": {
+   "id": "s91097-1",
+   "titulo": "Bless",
+   "temporada": 1,
+   "data": "2027-01-08",
+   "generos": [
+    "Anime",
+    "Romance"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/619/1549320.jpg",
+   "plataforma": "Crunchyroll",
+   "idioma": "Japanese",
+   "sinopse": "They said Aia was destined to be a model, and Jun was bullied for her freckles. Together, they will take back the power to define themselves in an inspirational fashion manga that asks cutting questions about what it really means to be beautiful—and what it takes to overcome an arbitrary system that seems to respect talent over hard work.",
+   "url": "https://www.tvmaze.com/shows/91097/bless"
+  },
+  "s58952-2": {
+   "id": "s58952-2",
+   "titulo": "Your Friendly Neighborhood Spider-Man",
+   "temporada": 2,
+   "data": "2027-01-13",
+   "generos": [
+    "Ação",
+    "Ficção científica"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644805.jpg",
+   "plataforma": "Disney+",
+   "idioma": "English",
+   "sinopse": "Your Friendly Neighborhood Spider-Man is an animated series that follows Peter Parker on his way to becoming a hero, with a journey unlike we've ever seen and a style that celebrates the character's early comic book roots.",
+   "url": "https://disneyplus.com/en-gb/series/your-friendly-neighborhood-spider-man/7e5MeUbivjlO"
+  },
+  "s73877-1": {
+   "id": "s73877-1",
+   "titulo": "Criminal",
+   "temporada": 1,
+   "data": "2027-01-13",
+   "generos": [
+    "Drama",
+    "Crime"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634883.jpg",
+   "plataforma": "Prime Video",
+   "idioma": "English",
+   "sinopse": "Based on the multi-Eisner Award-winning graphic novel series created by Ed Brubaker and Sean Phillips, Criminal tells the interweaving saga of several generations of families tied together by the crimes and murders of the past.",
+   "url": "https://www.tvmaze.com/shows/73877/criminal"
+  },
+  "s96435-1": {
+   "id": "s96435-1",
+   "titulo": "Fallout Shelter: The Experiment",
+   "temporada": 1,
+   "data": "2027-01-13",
+   "generos": [
+    "Esportes"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644166.jpg",
+   "plataforma": "Prime Video",
+   "idioma": null,
+   "sinopse": "From the epic world of the smash hit drama series and one of the most celebrated video game franchises of all time, Fallout Shelter: The Experiment is a new reality competition series that invites everyday participants to test their aptitude for the apocalypse in Vault-Tec's state-of-the-art bomb-proof vault shelters. They will go head-to-head in a series of high-octane drills, psychological dilem",
+   "url": "https://www.tvmaze.com/shows/96435/fallout-shelter-the-experiment"
+  },
+  "s79197-1": {
+   "id": "s79197-1",
+   "titulo": "The Spot",
+   "temporada": 1,
+   "data": "2027-01-13",
+   "generos": [
+    "Série"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644165.jpg",
+   "plataforma": "Disney+ (original Hulu)",
+   "idioma": "English",
+   "sinopse": "The Spot centers on a successful surgeon and her schoolteacher husband starting to suspect she may be responsible for a child's hit-and-run death. Their quest for truth only spirals into a web of mounting suspicion and dark secrets, testing their resolve and their relationship as they confront the possibility of hidden guilt and betrayal.",
+   "url": "https://www.tvmaze.com/shows/79197/the-spot"
   }
  },
  "filmes": {
@@ -3123,7 +3286,7 @@
    "url": "https://www.ingresso.com/filme/tigre-de-papel?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-13T21:41:01-03:00",
+ "atualizadoEm": "2026-12-14T17:28:25-03:00",
  "janelaDias": 30,
  "erro": null
 }
