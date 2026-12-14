@@ -1,5 +1,5 @@
 // Rede primeiro; sem internet, mostra a última versão guardada.
-importScripts('avisos.js');
+importScripts('avisos.js?v=2');
 const CACHE = 'lancamentos-v1';
 
 self.addEventListener('install', () => self.skipWaiting());

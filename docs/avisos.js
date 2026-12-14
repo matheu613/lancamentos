@@ -32,10 +32,20 @@ async function gravarEstado(estado) {
   } catch (e) {}
 }
 
+// Estreias nacionais confirmadas quando a data do catálogo inclui sessões antecipadas.
+const ESTREIAS_OFICIAIS_BR = Object.freeze({
+  // Warner Bros. Pictures Brasil: https://www.youtube.com/watch?v=vRq6txB8Ifo
+  f31537: '2026-12-17', // Duna: Parte Três
+});
+
+function dataDoAviso(item) {
+  return Object.hasOwn(ESTREIAS_OFICIAIS_BR, item.id) ? ESTREIAS_OFICIAIS_BR[item.id] : item.data;
+}
+
 // Texto de um aviso: quando = 'vespera' ou 'dia'.
 function textoAviso(item, quando) {
   return {
-    chave: `${item.id}-${quando}-${item.data}`,
+    chave: `${item.id}-${quando}-${dataDoAviso(item)}`,
     titulo: `${quando === 'dia' ? 'Estreia hoje' : 'Estreia amanhã'}: ${item.titulo}`,
     corpo: item.plataforma
       ? `${item.temporada > 1 ? `Temporada ${item.temporada}` : 'Série nova'} · ${item.plataforma}`
@@ -49,7 +59,8 @@ function avisosPendentes(estado, itens, hoje) {
   const pendentes = [];
   for (const item of itens) {
     if (!(item.id in estado.desejos)) continue;
-    const quando = item.data === hoje ? 'dia' : item.data === amanha ? 'vespera' : null;
+    const data = dataDoAviso(item);
+    const quando = data === hoje ? 'dia' : data === amanha ? 'vespera' : null;
     if (!quando) continue;
     const aviso = textoAviso(item, quando);
     if (!estado.avisados[aviso.chave]) pendentes.push(aviso);

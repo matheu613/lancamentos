@@ -155,7 +155,7 @@ dialog::backdrop { background: rgb(0 0 0 / .55); }
   <input id="arquivo" type="file" accept="application/json,.json" hidden>
   <p id="apk">Android: <a href="https://github.com/matheu613/lancamentos/releases/latest/download/lancamentos.apk">baixar o app (APK)</a>, com avisos de estreia às 9h mesmo com o app fechado.</p>
 </div>
-<script src="avisos.js"></script>
+<script src="avisos.js?v=2"></script>
 <script>
 const MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 const DIAS = ['dom','seg','ter','qua','qui','sex','sáb'];
@@ -498,7 +498,8 @@ async function agendarNativo() {
   const salvo = await lerEstado(), agora = new Date(), novos = [];
   for (const item of [...dados.series, ...dados.filmes]) {
     if (!(item.id in salvo.desejos)) continue;
-    for (const [quando, dia] of [['vespera', maisDias(item.data, -1)], ['dia', item.data]]) {
+    const estreia = dataDoAviso(item);
+    for (const [quando, dia] of [['vespera', maisDias(estreia, -1)], ['dia', estreia]]) {
       const aviso = textoAviso(item, quando);
       let at = new Date(`${dia}T${String(HORA_DO_AVISO).padStart(2, '0')}:00:00`);
       if (at <= agora) {  // horário já passou: avisa agora, se ainda for o dia certo e não tiver avisado
