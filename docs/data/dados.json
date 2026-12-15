@@ -1779,6 +1779,36 @@
    "idioma": "English",
    "sinopse": "The Spot centers on a successful surgeon and her schoolteacher husband starting to suspect she may be responsible for a child's hit-and-run death. Their quest for truth only spirals into a web of mounting suspicion and dark secrets, testing their resolve and their relationship as they confront the possibility of hidden guilt and betrayal.",
    "url": "https://www.tvmaze.com/shows/79197/the-spot"
+  },
+  "s53277-2": {
+   "id": "s53277-2",
+   "titulo": "3 Body Problem",
+   "temporada": 2,
+   "data": "2027-01-14",
+   "generos": [
+    "Drama",
+    "Ficção científica",
+    "Suspense"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1631884.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges.",
+   "url": "https://www.netflix.com/title/81024821"
+  },
+  "s87064-1": {
+   "id": "s87064-1",
+   "titulo": "Grown Ups",
+   "temporada": 1,
+   "data": "2027-01-14",
+   "generos": [
+    "Drama"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634882.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Set in south county Dublin, Grown Ups follows the chaotic lives of the Casey clan, a noisy, tight-knit Irish family, who are bound together by a tangled web of loyalty, resentment, money, memory, and love. When the rock of the family, the \"good son,\" dies unexpectedly, it sets off a seismic emotional reckoning. Over the course of the next year, the Caseys will fall in and out of love, confront old",
+   "url": "https://www.netflix.com/title/81692301"
   }
  },
  "filmes": {
@@ -3284,9 +3314,116 @@
    "duracao": "0",
    "sinopse": "Dois irmãos perseguem o sonho americano, mas são envolvidos em uma perigosa conspiração da máfia russa que aterroriza sua família, testando seu vínculo à medida que a traição se torna possível.\n\n",
    "url": "https://www.ingresso.com/filme/tigre-de-papel?city=curitiba"
+  },
+  "f29584": {
+   "id": "f29584",
+   "titulo": "Children Of Blood And Bone",
+   "tituloOriginal": "Children Of Blood And Bone",
+   "data": "2027-01-14",
+   "generos": [
+    "Ação",
+    "Fantasia"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/children-of-blood-and-bone/302f11de-3855-4536-b2f9-a287d2bcb4cf.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "0",
+   "sinopse": "",
+   "url": "https://www.ingresso.com/filme/children-of-blood-and-bone?city=curitiba"
+  },
+  "f29821": {
+   "id": "f29821",
+   "titulo": "Guardiões Do Reino",
+   "tituloOriginal": "Out Of The Nest",
+   "data": "2027-01-14",
+   "generos": [
+    "Animação",
+    "Família",
+    "Infantil"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/guardioes-do-reino/cf6a1ad7-c3b4-4051-9134-7d773eaf7c0f.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "84",
+   "sinopse": "No Reino de Castília, uma força sombria se ergue novamente. Dias antes da coroação do novo Imperador e da nova Imperatriz, seus sete herdeiros reais são sequestrados, e cabe a um único herói trazê-los de volta em segurança: um jovem entregador, Arthur, o Bode. Seus sonhos de se tornar um barbeiro de renome mundial são colocados em espera quando, da noite para o dia, ele se torna pai. Para manter o",
+   "url": "https://www.ingresso.com/filme/guardioes-do-reino?city=curitiba"
+  },
+  "f33272": {
+   "id": "f33272",
+   "titulo": "Filhos De Sangue E Osso",
+   "tituloOriginal": "Children of Blood and Bone",
+   "data": "2027-01-14",
+   "generos": [
+    "Ação",
+    "Aventura",
+    "Drama",
+    "Fantasia"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/filhos-de-sangue-e-osso/f635e872-e46f-43e0-a269-192a6c39d8ce.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "0",
+   "sinopse": "A trama, acompanharemos uma jovem que está decidida em recuperar a magia de seu povo, enquanto une forças com aliados improváveis para lutar contra um governo brutal.",
+   "url": "https://www.ingresso.com/filme/filhos-de-sangue-e-osso?city=curitiba"
+  },
+  "f33393": {
+   "id": "f33393",
+   "titulo": "A Bola Preta",
+   "tituloOriginal": "La Bola Negra",
+   "data": "2027-01-14",
+   "generos": [
+    "Drama",
+    "Guerra",
+    "Romance"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/a-bola-preta/a78d3696-a36b-4ed1-b88a-ee6adfb90e66.webp",
+   "classificacao": "16 anos",
+   "duracao": "155",
+   "sinopse": "Em três momentos da história da Espanha — 1932, a Guerra Civil em 1937 e 2017 —, as vidas de três homens se entrelaçam através do desejo, da sexualidade, da dor e da herança. Inspirado em uma das últimas obras inacabadas de Federico García Lorca, este épico queer investiga como o amor e a identidade sobrevivem à guerra, à repressão e ao silêncio herdado. Filme vencedor do prêmio de Melhor Direção ",
+   "url": "https://www.ingresso.com/filme/a-bola-preta?city=curitiba"
+  },
+  "f34299": {
+   "id": "f34299",
+   "titulo": "Beekeeper 2 – Sem Perdão",
+   "tituloOriginal": "Beekeeper 2",
+   "data": "2027-01-14",
+   "generos": [
+    "Ficção"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/beekeeper-2-sem-perdao/f8e2d68b-dfb1-4aed-aadc-6e7050d16db8.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "0",
+   "sinopse": "Jason Statham está de volta como Adam Clay em Beekeper 2 – Sem Perdão (The Beekeeper 2). Forçado a voltar à luta quando a organização Beekeeper se torna rebelde e passa a buscar o controle do governo, Clay precisa enfrentar justamente o grupo que o criou.",
+   "url": "https://www.ingresso.com/filme/beekeeper-2-sem-perdao?city=curitiba"
+  },
+  "f34430": {
+   "id": "f34430",
+   "titulo": "River – Morte Sem Rosto",
+   "tituloOriginal": "River",
+   "data": "2027-01-14",
+   "generos": [
+    "Drama",
+    "Suspense"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/river-morte-sem-rosto/da153ea8-f4a1-4917-87c0-22db79555a38.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "0",
+   "sinopse": "",
+   "url": "https://www.ingresso.com/filme/river-morte-sem-rosto?city=curitiba"
+  },
+  "f34539": {
+   "id": "f34539",
+   "titulo": "Marama - A Herança Do Mal",
+   "tituloOriginal": "Mārama",
+   "data": "2027-01-14",
+   "generos": [
+    "Terror"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/marama-a-heranca-do-mal/69a735d3-962d-4b69-8d54-ee2a184aa7b6.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "85",
+   "sinopse": "Em 1859, a jovem maori Mary viaja da Nova Zelândia para North Yorkshire, na Inglaterra, em busca de informações sobre sua família. Ao chegar, é acolhida por um aristocrata e ex baleeiro admirador de sua cultura e que lhe oferece um emprego de governanta de sua neta. No entanto, ela começa a ter visões e pesadelos na casa relacionados a uma horrível herança colonial.",
+   "url": "https://www.ingresso.com/filme/marama-a-heranca-do-mal?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-14T17:28:25-03:00",
+ "atualizadoEm": "2026-12-15T03:21:35-03:00",
  "janelaDias": 30,
  "erro": null
 }
