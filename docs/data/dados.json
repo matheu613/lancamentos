@@ -1823,6 +1823,20 @@
    "idioma": "English",
    "sinopse": "Mayor of Kingstown is set in a small Michigan town where the only industry remaining are federal, state, and private prisons, the story follows the McLusky family, the power brokers between the police, criminals, inmates, prison guards and politicians, in a city completely dependent on prisons and the prisoners they contain. It is a stark and brutal look at the business of incarceration.",
    "url": "https://www.paramountplus.com/shows/mayor-of-kingstown/"
+  },
+  "s58087-6": {
+   "id": "s58087-6",
+   "titulo": "16 ukers helvete",
+   "temporada": 6,
+   "data": "2027-01-11",
+   "generos": [
+    "Esportes"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/553/1383862.jpg",
+   "plataforma": "HBO Max",
+   "idioma": "Norwegian",
+   "sinopse": "16 ukers helvete is a Norwegian entertainment program, based on the Swedish program Den stora hälsoresan.",
+   "url": "https://play.max.com/show/147316d8-7eff-4c47-a1d3-0bfc0c86cdd5"
   }
  },
  "filmes": {
@@ -3310,7 +3324,7 @@
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/jumanji-mundo-real/5f6aa3f7-00cc-4201-8d81-b64365b72e9d.webp",
    "classificacao": "Verifique a Classificação",
-   "duracao": "0",
+   "duracao": "90",
    "sinopse": "Depois de sobreviverem às perigosas aventuras dentro de Jumanji, Spencer, Bethany, Fridge e Martha acreditavam ter deixado o jogo para trás de uma vez por todas. Mas tudo muda quando o poder de Jumanji ultrapassa os limites do console e invade o mundo real. Criaturas selvagens, cenários impossíveis e desafios mortais começam a surgir pelas cidades, espalhando caos e destruição. Agora, os amigos pr",
    "url": "https://www.ingresso.com/filme/jumanji-mundo-real?city=curitiba"
   },
@@ -3320,12 +3334,14 @@
    "tituloOriginal": "Paper Tiger",
    "data": "2027-01-07",
    "generos": [
+    "Crime",
     "Drama",
-    "Suspense"
+    "Suspense",
+    "Thriller"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/tigre-de-papel/d6d9c2e0-508d-4660-abc9-c41c01bef581.webp",
    "classificacao": "Verifique a Classificação",
-   "duracao": "0",
+   "duracao": "115",
    "sinopse": "Dois irmãos perseguem o sonho americano, mas são envolvidos em uma perigosa conspiração da máfia russa que aterroriza sua família, testando seu vínculo à medida que a traição se torna possível.\n\n",
    "url": "https://www.ingresso.com/filme/tigre-de-papel?city=curitiba"
   },
@@ -3351,6 +3367,7 @@
    "data": "2027-01-14",
    "generos": [
     "Animação",
+    "Aventura",
     "Família",
     "Infantil"
    ],
@@ -3371,10 +3388,10 @@
     "Drama",
     "Fantasia"
    ],
-   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/filhos-de-sangue-e-osso/f635e872-e46f-43e0-a269-192a6c39d8ce.webp",
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/filhos-de-sangue-e-osso/6bc2abbb-3828-4f59-ba84-9ccd6777097c.webp",
    "classificacao": "Verifique a Classificação",
-   "duracao": "0",
-   "sinopse": "A trama, acompanharemos uma jovem que está decidida em recuperar a magia de seu povo, enquanto une forças com aliados improváveis para lutar contra um governo brutal.",
+   "duracao": "146",
+   "sinopse": "Uma jovem e o irmão partem em uma jornada para recuperar a magia que foi violentamente roubada de seu povo, aliando-se à filha e ao filho de um rei para lutar contra o domínio brutal dele.",
    "url": "https://www.ingresso.com/filme/filhos-de-sangue-e-osso?city=curitiba"
   },
   "f33393": {
@@ -3388,7 +3405,7 @@
     "Romance"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/a-bola-preta/a78d3696-a36b-4ed1-b88a-ee6adfb90e66.webp",
-   "classificacao": "16 anos",
+   "classificacao": "Verifique a Classificação",
    "duracao": "155",
    "sinopse": "Em três momentos da história da Espanha — 1932, a Guerra Civil em 1937 e 2017 —, as vidas de três homens se entrelaçam através do desejo, da sexualidade, da dor e da herança. Inspirado em uma das últimas obras inacabadas de Federico García Lorca, este épico queer investiga como o amor e a identidade sobrevivem à guerra, à repressão e ao silêncio herdado. Filme vencedor do prêmio de Melhor Direção ",
    "url": "https://www.ingresso.com/filme/a-bola-preta?city=curitiba"
@@ -3399,11 +3416,12 @@
    "tituloOriginal": "Beekeeper 2",
    "data": "2027-01-14",
    "generos": [
-    "Ficção"
+    "Crime",
+    "Thriller"
    ],
-   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/beekeeper-2-sem-perdao/f8e2d68b-dfb1-4aed-aadc-6e7050d16db8.webp",
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/beekeeper-2-sem-perdao/93318043-9702-4816-ba22-f87e402f6f34.webp",
    "classificacao": "Verifique a Classificação",
-   "duracao": "0",
+   "duracao": "116",
    "sinopse": "Jason Statham está de volta como Adam Clay em Beekeper 2 – Sem Perdão (The Beekeeper 2). Forçado a voltar à luta quando a organização Beekeeper se torna rebelde e passa a buscar o controle do governo, Clay precisa enfrentar justamente o grupo que o criou.",
    "url": "https://www.ingresso.com/filme/beekeeper-2-sem-perdao?city=curitiba"
   },
@@ -3418,8 +3436,8 @@
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/river-morte-sem-rosto/da153ea8-f4a1-4917-87c0-22db79555a38.webp",
    "classificacao": "Verifique a Classificação",
-   "duracao": "0",
-   "sinopse": "",
+   "duracao": "92",
+   "sinopse": "Três irmãos que, depois de ficarem presos em um barco em um rio rural, são perseguidos por um assassino sem rosto.",
    "url": "https://www.ingresso.com/filme/river-morte-sem-rosto?city=curitiba"
   },
   "f34539": {
@@ -3435,9 +3453,38 @@
    "duracao": "85",
    "sinopse": "Em 1859, a jovem maori Mary viaja da Nova Zelândia para North Yorkshire, na Inglaterra, em busca de informações sobre sua família. Ao chegar, é acolhida por um aristocrata e ex baleeiro admirador de sua cultura e que lhe oferece um emprego de governanta de sua neta. No entanto, ela começa a ter visões e pesadelos na casa relacionados a uma horrível herança colonial.",
    "url": "https://www.ingresso.com/filme/marama-a-heranca-do-mal?city=curitiba"
+  },
+  "f33735": {
+   "id": "f33735",
+   "titulo": "A Margem Do Rio",
+   "tituloOriginal": "A Margem do Rio",
+   "data": "2027-01-07",
+   "generos": [
+    "Drama",
+    "Suspense"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/a-margem-do-rio/4de939d9-9d26-4fed-bcbc-9b0de4cbe363.webp",
+   "classificacao": "18 anos",
+   "duracao": "119",
+   "sinopse": "Ambientado no Recife, cidade entrecortada por rios e manguezais, o filme acompanha Izaquiel, um jovem auxiliar de serviços gerais cuja busca noturna por encontros secretos no mangue o leva até Jeremias, um pescador intrigante e magnético. À medida que uma ameaça externa invade o lugar trazendo violência, os dois embarcam em uma jornada pelas profundezas do manguezal, onde realidade e mito se entre",
+   "url": "https://www.ingresso.com/filme/a-margem-do-rio?city=curitiba"
+  },
+  "f34225": {
+   "id": "f34225",
+   "titulo": "O Homem Do Fraque Verde",
+   "tituloOriginal": "O Homem Do Fraque Verde",
+   "data": "2027-01-07",
+   "generos": [
+    "Documentário"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/o-homem-do-fraque-verde/ba72cd26-9a0a-4c6c-af82-1944e697bf91.webp",
+   "classificacao": "12 anos",
+   "duracao": "73",
+   "sinopse": "O documentário investiga a história e o simbolismo do Homem da Meia-Noite, personagem tradicional do Carnaval de Olinda que percorre as ladeiras da cidade desde 1932. Além da dimensão carnavalesca, a produção aborda a devoção popular, o misticismo e as diferentes tradições religiosas associadas ao personagem ao longo das décadas.",
+   "url": "https://www.ingresso.com/filme/o-homem-do-fraque-verde?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-16T01:12:31-03:00",
+ "atualizadoEm": "2026-12-16T16:21:47-03:00",
  "janelaDias": 30,
  "erro": null
 }
