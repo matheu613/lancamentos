@@ -607,7 +607,7 @@
     "Drama",
     "Romance"
    ],
-   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1625106.jpg",
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1646032.jpg",
    "plataforma": "Netflix",
    "idioma": "English",
    "sinopse": "Inspired by the internationally beloved bestseller of the same name, Unaccustomed Earth is an epic, soapy drama about a tight-knit immigrant community navigating love, desire, and belonging. When a star-crossed romance between a devoted wife and her long-lost love comes to light, a scandalous affair is born and new battle lines are drawn in the elite, insular Indian American community of Cambridge",
@@ -1837,6 +1837,23 @@
    "idioma": "Norwegian",
    "sinopse": "16 ukers helvete is a Norwegian entertainment program, based on the Swedish program Den stora hälsoresan.",
    "url": "https://play.max.com/show/147316d8-7eff-4c47-a1d3-0bfc0c86cdd5"
+  },
+  "s96222-1": {
+   "id": "s96222-1",
+   "titulo": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+   "temporada": 1,
+   "data": "2027-01-04",
+   "generos": [
+    "Comédia",
+    "Aventura",
+    "Anime",
+    "Fantasia"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1636012.jpg",
+   "plataforma": "Crunchyroll",
+   "idioma": "Japanese",
+   "sinopse": "Forty-year-old Satoshi Osako is a farmer in the Japanese countryside—and a hardcore player of Swords &amp; Sorceries, an online VRRPG. The day he finally manages to defeat the game's final boss, it curses him with its dying breath and kills him in real life! With a little help from a carefree goddess, Satoshi finds himself reincarnated into a mysterious new world as his in-game character, the incr",
+   "url": "https://arafo-kenja.com/"
   }
  },
  "filmes": {
@@ -3466,7 +3483,7 @@
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/a-margem-do-rio/4de939d9-9d26-4fed-bcbc-9b0de4cbe363.webp",
    "classificacao": "18 anos",
    "duracao": "119",
-   "sinopse": "Ambientado no Recife, cidade entrecortada por rios e manguezais, o filme acompanha Izaquiel, um jovem auxiliar de serviços gerais cuja busca noturna por encontros secretos no mangue o leva até Jeremias, um pescador intrigante e magnético. À medida que uma ameaça externa invade o lugar trazendo violência, os dois embarcam em uma jornada pelas profundezas do manguezal, onde realidade e mito se entre",
+   "sinopse": "Izaquiel trabalha como auxiliar de limpeza numa igreja evangélica no Recife durante o dia. À noite, ele se aventura pela densa floresta de mangue que contorna as margens do rio em busca de encontros clandestinos de prazer. Nesse ambiente perigoso e sedutor, Izaquiel conhece Jeremias, um pescador misterioso e magnético. Quando uma onda de ataques brutais ameaça essa comunidade secreta, Jeremias con",
    "url": "https://www.ingresso.com/filme/a-margem-do-rio?city=curitiba"
   },
   "f34225": {
@@ -3498,7 +3515,7 @@
    "url": "https://www.ingresso.com/filme/cinco-julias?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-16T22:43:57-03:00",
+ "atualizadoEm": "2026-12-17T12:41:00-03:00",
  "janelaDias": 30,
  "erro": null
 }
