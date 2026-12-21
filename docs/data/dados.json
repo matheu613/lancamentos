@@ -1869,6 +1869,52 @@
    "idioma": "English",
    "sinopse": "Raised by a swordsmith and trained to wield blades with deadly precision, Mizu is a highly skilled warrior — and she's out for bloody revenge.",
    "url": "https://www.netflix.com/title/81144203"
+  },
+  "s52343-2": {
+   "id": "s52343-2",
+   "titulo": "Ahsoka",
+   "temporada": 2,
+   "data": "2027-01-20",
+   "generos": [
+    "Ação",
+    "Aventura",
+    "Ficção científica"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/636/1592346.jpg",
+   "plataforma": "Disney+",
+   "idioma": "English",
+   "sinopse": "Set after the fall of the Empire, Ahsoka follows the former Jedi knight Ahsoka Tano as she investigates an emerging threat to a vulnerable galaxy.",
+   "url": "https://www.disneyplus.com/series/ahsoka/pdpjs2TO4zJ4"
+  },
+  "s56678-6": {
+   "id": "s56678-6",
+   "titulo": "The Ms. Pat Show",
+   "temporada": 6,
+   "data": "2027-01-20",
+   "generos": [
+    "Comédia"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/607/1517868.jpg",
+   "plataforma": "Paramount+",
+   "idioma": "English",
+   "sinopse": "The multi-camera sitcom will tell the story of a former convicted felon turned suburban mom (Ms. Pat), whose hustle and resilient spirit was forged on the streets of Atlanta. To much reserve, she now finds herself in conservative middle America alongside her well-intentioned husband. The struggle of a sister,and two distinct sets of kids, raised under very different circumstances.",
+   "url": "https://www.paramountplus.com/shows/the-ms-pat-show/"
+  },
+  "s83084-1": {
+   "id": "s83084-1",
+   "titulo": "Bloodaxe",
+   "temporada": 1,
+   "data": "2027-01-20",
+   "generos": [
+    "Drama",
+    "Ação",
+    "História"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/645/1613282.jpg",
+   "plataforma": "Prime Video",
+   "idioma": "English",
+   "sinopse": "Bloodaxe is an epic historical drama that chronicles the rise of one of history's most famous Viking warriors, Erik Bloodaxe, and his formidable wife, Gunnhild, Mother of Kings. As they fight for the throne of Norway, the land is torn apart by fierce rivals, shifting loyalties, and bloody betrayals. With war looming and chaos consuming the kingdom, drawing in the ruthless Kings of other Scandinavi",
+   "url": "https://www.tvmaze.com/shows/83084/bloodaxe"
   }
  },
  "filmes": {
@@ -3237,7 +3283,7 @@
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/nosso-lar-3-vida-eterna/625f6a7e-443e-4303-b3e1-d51b047f12a5.webp",
    "classificacao": "Verifique a Classificação",
-   "duracao": "0",
+   "duracao": "94",
    "sinopse": "A líder de uma casa espiritual nas zonas umbralinas enfrenta os abismos mais sombrios para resgatar espíritos arrependidos e salvar sua alma gêmea perdida nas trevas.",
    "url": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=curitiba"
   },
@@ -3530,7 +3576,7 @@
    "url": "https://www.ingresso.com/filme/cinco-julias?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-20T21:16:45-03:00",
+ "atualizadoEm": "2026-12-21T15:44:21-03:00",
  "janelaDias": 30,
  "erro": null
 }
