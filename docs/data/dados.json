@@ -1915,6 +1915,22 @@
    "idioma": "English",
    "sinopse": "Bloodaxe is an epic historical drama that chronicles the rise of one of history's most famous Viking warriors, Erik Bloodaxe, and his formidable wife, Gunnhild, Mother of Kings. As they fight for the throne of Norway, the land is torn apart by fierce rivals, shifting loyalties, and bloody betrayals. With war looming and chaos consuming the kingdom, drawing in the ruthless Kings of other Scandinavi",
    "url": "https://www.tvmaze.com/shows/83084/bloodaxe"
+  },
+  "s47549-4": {
+   "id": "s47549-4",
+   "titulo": "Ginny & Georgia",
+   "temporada": 4,
+   "data": "2027-01-21",
+   "generos": [
+    "Drama",
+    "Comédia",
+    "Crime"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/570/1427139.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Free-spirited Georgia and her two kids, Ginny and Austin, move north in search of a fresh start but find that the road to new beginnings can be bumpy.",
+   "url": "https://www.netflix.com/title/81025696"
   }
  },
  "filmes": {
@@ -3574,9 +3590,146 @@
    "duracao": "104",
    "sinopse": "De madrugada, sem o menor aviso, todas as mensagens que todo mundo já enviou por e-mail e pelas redes sociais vazam na internet. E a vida de cinco jovens que têm o mesmo nome — Julia — vira de cabeça para baixo. Uma série de incidentes faz com que as cinco se encontrem. Cada uma tem o seu motivo, mas todas querem fugir de suas vidas o quanto antes.",
    "url": "https://www.ingresso.com/filme/cinco-julias?city=curitiba"
+  },
+  "f31538": {
+   "id": "f31538",
+   "titulo": "Lobis-Homem",
+   "tituloOriginal": "Werwulf",
+   "data": "2027-01-21",
+   "generos": [
+    "Suspense",
+    "Terror"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/lobis-homem/97c77864-7ee5-43ee-a3c7-8a8eb6c70a81.webp",
+   "classificacao": "18 anos",
+   "duracao": "121",
+   "sinopse": "Em plena Inglaterra medieval do século XIII, um homem enfrenta sua transformação em lobisomem, lidando com as consequências sobrenaturais e os perigos da época.",
+   "url": "https://www.ingresso.com/filme/lobis-homem?city=curitiba"
+  },
+  "f33688": {
+   "id": "f33688",
+   "titulo": "Rolling Loud: Um Festival De Problemas",
+   "tituloOriginal": "Rolling Loud",
+   "data": "2027-01-21",
+   "generos": [
+    "Comédia",
+    "Musical"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/rolling-loud-um-festival-de-problemas/6978bcb4-777d-4b93-9005-0c6b9d7cf92a.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "95",
+   "sinopse": "Desesperado para se reconectar com seu filho de 13 anos, Hank o leva secretamente ao festival Rolling Loud, contrariando a vontade de sua esposa. Quando Zion, desaparece em meio a multidão do enorme festival, Hank conta com a ajuda inesperada de aliados improváveis e mergulha em uma busca cada vez mais insana, ao mesmo tempo em que esconde a verdade da esposa e encara a realidade mais difícil de a",
+   "url": "https://www.ingresso.com/filme/rolling-loud-um-festival-de-problemas?city=curitiba"
+  },
+  "f33692": {
+   "id": "f33692",
+   "titulo": "Hershey",
+   "tituloOriginal": "Hershey",
+   "data": "2027-01-21",
+   "generos": [
+    "Biografia",
+    "Drama",
+    "História",
+    "Romance"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/hershey/f50ddd52-99ab-4e66-b782-517579beb9c9.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "108",
+   "sinopse": "A história original de Milton e Kitty Hershey, que, diante de uma tragédia, decidem deixar sua fortuna acumulada de chocolate nas mãos de crianças.",
+   "url": "https://www.ingresso.com/filme/hershey?city=curitiba"
+  },
+  "f34117": {
+   "id": "f34117",
+   "titulo": "Rose",
+   "tituloOriginal": "Rose",
+   "data": "2027-01-21",
+   "generos": [
+    "Drama",
+    "História",
+    "LGBT"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/rose/54727871-03cd-40d8-89bc-e962a2b2d06d.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "94",
+   "sinopse": "Em meio à turbulência da Guerra dos Trinta Anos, em algum lugar da Alemanha, um misterioso soldado aparece em um vilarejo protestante isolado. De baixa estatura, personalidade tranquila e rosto desfigurado por uma cicatriz, o forasteiro se apresenta como herdeiro de uma fazenda abandonada e apresenta um documento para comprovar sua reivindicação diante dos desconfiados moradores. Com o passar do t",
+   "url": "https://www.ingresso.com/filme/rose?city=curitiba"
+  },
+  "f34279": {
+   "id": "f34279",
+   "titulo": "O Sentido Da Vida",
+   "tituloOriginal": "Soudain",
+   "data": "2027-01-21",
+   "generos": [
+    "Drama"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/o-sentido-da-vida/d60e334a-706a-4e61-8268-3558017cbe51.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "196",
+   "sinopse": "Diretora de uma instituição de cuidados para idosos, Marie-Lou se esforça para introduzir uma filosofia inovadora de atendimento baseada na escuta e no respeito à dignidade dos residentes, apesar da resistência de parte de sua equipe. Seu encontro com Mari, uma diretora de teatro japonesa que luta contra o câncer, irá alterar profundamente seu caminho. Ao formarem uma amizade profunda e de apoio m",
+   "url": "https://www.ingresso.com/filme/o-sentido-da-vida?city=curitiba"
+  },
+  "f34478": {
+   "id": "f34478",
+   "titulo": "Artificial",
+   "tituloOriginal": "Artificial",
+   "data": "2027-01-21",
+   "generos": [
+    "Biografia",
+    "Comédia",
+    "Drama",
+    "Suspense"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/artificial/ed92d5ef-b895-4f34-afdc-9a453b0e3aa8.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "140",
+   "sinopse": "O drama corporativo caótico da OpenAI quando seu CEO Sam Altman foi despedido repentinamente pela junta diretiva, acabando com uma crise que sacudiu o Vale do Silício, até seu retorno surpresa dias depois.",
+   "url": "https://www.ingresso.com/filme/artificial?city=curitiba"
+  },
+  "f34536": {
+   "id": "f34536",
+   "titulo": "Acossado (Relançamento)",
+   "tituloOriginal": "À bout de souffle",
+   "data": "2027-01-21",
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/acossado-relancamento/9f8edeb1-d190-4a2e-8f2e-9f943c2e9d37.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "90",
+   "sinopse": "Um jovem delinquente que rouba carros e vive à margem da lei, mata um policial durante uma fuga e segue para Paris, onde procura Patricia, uma estudante americana por quem está apaixonado. Enquanto tenta escapar da polícia, ele busca convencer a jovem a acompanhá-lo, sem perceber que a relação entre os dois caminha para um desfecho imprevisível.",
+   "url": "https://www.ingresso.com/filme/acossado-relancamento?city=curitiba"
+  },
+  "f34631": {
+   "id": "f34631",
+   "titulo": "O Delator",
+   "tituloOriginal": "O Delator",
+   "data": "2027-01-21",
+   "generos": [
+    "Drama"
+   ],
+   "imagem": "",
+   "classificacao": "16 anos",
+   "duracao": "80",
+   "sinopse": "O Delator é um filme de drama brasileiro baseado no conto O Livro dos Panegíricos, do livro Romance Negro e Outras Histórias , de Rubem Fonseca. A obra ainda não teve a sinopse oficial divulgada.",
+   "url": "https://www.ingresso.com/filme/o-delator?city=curitiba"
+  },
+  "f34642": {
+   "id": "f34642",
+   "titulo": "Vanunu E Totoii - Revolta Das Aguas",
+   "tituloOriginal": "Vanunu E Totoii - Revolta Das Aguas",
+   "data": "2026-12-21",
+   "generos": [
+    "Ficção"
+   ],
+   "imagem": "",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "0",
+   "sinopse": "",
+   "url": "https://www.ingresso.com/filme/vanunu-e-totoii-revolta-das-aguas?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-21T23:36:10-03:00",
+ "atualizadoEm": "2026-12-22T13:33:04-03:00",
  "janelaDias": 30,
  "erro": null
 }
