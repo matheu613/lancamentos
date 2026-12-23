@@ -1931,6 +1931,37 @@
    "idioma": "English",
    "sinopse": "Free-spirited Georgia and her two kids, Ginny and Austin, move north in search of a fresh start but find that the road to new beginnings can be bumpy.",
    "url": "https://www.netflix.com/title/81025696"
+  },
+  "s75029-1": {
+   "id": "s75029-1",
+   "titulo": "Neuromancer",
+   "temporada": 1,
+   "data": "2027-01-22",
+   "generos": [
+    "Drama",
+    "Ficção científica"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/633/1584736.jpg",
+   "plataforma": "Apple TV+",
+   "idioma": "English",
+   "sinopse": "Neuromancer follows a damaged, top-rung super-hacker named Case who is thrust into a web of digital espionage and high stakes crime with his partner Molly, a razor-girl assassin with mirrored eyes, aiming to pull a heist on a corporate dynasty with untold secrets.",
+   "url": "https://tv.apple.com/show/neuromancer/umc.cmc.ym2z4w07kwsi1wywwxtyckr"
+  },
+  "s94213-1": {
+   "id": "s94213-1",
+   "titulo": "Los secretos de la cortesana",
+   "temporada": 1,
+   "data": "2027-01-22",
+   "generos": [
+    "Drama",
+    "Romance",
+    "História"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/640/1601417.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Spanish",
+   "sinopse": "Julia Ponce, daughter of the court painter, arrives at the royal palace and is captivated by its dazzling atmosphere. There she meets Gonzalo, the crown prince, who has returned to Spain, forced by the King, to get married. Surrounding the impossible and prohibited relationship between Julia and Gonzalo, intrigues, jealousy and passion are unleashed in a court full of ambitions, deceit and revenge",
+   "url": "https://www.netflix.com/title/81699491"
   }
  },
  "filmes": {
@@ -3729,7 +3760,7 @@
    "url": "https://www.ingresso.com/filme/vanunu-e-totoii-revolta-das-aguas?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-22T22:08:56-03:00",
+ "atualizadoEm": "2026-12-23T13:24:17-03:00",
  "janelaDias": 30,
  "erro": null
 }
