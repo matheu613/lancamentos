@@ -1466,7 +1466,7 @@
    "generos": [
     "Drama"
    ],
-   "imagem": null,
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1648655.jpg",
    "plataforma": "Netflix",
    "idioma": "English",
    "sinopse": "Exploring toxic female friendship through the lens of a sexy, emotional thriller, Poser centers around two estranged, former best friends. When one of them is given a chance to live the life she's long coveted, and maybe get answers as to why they fell out years ago, she finds herself in a psychological game of revenge, betrayal, and heartbreak — ultimately altering their lives, and those around t",
@@ -1962,6 +1962,20 @@
    "idioma": "Spanish",
    "sinopse": "Julia Ponce, daughter of the court painter, arrives at the royal palace and is captivated by its dazzling atmosphere. There she meets Gonzalo, the crown prince, who has returned to Spain, forced by the King, to get married. Surrounding the impossible and prohibited relationship between Julia and Gonzalo, intrigues, jealousy and passion are unleashed in a court full of ambitions, deceit and revenge",
    "url": "https://www.netflix.com/title/81699491"
+  },
+  "s92840-3": {
+   "id": "s92840-3",
+   "titulo": "Lock Upp",
+   "temporada": 3,
+   "data": "2027-01-16",
+   "generos": [
+    "Reality"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/630/1576331.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Fifteen newsworthy celebrities must own their truth in the court of public opinion. Can they control the narrative, or will they be locked out?",
+   "url": "https://www.netflix.com/title/82146940"
   }
  },
  "filmes": {
@@ -3280,7 +3294,7 @@
    "id": "f30652",
    "titulo": "Angry Birds 3 - O Filme",
    "tituloOriginal": "The Angry Birds Movie 3",
-   "data": "2026-12-31",
+   "data": "2026-12-30",
    "generos": [
     "Animação"
    ],
@@ -3760,7 +3774,7 @@
    "url": "https://www.ingresso.com/filme/vanunu-e-totoii-revolta-das-aguas?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-25T21:59:08-03:00",
+ "atualizadoEm": "2026-12-26T12:35:13-03:00",
  "janelaDias": 30,
  "erro": null
 }
