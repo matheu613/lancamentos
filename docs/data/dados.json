@@ -1976,6 +1976,22 @@
    "idioma": "English",
    "sinopse": "Fifteen newsworthy celebrities must own their truth in the court of public opinion. Can they control the narrative, or will they be locked out?",
    "url": "https://www.netflix.com/title/82146940"
+  },
+  "s60547-4": {
+   "id": "s60547-4",
+   "titulo": "NCIS: Sydney",
+   "temporada": 4,
+   "data": "2027-01-26",
+   "generos": [
+    "Drama",
+    "Ação",
+    "Crime"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/591/1479848.jpg",
+   "plataforma": "Paramount+",
+   "idioma": "English",
+   "sinopse": "With rising international tensions in the Indo-Pacific, a brilliant and eclectic team of U.S. NCIS agents and the Australian Federal Police (AFP) are grafted into a multinational taskforce to keep naval crimes in check in the most contested patch of ocean on the planet.",
+   "url": "https://www.paramountplus.com/shows/ncis-sydney/"
   }
  },
  "filmes": {
@@ -3774,7 +3790,7 @@
    "url": "https://www.ingresso.com/filme/vanunu-e-totoii-revolta-das-aguas?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-26T21:26:52-03:00",
+ "atualizadoEm": "2026-12-27T12:57:00-03:00",
  "janelaDias": 30,
  "erro": null
 }
