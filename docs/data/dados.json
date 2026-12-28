@@ -1992,6 +1992,35 @@
    "idioma": "English",
    "sinopse": "With rising international tensions in the Indo-Pacific, a brilliant and eclectic team of U.S. NCIS agents and the Australian Federal Police (AFP) are grafted into a multinational taskforce to keep naval crimes in check in the most contested patch of ocean on the planet.",
    "url": "https://www.paramountplus.com/shows/ncis-sydney/"
+  },
+  "s90871-2": {
+   "id": "s90871-2",
+   "titulo": "American Gladiators",
+   "temporada": 2,
+   "data": "2027-01-27",
+   "generos": [
+    "Ação",
+    "Esportes"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/621/1554774.jpg",
+   "plataforma": "Prime Video",
+   "idioma": "English",
+   "sinopse": "The iconic competition returns with each episode featuring weekend warriors from across the nation stepping into the Arena to face 16 powerful new Gladiators. From classic events like Joust, Powerball, Hang Tough, and The Wall, to high-impact new challenges including The Ring and Collision, every showdown demands pure grit, strategy, and heart. Only one man and one woman will conquer the Arena, cl",
+   "url": "https://www.amazon.com/gp/video/detail/B0GPL93WST/"
+  },
+  "s95583-1": {
+   "id": "s95583-1",
+   "titulo": "She's Fine",
+   "temporada": 1,
+   "data": "2027-01-27",
+   "generos": [
+    "Comédia"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1648297.jpg",
+   "plataforma": "Apple TV+",
+   "idioma": null,
+   "sinopse": "Fresh off a messy divorce, Heidi sets out to secure a lively second act for herself and her kids. But when she stumbles into coordinating her father's retirement community sexcapades, Heidi is forced into an unlikely alliance with his girlfriend's perpetually single son.",
+   "url": "https://www.tvmaze.com/shows/95583/shes-fine"
   }
  },
  "filmes": {
@@ -3663,7 +3692,7 @@
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/lobis-homem/97c77864-7ee5-43ee-a3c7-8a8eb6c70a81.webp",
    "classificacao": "18 anos",
-   "duracao": "121",
+   "duracao": "120",
    "sinopse": "Em plena Inglaterra medieval do século XIII, um homem enfrenta sua transformação em lobisomem, lidando com as consequências sobrenaturais e os perigos da época.",
    "url": "https://www.ingresso.com/filme/lobis-homem?city=curitiba"
   },
@@ -3788,9 +3817,23 @@
    "duracao": "0",
    "sinopse": "",
    "url": "https://www.ingresso.com/filme/vanunu-e-totoii-revolta-das-aguas?city=curitiba"
+  },
+  "f34277": {
+   "id": "f34277",
+   "titulo": "Victor, Como Hugo",
+   "tituloOriginal": "Victor Comme Tout le Monde",
+   "data": "2026-12-24",
+   "generos": [
+    "Comédia Dramática"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/victor-como-hugo/9be31755-e6ad-4064-b77f-f502a5796161.webp",
+   "classificacao": "Livre",
+   "duracao": "88",
+   "sinopse": "Robert Zucchini, um ator de sucesso inspirado por Victor Hugo, vive uma vida marcada pela melancolia. Quando sua filha, que não viu crescer, reaparece, ele é confrontado com a possibilidade de trocar a admiração do público pela descoberta do amor paterno.",
+   "url": "https://www.ingresso.com/filme/victor-como-hugo?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-27T21:46:28-03:00",
+ "atualizadoEm": "2026-12-28T16:53:45-03:00",
  "janelaDias": 30,
  "erro": null
 }
