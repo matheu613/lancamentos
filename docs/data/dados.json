@@ -2021,6 +2021,20 @@
    "idioma": null,
    "sinopse": "Fresh off a messy divorce, Heidi sets out to secure a lively second act for herself and her kids. But when she stumbles into coordinating her father's retirement community sexcapades, Heidi is forced into an unlikely alliance with his girlfriend's perpetually single son.",
    "url": "https://www.tvmaze.com/shows/95583/shes-fine"
+  },
+  "s89153-2": {
+   "id": "s89153-2",
+   "titulo": "Free Bert",
+   "temporada": 2,
+   "data": "2027-01-28",
+   "generos": [
+    "Comédia"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/610/1525203.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "A gloriously messy dad and his equally unfiltered family cause chaos when they try to fit in with the snobby families at their fancy new school.",
+   "url": "https://www.netflix.com/title/81696123"
   }
  },
  "filmes": {
@@ -3507,7 +3521,7 @@
     "Ficção"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/jumanji-mundo-real/5f6aa3f7-00cc-4201-8d81-b64365b72e9d.webp",
-   "classificacao": "Verifique a Classificação",
+   "classificacao": "12 anos",
    "duracao": "90",
    "sinopse": "Depois de sobreviverem às perigosas aventuras dentro de Jumanji, Spencer, Bethany, Fridge e Martha acreditavam ter deixado o jogo para trás de uma vez por todas. Mas tudo muda quando o poder de Jumanji ultrapassa os limites do console e invade o mundo real. Criaturas selvagens, cenários impossíveis e desafios mortais começam a surgir pelas cidades, espalhando caos e destruição. Agora, os amigos pr",
    "url": "https://www.ingresso.com/filme/jumanji-mundo-real?city=curitiba"
@@ -3573,7 +3587,7 @@
     "Fantasia"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/filhos-de-sangue-e-osso/6bc2abbb-3828-4f59-ba84-9ccd6777097c.webp",
-   "classificacao": "Verifique a Classificação",
+   "classificacao": "14 anos",
    "duracao": "146",
    "sinopse": "Uma jovem e o irmão partem em uma jornada para recuperar a magia que foi violentamente roubada de seu povo, aliando-se à filha e ao filho de um rei para lutar contra o domínio brutal dele.",
    "url": "https://www.ingresso.com/filme/filhos-de-sangue-e-osso?city=curitiba"
@@ -3604,7 +3618,7 @@
     "Thriller"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/beekeeper-2-sem-perdao/93318043-9702-4816-ba22-f87e402f6f34.webp",
-   "classificacao": "Verifique a Classificação",
+   "classificacao": "18 anos",
    "duracao": "116",
    "sinopse": "Jason Statham está de volta como Adam Clay em Beekeper 2 – Sem Perdão (The Beekeeper 2). Forçado a voltar à luta quando a organização Beekeeper se torna rebelde e passa a buscar o controle do governo, Clay precisa enfrentar justamente o grupo que o criou.",
    "url": "https://www.ingresso.com/filme/beekeeper-2-sem-perdao?city=curitiba"
@@ -3619,7 +3633,7 @@
     "Suspense"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/river-morte-sem-rosto/da153ea8-f4a1-4917-87c0-22db79555a38.webp",
-   "classificacao": "Verifique a Classificação",
+   "classificacao": "18 anos",
    "duracao": "92",
    "sinopse": "Três irmãos que, depois de ficarem presos em um barco em um rio rural, são perseguidos por um assassino sem rosto.",
    "url": "https://www.ingresso.com/filme/river-morte-sem-rosto?city=curitiba"
@@ -3633,7 +3647,7 @@
     "Terror"
    ],
    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/marama-a-heranca-do-mal/69a735d3-962d-4b69-8d54-ee2a184aa7b6.webp",
-   "classificacao": "Verifique a Classificação",
+   "classificacao": "18 anos",
    "duracao": "85",
    "sinopse": "Em 1859, a jovem maori Mary viaja da Nova Zelândia para North Yorkshire, na Inglaterra, em busca de informações sobre sua família. Ao chegar, é acolhida por um aristocrata e ex baleeiro admirador de sua cultura e que lhe oferece um emprego de governanta de sua neta. No entanto, ela começa a ter visões e pesadelos na casa relacionados a uma horrível herança colonial.",
    "url": "https://www.ingresso.com/filme/marama-a-heranca-do-mal?city=curitiba"
@@ -3831,9 +3845,82 @@
    "duracao": "88",
    "sinopse": "Robert Zucchini, um ator de sucesso inspirado por Victor Hugo, vive uma vida marcada pela melancolia. Quando sua filha, que não viu crescer, reaparece, ele é confrontado com a possibilidade de trocar a admiração do público pela descoberta do amor paterno.",
    "url": "https://www.ingresso.com/filme/victor-como-hugo?city=curitiba"
+  },
+  "f29690": {
+   "id": "f29690",
+   "titulo": "A Era Do Gelo: Mundo De Lava",
+   "tituloOriginal": "Ice Age: Boiling Point",
+   "data": "2027-01-28",
+   "generos": [
+    "Animação",
+    "Aventura"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/ice-age-boiling-point/2ad9e774-3fd4-408e-a1fa-8fca51b18eca.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "103",
+   "sinopse": "Manny, Sid, Diego, Ellie e a turma enfrentam dinossauros e lava em uma jornada repleta de perigos pelo misterioso Mundo Perdido, enquanto Scrat vive suas próprias confusões nessa aventura selvagem.",
+   "url": "https://www.ingresso.com/filme/a-era-do-gelo-mundo-de-lava?city=curitiba"
+  },
+  "f31140": {
+   "id": "f31140",
+   "titulo": "Rua Málaga",
+   "tituloOriginal": "Calle Malaga",
+   "data": "2027-01-28",
+   "generos": [
+    "Drama"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/calle-malaga/9a6c8e11-f082-49db-950c-8513e21753a5.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "116",
+   "sinopse": "Maria Ángeles, uma espanhola de 79 anos que vive sozinha em Tânger, Marrocos, leva uma vida tranquila e repleta de pequenas rotinas diárias. No entanto, tudo muda quando sua filha chega de Madrid com a intenção de vender o apartamento onde ela sempre morou. Determinada a permanecer, Maria faz de tudo para recuperar sua casa e seus pertences e, de forma inesperada, acaba redescobrindo o amor e a se",
+   "url": "https://www.ingresso.com/filme/rua-malaga?city=curitiba"
+  },
+  "f33425": {
+   "id": "f33425",
+   "titulo": "A Grande Estreia",
+   "tituloOriginal": "The Debut",
+   "data": "2027-01-28",
+   "generos": [
+    "Documentário",
+    "Drama",
+    "Musical"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/a-grande-estreia/a643e609-346b-4a4e-87cd-0171e7ac1bdc.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "105",
+   "sinopse": "Quando Mona (Julianne Moore) é escalada para um papel pequeno em uma peça de um teatro comunitário, ela se transforma de dona de casa tímida e apagada em uma fervorosa atriz disposta a tudo para proteger a integridade artística de seu papel, mesmo que isso signifique declarar guerra ao diretor autoritário do espetáculo. ",
+   "url": "https://www.ingresso.com/filme/a-grande-estreia?city=curitiba"
+  },
+  "f33643": {
+   "id": "f33643",
+   "titulo": "Witch On The Holy Night - O Filme",
+   "tituloOriginal": "Witch On The Holy Night",
+   "data": "2027-01-28",
+   "generos": [
+    "Animê"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/witch-on-the-holy-night-o-filme/ce4b30f7-7dd0-4e30-bcf9-c5e46dfe5835.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "129",
+   "sinopse": "Aoko Aozaki, uma garota comum do ensino médio, é, na verdade, uma maga que vive no mundo moderno, embora ainda seja apenas uma aprendiz. Enquanto passa seus dias morando com sua colega de quarto, Alice Kuonji, se esforça arduamente para se tornar uma maga de pleno direito... A garota conhece um garoto. Este é o início da história de uma jovem — a história de uma bruxa.\n",
+   "url": "https://www.ingresso.com/filme/witch-on-the-holy-night-o-filme?city=curitiba"
+  },
+  "f34365": {
+   "id": "f34365",
+   "titulo": "Elsinore",
+   "tituloOriginal": "Elsinore",
+   "data": "2027-01-28",
+   "generos": [
+    "Drama"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/elsinore/adf01a4f-3dac-425f-9885-3045da0364f3.webp",
+   "classificacao": "14 anos",
+   "duracao": "112",
+   "sinopse": "Uma história comovente sobre o ator Ian Charleson enfrentando desafios extraordinários enquanto se prepara para interpretar Hamlet no National Theatre de Londres, numa performance que marcaria sua vida.",
+   "url": "https://www.ingresso.com/filme/elsinore?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-28T16:53:45-03:00",
+ "atualizadoEm": "2026-12-29T00:31:34-03:00",
  "janelaDias": 30,
  "erro": null
 }
