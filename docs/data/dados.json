@@ -2035,6 +2035,50 @@
    "idioma": "English",
    "sinopse": "A gloriously messy dad and his equally unfiltered family cause chaos when they try to fit in with the snobby families at their fancy new school.",
    "url": "https://www.netflix.com/title/81696123"
+  },
+  "s96803-1": {
+   "id": "s96803-1",
+   "titulo": "High Korea: 약한 사람들",
+   "temporada": 1,
+   "data": "2026-12-29",
+   "generos": [
+    "Crime"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1649191.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Korean",
+   "sinopse": "Drugs delivered on demand — and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries.",
+   "url": "https://www.netflix.com/ua-ru/title/82082996"
+  },
+  "s80861-3": {
+   "id": "s80861-3",
+   "titulo": "Jon blir bonde",
+   "temporada": 3,
+   "data": "2027-01-17",
+   "generos": [
+    "Reality"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/554/1385986.jpg",
+   "plataforma": "HBO Max",
+   "idioma": "Norwegian",
+   "sinopse": "Jon Almaas and his wife Ellen's dream of moving to a farm becomes reality, but life as a farmer becomes tougher than Jon had expected.",
+   "url": "https://www.max.com/no/en/shows/5fa40382-2cd7-4c9d-a5fd-2000c2e0a94d"
+  },
+  "s69107-3": {
+   "id": "s69107-3",
+   "titulo": "Pax Massilia",
+   "temporada": 3,
+   "data": "2027-01-27",
+   "generos": [
+    "Ação",
+    "Crime",
+    "Suspense"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/491/1227569.jpg",
+   "plataforma": "Netflix",
+   "idioma": "French",
+   "sinopse": "A group of police officers with particular methods track down a dangerous criminal in order to prevent Marseille from plunging into a bloodbath.",
+   "url": "https://www.netflix.com/title/81462496"
   }
  },
  "filmes": {
@@ -3918,9 +3962,23 @@
    "duracao": "112",
    "sinopse": "Uma história comovente sobre o ator Ian Charleson enfrentando desafios extraordinários enquanto se prepara para interpretar Hamlet no National Theatre de Londres, numa performance que marcaria sua vida.",
    "url": "https://www.ingresso.com/filme/elsinore?city=curitiba"
+  },
+  "f30883": {
+   "id": "f30883",
+   "titulo": "O Homem De Ouro",
+   "tituloOriginal": "O Homem De Ouro",
+   "data": "2027-01-07",
+   "generos": [
+    "Biografia"
+   ],
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/o-homem-de-ouro/af9489a4-e5ec-4df0-b02b-541abdc76ae4.webp",
+   "classificacao": "Verifique a Classificação",
+   "duracao": "140",
+   "sinopse": "Drama biográfico que investiga parte da vida de Mariel Mariscot, um ex-policial do Rio de Janeiro durante as décadas de 1960 e 70. Ele ganhou notoriedade pelo envolvimento com a Scuderie Detetive Le Cocq, uma organização não-oficial formada por policiais durante a ditadura militar do Brasil e que se tornou o mais infame esquadrão da morte do país. A jornada do policial bandido é ilustrada pelo olh",
+   "url": "https://www.ingresso.com/filme/o-homem-de-ouro?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-29T00:31:34-03:00",
+ "atualizadoEm": "2026-12-29T14:00:26-03:00",
  "janelaDias": 30,
  "erro": null
 }
