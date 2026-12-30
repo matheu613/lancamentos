@@ -2079,6 +2079,63 @@
    "idioma": "French",
    "sinopse": "A group of police officers with particular methods track down a dangerous criminal in order to prevent Marseille from plunging into a bloodbath.",
    "url": "https://www.netflix.com/title/81462496"
+  },
+  "s96814-1": {
+   "id": "s96814-1",
+   "titulo": "High Korea: Under the Influence",
+   "temporada": 1,
+   "data": "2026-12-29",
+   "generos": [
+    "Crime"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1649269.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Korean",
+   "sinopse": "Online sales. Underage runners. Celebrity masterminds. Discover how drug crime in South Korea escalated to its current reality in this cutting exposé.",
+   "url": "https://www.netflix.com/title/82082996"
+  },
+  "s66627-3": {
+   "id": "s66627-3",
+   "titulo": "Too Hot to Handle: Germany",
+   "temporada": 3,
+   "data": "2026-12-30",
+   "generos": [
+    "Romance"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/449/1123365.jpg",
+   "plataforma": "Netflix",
+   "idioma": "German",
+   "sinopse": "The hottest German-speaking singles come together in a tropical paradise for what they think will be the most exotic and erotic time of their lives — but there's a twist. These commitment-phobes who love a casual hook-up, will have to give up all sexy touching for the entire retreat if they want to win the €200,000 grand prize. No kissing, no heavy petting, and no self-gratification of any kind. W",
+   "url": "https://www.netflix.com/title/81504299"
+  },
+  "s96815-1": {
+   "id": "s96815-1",
+   "titulo": "Cómo perderlo todo",
+   "temporada": 1,
+   "data": "2027-01-01",
+   "generos": [
+    "Drama",
+    "Comédia"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1649291.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Spanish",
+   "sinopse": "A Facebook post supporting his pregnant daughter triggers Professor Pizarro's downfall, as he is canceled and drawn into others' desire-driven lives.",
+   "url": "https://www.netflix.com/title/81911783"
+  },
+  "s96811-1": {
+   "id": "s96811-1",
+   "titulo": "The Master",
+   "temporada": 1,
+   "data": "2027-01-28",
+   "generos": [
+    "Drama"
+   ],
+   "imagem": null,
+   "plataforma": "Netflix",
+   "idioma": "Turkish",
+   "sinopse": "Orphaned in a car accident, young Semih finds refuge in the smoky billiard halls of a provincial Turkish town, where he discovers a reason to go on. Determined to become the world's greatest player in a game few take seriously, he embarks on an unlikely journey from the backstreets of Türkiye to the world stage, rewriting not only the rules of the game but his own destiny.",
+   "url": "https://www.netflix.com/title/81783035"
   }
  },
  "filmes": {
@@ -3445,7 +3502,7 @@
    "generos": [
     "Drama"
    ],
-   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/nosso-lar-3-vida-eterna/625f6a7e-443e-4303-b3e1-d51b047f12a5.webp",
+   "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/nosso-lar-3-vida-eterna/0fe1a809-2f25-408f-9de7-3c82ef3d35e6.webp",
    "classificacao": "Verifique a Classificação",
    "duracao": "94",
    "sinopse": "A líder de uma casa espiritual nas zonas umbralinas enfrenta os abismos mais sombrios para resgatar espíritos arrependidos e salvar sua alma gêmea perdida nas trevas.",
@@ -3978,7 +4035,7 @@
    "url": "https://www.ingresso.com/filme/o-homem-de-ouro?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-29T14:00:26-03:00",
+ "atualizadoEm": "2026-12-29T22:48:18-03:00",
  "janelaDias": 30,
  "erro": null
 }
