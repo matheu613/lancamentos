@@ -2151,6 +2151,48 @@
    "idioma": "Japanese",
    "sinopse": "Yamada Takayuki stars as Hojo Zenichi, a wealthy entrepreneur obsessed with unexplained phenomena. Viewing the supernatural as \"glitches\" in a hidden conspiracy, he establishes the Night Tales Club and offers a 20-million-yen reward for stories and evidence of paranormal encounters.",
    "url": "https://www.disneyplus.com/ja-jp/explore/night-tales-club"
+  },
+  "s96853-1": {
+   "id": "s96853-1",
+   "titulo": "Matsuko Unfiltered",
+   "temporada": 1,
+   "data": "2027-01-01",
+   "generos": [
+    "Talk show"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1649935.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Japanese",
+   "sinopse": "Netflix has built a reputation for unscripted shows that capture raw, unpredictable emotion, and this new weekly format continues that streak. It stars one of the most beloved fixtures of Japanese television, who celebrates her 25th year in entertainment in 2027.The setting is a cramped apartment room with a nostalgic Showa-era feel. There's no script, no topic, and no run of show. With staff and ",
+   "url": "https://www.tvmaze.com/shows/96853/matsuko-unfiltered"
+  },
+  "s49859-14": {
+   "id": "s49859-14",
+   "titulo": "Alle mot alle",
+   "temporada": 14,
+   "data": "2027-01-11",
+   "generos": [
+    "Comédia"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/435/1089982.jpg",
+   "plataforma": "HBO Max",
+   "idioma": "Norwegian",
+   "sinopse": "Who are the smartest celebrities that Norway has to offer? Norwegian celebs meet for a very hard and entertaining educational battle, led by Henriette Steenstrup and Jon Almaas.",
+   "url": "https://play.max.com/show/7b951e51-977e-4690-afbc-0ac4ab154efd"
+  },
+  "s96859-1": {
+   "id": "s96859-1",
+   "titulo": "How to Survive Med School",
+   "temporada": 1,
+   "data": "2027-01-28",
+   "generos": [
+    "Série"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1649956.jpg",
+   "plataforma": "Netflix",
+   "idioma": "Chinese",
+   "sinopse": "Aspiring astronaut Gary Chang unexpectedly lands in medical school, planning to transfer after a year to pursue his dream and reunite with his girlfriend, aerospace student Wang Shu-han. But first, he must survive a year of long-distance and a class of brilliant eccentrics: the obsessive overachiever Sung Chieh-i; Hsieh Koon-shawn, a late bloomer nearing forty; Liu Wei-ting, a red-haired oddball c",
+   "url": "https://www.netflix.com/gb/title/82005793?preventIntent=true"
   }
  },
  "filmes": {
@@ -4050,7 +4092,7 @@
    "url": "https://www.ingresso.com/filme/o-homem-de-ouro?city=curitiba"
   }
  },
- "atualizadoEm": "2026-12-31T14:01:51-03:00",
+ "atualizadoEm": "2026-12-31T22:49:40-03:00",
  "janelaDias": 30,
  "erro": null
 }
