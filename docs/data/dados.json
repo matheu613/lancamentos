@@ -1611,7 +1611,7 @@
    "generos": [
     "Award Show"
    ],
-   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/605/1514551.jpg",
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/660/1650445.jpg",
    "plataforma": "Paramount+",
    "idioma": "English",
    "sinopse": "The Golden Globe Awards are accolades bestowed for excellence in both American and international film and television. It is an annual award ceremony held since 1944 to honor artists and professionals and their work.",
@@ -2221,6 +2221,34 @@
    "idioma": "Portuguese",
    "sinopse": "Marta and Alberto move to Paraty hoping for a quieter life and more time alone together, only to have their plans upended when their adult children return home, redefining the family dynamic.",
    "url": "https://www.tvmaze.com/shows/96879/enfim-sos"
+  },
+  "s96882-1": {
+   "id": "s96882-1",
+   "titulo": "Pera: Gör Beni",
+   "temporada": 1,
+   "data": "2027-01-28",
+   "generos": [
+    "Drama"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/660/1650336.jpg",
+   "plataforma": "Disney+",
+   "idioma": "Turkish",
+   "sinopse": "",
+   "url": "https://www.tvmaze.com/shows/96882/pera-gor-beni"
+  },
+  "s51222-15": {
+   "id": "s51222-15",
+   "titulo": "Gabby's Dollhouse",
+   "temporada": 15,
+   "data": "2027-02-01",
+   "generos": [
+    "Infantil"
+   ],
+   "imagem": "https://static.tvmaze.com/uploads/images/medium_portrait/468/1172282.jpg",
+   "plataforma": "Netflix",
+   "idioma": "English",
+   "sinopse": "Cute cats, quirky crafts and colorful magic! Join kitty enthusiast Gabby and her sidekick Pandy Paws as they team up for a series of animated adventures.",
+   "url": "https://www.netflix.com/title/81009946"
   }
  },
  "filmes": {
@@ -4120,7 +4148,7 @@
    "url": "https://www.ingresso.com/filme/o-homem-de-ouro?city=curitiba"
   }
  },
- "atualizadoEm": "2027-01-01T22:51:46-03:00",
+ "atualizadoEm": "2027-01-02T13:02:03-03:00",
  "janelaDias": 30,
  "erro": null
 }
